@@ -1,19 +1,20 @@
-# Glossary - <Game title>
+# Glossary - Heaven's Will
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
 
-## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: <kept, hyphenated (Johannes-san) | dropped>. Name order: <JP | Western>.
-- Romanisation source: <official art / anime / Hepburn>.
-- Credits: <stay kanji | English>.
-- Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: <default: full names and terms everywhere, prefer engine changes over shortening>.
+## Rulings (options and reasons in docs/decisions.md)
+- Honorifics: kept, hyphenated (-san). Name order: Western (given name first).
+- Romanisation source: official English names, else an earlier fan patch (none found), else Hepburn without macrons.
+- Credits: English.
+- Abbreviations: full names and terms everywhere; prefer engine changes over shortening.
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
-- <voice notes per character, or point to docs/style-reference.md>
+- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?
+- Character voices: to be written in phase 6 from the extracted script.
 
 ## Characters
+Subjects are numbered THX####. Names are filled in when the script is extracted (phase 4).
+
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 
@@ -26,4 +27,4 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 
 ## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
+(none yet)

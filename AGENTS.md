@@ -1,25 +1,29 @@
-# <Game title> (<platform>) English translation
+# Heaven's Will (PSP) English translation
 
-Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `<SKILL_DIR>/SKILL.md`; `$SKILL` = the directory holding its SKILL.md). Read it before ROM, text or QA work.
+Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: its SKILL.md); `python tools/skill.py` prints its folder. Read it before disc, text or QA work. `"$(python tools/skill.py)"` works in bash and PowerShell; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Build:    `<python -X utf8 build.py>`        -> build/<game>_en.<ext> (checks the dump against `rom.sha1` first)
-- Check:    `<python -X utf8 tools/check.py>`  (tests + lint; the pre-commit hook runs this)
-- Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/<game>_en.<ext> --out work/qa/smoke --route tools/routes/boot.txt --smoke`
-- Warp:     `python -X utf8 $SKILL/scripts/emu.py build/<game>_en.<ext> --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.<ext>`; never ask the user to play to a scene)
-- Release:  `<python -X utf8 tools/release.py>` (patch + verify; never publish without the user)
+- Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
+- Unpack:   `python -X utf8 "$(python tools/skill.py)/scripts/iso9660.py" x "rom/Heavens Will.iso" work/iso`, then `python -X utf8 tools/datfile.py x work/dat`
+- Build:    `python -X utf8 tools/build.py`    -> build/heavens-will_en.iso (checks the dump against `rom.sha1` first)
+- Check:    `python -X utf8 tools/check.py`    (tests; the pre-commit hook runs this)
+- Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/heavens-will_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on NEW GAME / LOAD GAME)
+- Warp:     not built yet (phase 2: `tools/debug/`); never ask the user to play to a scene
+- Release:  `python -X utf8 tools/release.py --version X.Y` (not built yet, phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
-- Original ROM: `rom/<file>` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own copy in `tools/<emulator>/` (release `<version>`, `<download URL>`; gitignored; settings in `tools/emu-config/`). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (<format>). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Original disc: `rom/Heavens Will.iso` (ULJM05186 v1.01, gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
+- Emulator: PPSSPPHeadless QA fork `qa-4` (one per machine, `fetch_emu.py ppsspp-headless`) for `emu.py`; windowed PPSSPP v2.0.2 in `tools/ppsspp/` for people (`fetch_emu.py ppsspp`). No Lua on PSP. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
+- Text: `script/` (from phase 4). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.
-- Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester, graphics) shipped by the plugin as `translate-retro-game:<type>` (Claude Code), `.codex/agents/` (Codex) or `.opencode/agents/` (opencode), never general-purpose: their short tool list cuts each agent's start-up context from ~43k to ~9k tokens.
+- Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester, graphics) shipped by the plugin as `translate-retro-game:<type>` (Claude Code), `.codex/agents/` (Codex) or `.opencode/agents/` (opencode), never general-purpose.
 - The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
-- <project-specific gotchas: buffer limits, duplicate text sites, cold-boot needs, emulator file locks>
+- ASCII digits inside dialogue strings are typing delays, not text (`docs/re/text.md`): an English number needs another code.
+- BOOT.BIN on the disc is the plain executable; the game boots the encrypted EBOOT.BIN, so patches go there, re-signed.
 
 ## Status
 `docs/status.md`: done, next, open bugs. `docs/status.json`: each phase's check and whether it passed (rules inside); flip `passes` only after its check exits 0. Update both at the end of every session.

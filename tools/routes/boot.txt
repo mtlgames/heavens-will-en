@@ -1,0 +1,12 @@
+# cold boot -> Taito logo, Global A logo, intro movie (START skips each) -> title -> START opens NEW GAME / LOAD GAME
+600 -
+6 start
+300 -
+6 start
+300 -
+6 start
+300 -
+6 start
+300 -
+6 start
+200 -
