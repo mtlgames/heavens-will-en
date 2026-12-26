@@ -1,4 +1,5 @@
 """Facts about the original files that the tools rely on (docs/re/). Skipped without the unpacked disc (work/iso)."""
+import re
 import struct
 import sys
 from pathlib import Path
@@ -24,6 +25,33 @@ def test_every_dat_entry_has_a_name_and_fits():
         assert sector == at, "files are stored back to back, each padded to a sector"
         at = sector + -(-size // datfile.SECTOR)
     assert at * datfile.SECTOR == end
+
+
+@needs_disc
+def test_every_line_is_said_by_a_script_command():
+    """docs/re/text.md: 1895 pointers, each used by opcode 9 of the scripts; 730 script records."""
+    elf = datfile.ELF.read_bytes()
+    said = set()
+    for at in range(0x1EB0C0, 0x1FFD30, 4):
+        op, arg = struct.unpack_from("<2H", elf, at)
+        if op == 9:
+            said.add(arg)
+    assert said == set(range(1895))
+    starts = [struct.unpack_from("<I", elf, at)[0] - elfref.DELTA for at in range(0x1FFD30, 0x203625, 20)]
+    assert len(starts) == len(set(starts)) == 730
+    assert all(0x1EB0C0 <= s < 0x1FFD30 for s in starts)
+
+
+@needs_disc
+def test_the_only_digits_in_dialogue_are_command_zero():
+    elf = datfile.ELF.read_bytes()
+    runs = set()
+    for at in range(0x1E9318, 0x1E9318 + 1895 * 4, 4):
+        s = struct.unpack_from("<I", elf, at)[0] - elfref.DELTA
+        assert 0x1D8368 <= s < 0x1E9318
+        runs.update(re.findall(rb"[0-9]+", elf[s:elf.index(b"\0", s)]))
+    assert runs == {b"0000"}
+    assert struct.unpack_from("<2H", elf, 0x1EB0B8) == (1, 10)
 
 
 @needs_disc

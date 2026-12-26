@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Unpack:   `python -X utf8 "$(python tools/skill.py)/scripts/iso9660.py" x "rom/Heavens Will.iso" work/iso`, then `python -X utf8 tools/datfile.py x work/dat`
 - Build:    `python -X utf8 tools/build.py`    -> build/heavens-will_en.iso (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`    (tests; the pre-commit hook runs this)
+- Recon:    `python -X utf8 tools/check_recon.py` (phase 1; needs `gim.py scan work/dat --out work/gim`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/heavens-will_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on NEW GAME / LOAD GAME)
 - Warp:     not built yet (phase 2: `tools/debug/`); never ask the user to play to a scene
 - Release:  `python -X utf8 tools/release.py --version X.Y` (not built yet, phase 9; never publish without the user)
@@ -22,7 +23,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester, graphics) shipped by the plugin as `translate-retro-game:<type>` (Claude Code), `.codex/agents/` (Codex) or `.opencode/agents/` (opencode), never general-purpose.
 - The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
-- ASCII digits inside dialogue strings are typing delays, not text (`docs/re/text.md`): an English number needs another code.
+- ASCII digits inside dialogue strings are inline commands, not text (`docs/re/text.md`): an English number needs full-width or remapped digits.
 - BOOT.BIN on the disc is the plain executable; the game boots the encrypted EBOOT.BIN, so patches go there, re-signed.
 
 ## Status

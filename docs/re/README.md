@@ -13,5 +13,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | `disc.md` | disc files, `data.dat` archive, the executable's address map | verified |
-| `text.md` | dialogue encoding, pointer table, delay digits, system strings, fonts | mostly verified; scripts that use the table not read yet |
-| `graphics.md` | images and movies that carry Japanese | started: survey incomplete |
+| `text.md` | dialogue encoding, pointer table, inline commands, scripts, system strings, fonts, space | verified except where marked guess |
+| `graphics.md`, `graphics.tsv` | images and movies that carry Japanese | complete |

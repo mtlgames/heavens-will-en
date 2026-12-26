@@ -12,8 +12,10 @@
   the same order (`tools/datfile.py list`).
 - 9 movies (`.pms`, PSMF), 21 `.at3` music files, 410 `.x2`, 284 `.gim`, 50 `.pak`.
 - `.pak` holds several blocks with no header found yet; GIMs sit inside at 128-byte or larger steps.
-- **guess:** whether the executable also keeps its own copy of sectors or sizes is unchecked. Change one byte, then
-  one size, and boot before relying on a repack.
+- The game reads the table from `data.dat` (verified by boot, 2026-12-27): a test image with the first file grown by
+  4 KB (so every later file moved), a band painted into `ss_title.pak`'s title picture, a re-signed EBOOT
+  (`pyeboot.sign(elf, out, "1")`) and a zeroed BOOT.BIN booted to the title with the band showing. Only the files
+  seen up to the title are proven to load after moving; the identity build (phase 3) and QA cover the rest.
 
 ## Executable
 - `SYSDIR/BOOT.BIN` is the plain ELF (2,114,148 bytes); `EBOOT.BIN` is the same program encrypted (`~PSP`). Equality is
