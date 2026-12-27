@@ -328,6 +328,8 @@ def main():
     if a.what == "scenes":
         if a.names:
             sys.exit(call(*a.names, "--out", EN))
+        for old in EN.glob("*.png"):            # a scene may have lost a step since the last tour
+            old.unlink()
         sys.exit(stamp("scenes", call("regen", "--jobs", a.jobs, "--out", EN)))
     if a.what == "view":
         if a.names:
