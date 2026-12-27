@@ -1,31 +1,31 @@
 id	speaker	box	scene	max	jp	en
-d0468	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0469	Eliza	dialogue	meet0		あなた、誰[0000]・[0000]・[0000]・[0000]？	
-d0470	Ness	dialogue	meet0		バタフライという奴に\nここでサバイバルゲームをさせられている	
-d0471	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]？	
-d0472	Eliza	dialogue	meet0		私はＴＨＸ５１３９\nイライザ	
-d0473	Eliza	dialogue	meet0		能力はガンレッドよ	
-d0474	Eliza	dialogue	meet0		あなた、バタフライゲームの対象者なのね[0000]・[0000]・[0000]・[0000]	
-d0475	Ness	dialogue	meet0		バタフライゲーム[0000]・[0000]・[0000]・[0000]	
-d0476	Eliza	dialogue	meet0		サバイバルゲームのことよ	
-d0477	Ness	dialogue	meet0		このゲームが始まる事を君は知っていたの？	
-d0478	Eliza	dialogue	meet0		知ってたわ[0000]・[0000]・[0000]・[0000]\n彼はそうする事を望んでいた[0000]・[0000]・[0000]・[0000]	
-d0479	Ness	dialogue	meet0		バタフライの事[0000]・[0000]・[0000]・[0000]知ってるの？	
-d0480	Eliza	dialogue	meet0		よくは知らない。\n私たちＥＯが彼と会話する機会なんてない	
-d0481	Eliza	dialogue	meet0		ただ、わかるの[0000]・[0000]・[0000]・[0000]	
-d0482	Ness	dialogue	meet0		他人の考えている事がわかるの？	
-d0483	Eliza	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]、\n私たちはそんな便利なものじゃない	
-d0484	Eliza	dialogue	meet0		そう感じていただけ。\nこれは天命よ[0000]・[0000]・[0000]・[0000]	
-d0485	Eliza	dialogue	meet0		ねぇ[0000]・[0000]・[0000]・[0000]私をここから出してくれない？\nあなたと一緒にここを出たいの	
-d0486	Ness	dialogue	meet0		外には化け物たちがいっぱいいる。\n命の保障は出来ないよ	
-d0487	Eliza	dialogue	meet0		わかってる[0000]・[0000]・[0000]・[0000]\nここで死にたくないだけ	
-d0488	Eliza	dialogue	meet0		任せなさい	
-d0489	Ness	dialogue	meet0		すまないけど、\n一緒に行くことはできない	
-d0490	Eliza	dialogue	meet0		そんな、ふざけないでよ！	
-d0491	Eliza	dialogue	meet1		帰ってきてくれたの[0000]・[0000]・[0000]・[0000]	
-d0492	Eliza	dialogue	meet1		今度は絶対に連れてってよ！	
-d0493	Eliza	dialogue	talk0		へぇぇ、中々やるじゃん	
-d0494	Eliza	dialogue	talk1		あんた！\n私をおいて行ったら承知しないわよ	
-d0495	Eliza	dialogue	talk2		守ってくれてありがとう	
-d0496	Eliza	dialogue	talk3		スムーズにいってる時は\n調子に乗らない方がいいわよ	
-d0497	Eliza	dialogue	talk4		見直したわ。\nあなたとなら生きてここから出られそう	
+d0468	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0469	Eliza	dialogue	meet0		あなた、誰[0000]・[0000]・[0000]・[0000]？	Who are you[0000].[0000].[0000].?
+d0470	Ness	dialogue	meet0		バタフライという奴に\nここでサバイバルゲームをさせられている	Some guy called Butterfly is forcing\nme to play a survival game here.
+d0471	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]？	And you are[0000].[0000].[0000].?
+d0472	Eliza	dialogue	meet0		私はＴＨＸ５１３９\nイライザ	I'm THX5139, Eliza.
+d0473	Eliza	dialogue	meet0		能力はガンレッドよ	My ability is Gun Red.
+d0474	Eliza	dialogue	meet0		あなた、バタフライゲームの対象者なのね[0000]・[0000]・[0000]・[0000]	So you're the subject of the Butterfly Game[0000].[0000].[0000].
+d0475	Ness	dialogue	meet0		バタフライゲーム[0000]・[0000]・[0000]・[0000]	The Butterfly Game[0000].[0000].[0000].
+d0476	Eliza	dialogue	meet0		サバイバルゲームのことよ	I mean the survival game.
+d0477	Ness	dialogue	meet0		このゲームが始まる事を君は知っていたの？	You knew this game was going to start?
+d0478	Eliza	dialogue	meet0		知ってたわ[0000]・[0000]・[0000]・[0000]\n彼はそうする事を望んでいた[0000]・[0000]・[0000]・[0000]	I knew[0000].[0000].[0000]. It's what he wanted[0000].[0000].[0000].
+d0479	Ness	dialogue	meet0		バタフライの事[0000]・[0000]・[0000]・[0000]知ってるの？	You know[0000].[0000].[0000].about Butterfly?
+d0480	Eliza	dialogue	meet0		よくは知らない。\n私たちＥＯが彼と会話する機会なんてない	Not much. We EOs never get\na chance to talk with him.
+d0481	Eliza	dialogue	meet0		ただ、わかるの[0000]・[0000]・[0000]・[0000]	I can just tell[0000].[0000].[0000].
+d0482	Ness	dialogue	meet0		他人の考えている事がわかるの？	You can tell what other people are thinking?
+d0483	Eliza	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]、\n私たちはそんな便利なものじゃない	No[0000].[0000].[0000]. We EOs can't do anything that useful.
+d0484	Eliza	dialogue	meet0		そう感じていただけ。\nこれは天命よ[0000]・[0000]・[0000]・[0000]	It's just a feeling I had. This is heaven's will[0000].[0000].[0000].
+d0485	Eliza	dialogue	meet0		ねぇ[0000]・[0000]・[0000]・[0000]私をここから出してくれない？\nあなたと一緒にここを出たいの	Hey[0000].[0000].[0000].won't you let me out of here?\nI want to leave this place with you.
+d0486	Ness	dialogue	meet0		外には化け物たちがいっぱいいる。\n命の保障は出来ないよ	It's full of monsters out there.\nI can't promise you'll survive.
+d0487	Eliza	dialogue	meet0		わかってる[0000]・[0000]・[0000]・[0000]\nここで死にたくないだけ	I know[0000].[0000].[0000]. I just don't want to die here.
+d0488	Eliza	dialogue	meet0		任せなさい	Just leave it to me.
+d0489	Ness	dialogue	meet0		すまないけど、\n一緒に行くことはできない	Sorry, but I can't take you with me.
+d0490	Eliza	dialogue	meet0		そんな、ふざけないでよ！	What? You've got to be kidding me!
+d0491	Eliza	dialogue	meet1		帰ってきてくれたの[0000]・[0000]・[0000]・[0000]	You came back for me[0000].[0000].[0000].
+d0492	Eliza	dialogue	meet1		今度は絶対に連れてってよ！	This time you'd better take me with you!
+d0493	Eliza	dialogue	talk0		へぇぇ、中々やるじゃん	Heyyy, you're pretty good!
+d0494	Eliza	dialogue	talk1		あんた！\n私をおいて行ったら承知しないわよ	Hey, you! Don't you dare go and leave me behind!
+d0495	Eliza	dialogue	talk2		守ってくれてありがとう	Thank you for protecting me.
+d0496	Eliza	dialogue	talk3		スムーズにいってる時は\n調子に乗らない方がいいわよ	Don't get cocky just because\nthings are going smoothly.
+d0497	Eliza	dialogue	talk4		見直したわ。\nあなたとなら生きてここから出られそう	I misjudged you. With you,\nI think I could get out of here alive.

@@ -1,29 +1,29 @@
 id	speaker	box	scene	max	jp	en
-d0669	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0670	Amanda	dialogue	meet0		私はＴＨＸ２５２５\nアマンダ	
-d0671	Amanda/Emma	dialogue	meet0		ソードレッドの能力者です	
-d0672	Amanda	dialogue	meet0		あなたは？	
-d0673	Ness	dialogue	meet0		僕はネス。\n本当の名前はわからないんだ	
-d0674	Amanda	dialogue	meet0		あなたも私達ＥＯと同じ、\n能力者なの[0000]・[0000]・[0000]・[0000]？	
-d0675	Ness	dialogue	meet0		僕は普通の人間だよ[0000]・[0000]・[0000]・[0000]\n君たちのような力はない	
-d0676	Amanda	dialogue	meet0		私はここでずっと育ったの[0000]・[0000]・[0000]・[0000]	
-d0677	Amanda	dialogue	meet0		ここには私のように物心がついた時から\nここにいる人間と\n外から連れて来られた人間がいるわ	
-d0678	Ness	dialogue	meet0		そうなのか	
-d0679	Amanda	dialogue	meet0		いつもドクターや研究員の人達と\nお話する以外は誰ともお話出来ないの	
-d0680	Amanda	dialogue	meet0		他の仲間もみんなそうよ。\n人間として見てくれていないのよ	
-d0681	Amanda	dialogue	meet0		だから、\n今日はあなたが入ってきてびっくりした[0000]・[0000]・[0000]・[0000]	
-d0682	Amanda	dialogue	meet0		実験に次ぐ実験でここにいる\nＥＯと呼ばれるみんなは心を閉ざしているから	
-d0683	Ness	dialogue	meet0		みんなをこんなに苦しめる実験って[0000]・[0000]・[0000]・[0000]\n許せない[0000]・[0000]・[0000]・[0000]	
-d0684	Amanda	dialogue	meet0		ネス、お願い。\n私を一緒に連れて行って下さい	
-d0685	Amanda	dialogue	meet0		私ここでこのまま\nじっとしていたくないんです	
-d0686	Amanda	dialogue	meet0		ありがとう[0000]・[0000]・[0000]・[0000]頑張るわ	
-d0687	Ness	dialogue	meet0		すまないが今は一緒に行くことはできない	
-d0688	Amanda	dialogue	meet0		やっぱり、無理よね	
-d0689	Amanda	dialogue	meet1		私の事を覚えていてくれたんだ。\n今度こそ一緒に連れて行ってくれる？	
-d0690	Amanda	dialogue	meet1		ありがとう[0000]・[0000]・[0000]・[0000]頑張るわ	
-d0691	Amanda	dialogue	talk0		びっくりした\n強いね	
-d0692	Amanda	dialogue	talk1		これからもっと手強くなるから気を付けて	
-d0693	Amanda	dialogue	talk2		これからも期待していいかな？	
-d0694	Amanda	dialogue	talk3		ここを出たらいろいろな世界を見てみたい	
-d0695	Amanda	dialogue	talk4		私達のために[0000]・[0000]・[0000]・[0000]\nほんとうにありがとう	
-d0696	Amanda	dialogue	talk9		私達のために[0000]・[0000]・[0000]・[0000]\nほんとうにありがとう	
+d0669	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0670	Amanda	dialogue	meet0		私はＴＨＸ２５２５\nアマンダ	I'm THX2525, Amanda.
+d0671	Amanda/Emma	dialogue	meet0		ソードレッドの能力者です	I have the Sword Red ability.
+d0672	Amanda	dialogue	meet0		あなたは？	Who are you?
+d0673	Ness	dialogue	meet0		僕はネス。\n本当の名前はわからないんだ	I'm Ness. I don't know my real name.
+d0674	Amanda	dialogue	meet0		あなたも私達ＥＯと同じ、\n能力者なの[0000]・[0000]・[0000]・[0000]？	Do you have an ability too, like us EOs[0000].[0000].[0000].?
+d0675	Ness	dialogue	meet0		僕は普通の人間だよ[0000]・[0000]・[0000]・[0000]\n君たちのような力はない	I'm just an ordinary person[0000].[0000].[0000].\nI don't have powers like yours.
+d0676	Amanda	dialogue	meet0		私はここでずっと育ったの[0000]・[0000]・[0000]・[0000]	I grew up here. I've been here all my life[0000].[0000].[0000].
+d0677	Amanda	dialogue	meet0		ここには私のように物心がついた時から\nここにいる人間と\n外から連れて来られた人間がいるわ	Some people have been here for as\nlong as they can remember, like me.\nOthers were brought in from outside.
+d0678	Ness	dialogue	meet0		そうなのか	Oh, I see.
+d0679	Amanda	dialogue	meet0		いつもドクターや研究員の人達と\nお話する以外は誰ともお話出来ないの	The only people I ever get to talk\nto are the doctors and researchers.
+d0680	Amanda	dialogue	meet0		他の仲間もみんなそうよ。\n人間として見てくれていないのよ	It's the same for all the others.\nThey don't see us as human beings.
+d0681	Amanda	dialogue	meet0		だから、\n今日はあなたが入ってきてびっくりした[0000]・[0000]・[0000]・[0000]	So I was really surprised\nwhen you came in today[0000].[0000].[0000].
+d0682	Amanda	dialogue	meet0		実験に次ぐ実験でここにいる\nＥＯと呼ばれるみんなは心を閉ざしているから	After experiment after experiment,\nall of us EOs have shut everyone out.
+d0683	Ness	dialogue	meet0		みんなをこんなに苦しめる実験って[0000]・[0000]・[0000]・[0000]\n許せない[0000]・[0000]・[0000]・[0000]	Experiments that make everyone\nsuffer like this[0000].[0000].[0000]. It's unforgivable[0000].[0000].[0000].
+d0684	Amanda	dialogue	meet0		ネス、お願い。\n私を一緒に連れて行って下さい	Ness, please. Take me with you.
+d0685	Amanda	dialogue	meet0		私ここでこのまま\nじっとしていたくないんです	I don't want to just sit here like this anymore.
+d0686	Amanda	dialogue	meet0		ありがとう[0000]・[0000]・[0000]・[0000]頑張るわ	Thank you[0000].[0000].[0000].I'll do my best.
+d0687	Ness	dialogue	meet0		すまないが今は一緒に行くことはできない	Sorry, but I can't take you with me now.
+d0688	Amanda	dialogue	meet0		やっぱり、無理よね	I guess it really is impossible, isn't it?
+d0689	Amanda	dialogue	meet1		私の事を覚えていてくれたんだ。\n今度こそ一緒に連れて行ってくれる？	You remembered me!\nWill you take me with you this time?
+d0690	Amanda	dialogue	meet1		ありがとう[0000]・[0000]・[0000]・[0000]頑張るわ	Thank you[0000].[0000].[0000].I'll do my best.
+d0691	Amanda	dialogue	talk0		びっくりした\n強いね	That surprised me. You're so strong!
+d0692	Amanda	dialogue	talk1		これからもっと手強くなるから気を付けて	They'll get even tougher\nfrom here on, so be careful.
+d0693	Amanda	dialogue	talk2		これからも期待していいかな？	Is it okay if I keep on counting on you?
+d0694	Amanda	dialogue	talk3		ここを出たらいろいろな世界を見てみたい	When we get out of here, I want to\nsee everything the world has to offer.
+d0695	Amanda	dialogue	talk4		私達のために[0000]・[0000]・[0000]・[0000]\nほんとうにありがとう	You're doing this for us[0000].[0000].[0000]. Thank you so much.
+d0696	Amanda	dialogue	talk9		私達のために[0000]・[0000]・[0000]・[0000]\nほんとうにありがとう	You're doing this for us[0000].[0000].[0000]. Thank you so much.

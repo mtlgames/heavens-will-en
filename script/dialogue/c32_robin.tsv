@@ -1,32 +1,32 @@
 id	speaker	box	scene	max	jp	en
-d1042	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1043	Robin	dialogue	meet0		その前にあなたから名乗りなさい	
-d1044	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	
-d1045	Robin	dialogue	meet0		私は被験者ＴＨＸ５６２９\nロビン	
-d1046	Robin	dialogue	meet0		何がおきているの？	
-d1047	Robin	dialogue	meet0		数時間前に私達を隔離する\n防護バリアーが点いたと思ったら\n今度は[0000]・[0000]・[0000]・[0000]	
-d1048	Ness	dialogue	meet0		僕にもわからないよ。\n僕は記憶が無い	
-d1049	Ness	dialogue	meet0		ここがどういうところなのかも\nまだよくわからない	
-d1050	Robin	dialogue	meet0		あなたはいつここへ連れてこられたの？	
-d1051	Ness	dialogue	meet0		それもわからない[0000]・[0000]・[0000]・[0000]	
-d1052	Ness	dialogue	meet0		僕は名前すらわからないんだ。\nネスは謎の男がつけた名前だよ	
-d1053	Robin	dialogue	meet0		謎の男？	
-d1054	Ness	dialogue	meet0		自分の事をバタフライって、名乗ってた	
-d1055	Robin	dialogue	meet0		あなたは何故ここへ来たの？	
-d1056	Ness	dialogue	meet0		バタフライに\nサバイバルゲームをさせられているんだ。\n時間内にここを出ないと僕は死ぬ	
-d1057	Ness	dialogue	meet0		外には化け物がたくさんいて、\n君たちＥＯの能力を借りて戦ってるんだ。\n僕はその防護バリアーを解除できる	
-d1058	Robin	dialogue	meet0		ほんとうに[0000]・[0000]・[0000]・[0000]？	
-d1059	Ness	dialogue	meet0		うん[0000]・[0000]・[0000]・[0000]	
-d1060	Robin	dialogue	meet0		なら、私も連れて行って。\n私の能力はマップよ	
-d1061	Ness	dialogue	meet0		分かった	
-d1062	Ness	dialogue	meet0		すまないが連れていけない	
-d1063	Robin	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]仕方ないわ	
-d1064	Robin	dialogue	meet1		戻ってくれたの[0000]・[0000]・[0000]・[0000]\n今度こそ連れて行ってくれるのかしら？	
-d1065	Robin	dialogue	meet1		そう[0000]・[0000]・[0000]・[0000]仕方ないわ	
-d1066	Robin	dialogue	talk0		ありえない強さね	
-d1067	Robin	dialogue	talk1		このまま無事で済むとは思えないわ\n油断しないでね	
-d1068	Robin	dialogue	talk2		あなたの事期待してるわ	
-d1069	Robin	dialogue	talk3		死なないでね[0000]・[0000]・[0000]・[0000]\n生きてここから出ましょう	
-d1070	Robin	dialogue	talk4		あきらめないでね[0000]・[0000]・[0000]・[0000]\n私もあきらめない	
-d1071	Robin	dialogue	talk8		死なないでね[0000]・[0000]・[0000]・[0000]\n生きてここから出ましょう	
-d1072	Robin	dialogue	talk9		あきらめないでね[0000]・[0000]・[0000]・[0000]\n私もあきらめない	
+d1042	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1043	Robin	dialogue	meet0		その前にあなたから名乗りなさい	Before that, give me your own name.
+d1044	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	I'm Ness[0000].[0000].[0000].
+d1045	Robin	dialogue	meet0		私は被験者ＴＨＸ５６２９\nロビン	I'm test subject THX5629, Robin.
+d1046	Robin	dialogue	meet0		何がおきているの？	What's happening?
+d1047	Robin	dialogue	meet0		数時間前に私達を隔離する\n防護バリアーが点いたと思ったら\n今度は[0000]・[0000]・[0000]・[0000]	A few hours ago the protective barriers\ncame on to isolate us, and now this[0000].[0000].[0000].
+d1048	Ness	dialogue	meet0		僕にもわからないよ。\n僕は記憶が無い	I don't know either. I have no memory.
+d1049	Ness	dialogue	meet0		ここがどういうところなのかも\nまだよくわからない	I still don't really know what kind of place this is.
+d1050	Robin	dialogue	meet0		あなたはいつここへ連れてこられたの？	When were you brought here?
+d1051	Ness	dialogue	meet0		それもわからない[0000]・[0000]・[0000]・[0000]	I don't know that either[0000].[0000].[0000].
+d1052	Ness	dialogue	meet0		僕は名前すらわからないんだ。\nネスは謎の男がつけた名前だよ	I don't even know my own name.\nA mysterious man gave me the name Ness.
+d1053	Robin	dialogue	meet0		謎の男？	A mysterious man?
+d1054	Ness	dialogue	meet0		自分の事をバタフライって、名乗ってた	He called himself Butterfly.
+d1055	Robin	dialogue	meet0		あなたは何故ここへ来たの？	Why did you come here?
+d1056	Ness	dialogue	meet0		バタフライに\nサバイバルゲームをさせられているんだ。\n時間内にここを出ないと僕は死ぬ	Butterfly's forcing me to play a survival game.\nIf I don't get out of here in time, I die.
+d1057	Ness	dialogue	meet0		外には化け物がたくさんいて、\n君たちＥＯの能力を借りて戦ってるんだ。\n僕はその防護バリアーを解除できる	It's full of monsters outside.\nI borrow the abilities of EOs like you to fight.\nI can deactivate that protective barrier.
+d1058	Robin	dialogue	meet0		ほんとうに[0000]・[0000]・[0000]・[0000]？	Is that true[0000].[0000].[0000].?
+d1059	Ness	dialogue	meet0		うん[0000]・[0000]・[0000]・[0000]	Yeah[0000].[0000].[0000].
+d1060	Robin	dialogue	meet0		なら、私も連れて行って。\n私の能力はマップよ	Then take me with you, too. My ability is Map.
+d1061	Ness	dialogue	meet0		分かった	All right.
+d1062	Ness	dialogue	meet0		すまないが連れていけない	Sorry, but I can't take you with me.
+d1063	Robin	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]仕方ないわ	I see[0000].[0000].[0000].It can't be helped.
+d1064	Robin	dialogue	meet1		戻ってくれたの[0000]・[0000]・[0000]・[0000]\n今度こそ連れて行ってくれるのかしら？	You came back[0000].[0000].[0000].Will you take\nme with you this time, I wonder?
+d1065	Robin	dialogue	meet1		そう[0000]・[0000]・[0000]・[0000]仕方ないわ	I see[0000].[0000].[0000].It can't be helped.
+d1066	Robin	dialogue	talk0		ありえない強さね	Your strength is unbelievable.
+d1067	Robin	dialogue	talk1		このまま無事で済むとは思えないわ\n油断しないでね	I doubt we'll stay unharmed\nfor long. Don't get careless.
+d1068	Robin	dialogue	talk2		あなたの事期待してるわ	I have high hopes for you.
+d1069	Robin	dialogue	talk3		死なないでね[0000]・[0000]・[0000]・[0000]\n生きてここから出ましょう	Don't die[0000].[0000].[0000].Let's get out of here alive.
+d1070	Robin	dialogue	talk4		あきらめないでね[0000]・[0000]・[0000]・[0000]\n私もあきらめない	Don't give up[0000].[0000].[0000].I won't give up either.
+d1071	Robin	dialogue	talk8		死なないでね[0000]・[0000]・[0000]・[0000]\n生きてここから出ましょう	Don't die[0000].[0000].[0000].Let's get out of here alive.
+d1072	Robin	dialogue	talk9		あきらめないでね[0000]・[0000]・[0000]・[0000]\n私もあきらめない	Don't give up[0000].[0000].[0000].I won't give up either.

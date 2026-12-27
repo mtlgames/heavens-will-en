@@ -1,41 +1,41 @@
 id	speaker	box	scene	max	jp	en
-d1657	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1658	Agi	dialogue	meet0		頭痛が酷いのだが[0000]・[0000]・[0000]・[0000]\nどうにかならないか？	
-d1659	Ness	dialogue	meet0		僕にはどうする事も出来ないです	
-d1660	Agi	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]名前は？	
-d1661	Ness	dialogue	meet0		ネス	
-d1662	Agi	dialogue	meet0		ネスか[0000]・[0000]・[0000]・[0000]俺はＴＨＸ２６１５\nアギ	
-d1663	Agi	dialogue	meet0		なぁ、１つ聞きたい事があるのだがいいか？	
-d1664	Ness	dialogue	meet0		何ですか	
-d1665	Agi	dialogue	meet0		俺に似た奴を知らないか？	
-d1666	Ness	dialogue	meet0		どういう意味ですか？	
-d1667	Agi	dialogue	meet0		俺には兄弟がいたと思うのだが[0000]・[0000]・[0000]・[0000]\n思い出せなくてな	
-d1668	Ness	dialogue	meet0		ショックウェーブブルー	
-d1669	Agi	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ルパー、ルパーじゃないか	
-d1670	Luper	dialogue	meet0		アギ、無事だったんだな	
-d1671	Agi	dialogue	meet0		こんな中に入れられているが、\n何とか無事だ	
-d1672	Ness	dialogue	meet0		ルパーの兄弟か	
-d1673	Luper	dialogue	meet0		ああ、兄だ	
-d1674	Ness	dialogue	meet0		アギさん	
-d1675	Ness	dialogue	meet0		ここの事で何か知っている事はありますか？	
-d1676	Agi	dialogue	meet0		スーパーソルジャー計画というのがある。\nここで確か[0000]・[0000]・[0000]・[0000]行われている実験だったと思う	
-d1677	Ness	dialogue	meet0		スーパーソルジャー計画	
-d1678	Agi	dialogue	meet0		それは人と武器の融合して、\n新たな軍事用の生命体を造り出す計画らしいよ	
-d1679	Ness	dialogue	meet0		まさか、今僕が行っている事は[0000]・[0000]・[0000]・[0000]	
-d1680	Agi	dialogue	meet0		心当たりがあるのか？	
-d1681	Ness	dialogue	meet0		いえ、この事はどこで知ったのですか？	
-d1682	Agi	dialogue	meet0		すまない、\n何故か分からないんだ	
-d1683	Agi	dialogue	meet0		ここは心身が不安定になるようなんだ。\nここから出してもらえないか？	
-d1684	Agi	dialogue	meet0		分かったよ。\n力を貸すよ	
-d1685	Ness	dialogue	meet0		すまないがそれは出来ない	
-d1686	Agi	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]残念	
-d1687	Luper	dialogue	meet0		アギ[0000]・[0000]・[0000]・[0000]せっかく再会出来たのにな	
-d1688	Agi	dialogue	meet1		助けてくれる気になったのか？	
-d1689	Agi	dialogue	meet1		そうか[0000]・[0000]・[0000]・[0000]残念	
-d1690	Agi	dialogue	talk0		君に全て任せるよ	
-d1691	Agi	dialogue	talk1		命は１つしかない。\n気を付けてくれ	
-d1692	Agi	dialogue	talk2		[0000]・[0000]・[0000]・[0000]こんなに強かったのか	
-d1693	Agi	dialogue	talk3		疲れてはいないか？\n無理はいけない	
-d1694	Agi	dialogue	talk4		まぁこんな俺だが宜しく頼む	
-d1695	Agi	dialogue	talk5		危険が多いなここは	
-d1696	Agi	dialogue	talk8		[0000]・[0000]・[0000]・[0000]こんなに強かったのか	
+d1657	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1658	Agi	dialogue	meet0		頭痛が酷いのだが[0000]・[0000]・[0000]・[0000]\nどうにかならないか？	I've got this terrible headache[0000].[0000].[0000].\nCan't you do something about it?
+d1659	Ness	dialogue	meet0		僕にはどうする事も出来ないです	There's nothing I can do for you.
+d1660	Agi	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]名前は？	I see[0000].[0000].[0000]. What's your name?
+d1661	Ness	dialogue	meet0		ネス	Ness.
+d1662	Agi	dialogue	meet0		ネスか[0000]・[0000]・[0000]・[0000]俺はＴＨＸ２６１５\nアギ	Ness, huh[0000].[0000].[0000]. I'm THX2615, Agi.
+d1663	Agi	dialogue	meet0		なぁ、１つ聞きたい事があるのだがいいか？	Say, there's one thing I'd\nlike to ask you. Do you mind?
+d1664	Ness	dialogue	meet0		何ですか	What is it?
+d1665	Agi	dialogue	meet0		俺に似た奴を知らないか？	Do you know anyone who looks like me?
+d1666	Ness	dialogue	meet0		どういう意味ですか？	What do you mean?
+d1667	Agi	dialogue	meet0		俺には兄弟がいたと思うのだが[0000]・[0000]・[0000]・[0000]\n思い出せなくてな	I think I had a brother, but[0000].[0000].[0000].\nI just can't remember.
+d1668	Ness	dialogue	meet0		ショックウェーブブルー	Shock Wave Blue.
+d1669	Agi	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ルパー、ルパーじゃないか	[0000].[0000].[0000].Luper? If it isn't Luper!
+d1670	Luper	dialogue	meet0		アギ、無事だったんだな	Agi, you're safe.
+d1671	Agi	dialogue	meet0		こんな中に入れられているが、\n何とか無事だ	They've stuck me in this thing,\nbut I'm safe, more or less.
+d1672	Ness	dialogue	meet0		ルパーの兄弟か	So you and Luper are brothers?
+d1673	Luper	dialogue	meet0		ああ、兄だ	Yeah. My elder brother.
+d1674	Ness	dialogue	meet0		アギさん	Agi-san.
+d1675	Ness	dialogue	meet0		ここの事で何か知っている事はありますか？	Do you know anything about this place?
+d1676	Agi	dialogue	meet0		スーパーソルジャー計画というのがある。\nここで確か[0000]・[0000]・[0000]・[0000]行われている実験だったと思う	There's something called the Super\nSoldier Project. I think it's an experiment[0000].[0000].[0000].\nthey're running here.
+d1677	Ness	dialogue	meet0		スーパーソルジャー計画	The Super Soldier Project.
+d1678	Agi	dialogue	meet0		それは人と武器の融合して、\n新たな軍事用の生命体を造り出す計画らしいよ	Seems it's a plan to fuse people with weapons\nand create a new life-form for military use.
+d1679	Ness	dialogue	meet0		まさか、今僕が行っている事は[0000]・[0000]・[0000]・[0000]	Don't tell me what I'm doing now is[0000].[0000].[0000].
+d1680	Agi	dialogue	meet0		心当たりがあるのか？	Does that ring a bell?
+d1681	Ness	dialogue	meet0		いえ、この事はどこで知ったのですか？	No. Where did you learn about this?
+d1682	Agi	dialogue	meet0		すまない、\n何故か分からないんだ	Sorry. I can't remember why.
+d1683	Agi	dialogue	meet0		ここは心身が不安定になるようなんだ。\nここから出してもらえないか？	This place seems to make your mind and\nbody unstable. Could you let me out of here?
+d1684	Agi	dialogue	meet0		分かったよ。\n力を貸すよ	Got it. I'll lend you my power.
+d1685	Ness	dialogue	meet0		すまないがそれは出来ない	Sorry, but I can't do that.
+d1686	Agi	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]残念	I see[0000].[0000].[0000]. Too bad.
+d1687	Luper	dialogue	meet0		アギ[0000]・[0000]・[0000]・[0000]せっかく再会出来たのにな	Agi[0000].[0000].[0000]. And we'd only just found each other again.
+d1688	Agi	dialogue	meet1		助けてくれる気になったのか？	So you feel like helping me now?
+d1689	Agi	dialogue	meet1		そうか[0000]・[0000]・[0000]・[0000]残念	I see[0000].[0000].[0000]. Too bad.
+d1690	Agi	dialogue	talk0		君に全て任せるよ	I'll leave everything to you.
+d1691	Agi	dialogue	talk1		命は１つしかない。\n気を付けてくれ	You've only got one life. Be careful with it.
+d1692	Agi	dialogue	talk2		[0000]・[0000]・[0000]・[0000]こんなに強かったのか	[0000].[0000].[0000].I didn't know you were this strong.
+d1693	Agi	dialogue	talk3		疲れてはいないか？\n無理はいけない	Aren't you tired? You shouldn't push yourself.
+d1694	Agi	dialogue	talk4		まぁこんな俺だが宜しく頼む	Well, I'm not much, but I'm counting on you.
+d1695	Agi	dialogue	talk5		危険が多いなここは	There's a lot of danger in this place, isn't there?
+d1696	Agi	dialogue	talk8		[0000]・[0000]・[0000]・[0000]こんなに強かったのか	[0000].[0000].[0000].I didn't know you were this strong.

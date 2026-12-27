@@ -1,27 +1,27 @@
 id	speaker	box	scene	max	jp	en
-d1409	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1410	Wynn	dialogue	meet0		怖い[0000]・[0000]・[0000]・[0000]何だよ、何だよお前！\n俺を殺しに来たのか！	
-d1411	Ness	dialogue	meet0		そんな事はしないよ	
-d1412	Ness	dialogue	meet0		この施設の事で何か知っていたら\n教えて欲しいだけだ	
-d1413	Wynn	dialogue	meet0		信用出来るか！	
-d1414	Ness	dialogue	meet0		あのな、もしお前を殺しに来たのなら\nこんな問答はしないだろ	
-d1415	Ness	dialogue	meet0		そこからは逃げられないのだから\n何も言わずに殺して終わりじゃないか	
-d1416	Wynn	dialogue	meet0		[0000]・[0000]・[0000]・[0000]それもそうか、\nすまん	
-d1417	Wynn	dialogue	meet0		俺はＴＨＸ８９２９\nウィン	
-d1418	Wynn/Matt/Agi	dialogue	meet0		ショックウェーブブルーの能力者だ	
-d1419	Ness	dialogue	meet0		施設の事で何か知っている？	
-d1420	Wynn	dialogue	meet0		俺達の事なんだけど\n俺達が持ってる特別な力は\n年齢制限があるんだと	
-d1421	Ness	dialogue	meet0		年齢制限？	
-d1422	Wynn	dialogue	meet0		何か１０代から２０代の間みたいだ	
-d1423	Wynn	dialogue	meet0		だから今この施設にいる\n他の連中もその年齢らしい	
-d1424	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]能力がなくなれば\nどうなるか知っているか？	
-d1425	Wynn	dialogue	meet0		さぁ[0000]・[0000]・[0000]・[0000]まさか殺される？	
-d1426	Ness	dialogue	meet0		今、僕も命をかけさせられているからな。\nおそらくだけど	
-d1427	Wynn	dialogue	meet0		なぁ、俺をここから出してくれ！\nお願いだ！	
-d1428	Wynn	dialogue	meet0		く、くそー	
-d1429	Wynn	dialogue	meet1		戻ってきてくれたか。\n一緒に行けるんだな？	
-d1430	Wynn	dialogue	talk0		強いな	
-d1431	Wynn	dialogue	talk1		俺は一生ついて行くよ	
-d1432	Wynn	dialogue	talk2		さすがだな、凄過ぎだ	
-d1433	Wynn	dialogue	talk3		俺が今まで見た中で一番強い奴だな	
-d1434	Wynn	dialogue	talk4		次もお前なら楽勝だよ	
+d1409	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1410	Wynn	dialogue	meet0		怖い[0000]・[0000]・[0000]・[0000]何だよ、何だよお前！\n俺を殺しに来たのか！	I'm scared[0000].[0000].[0000]. What do you want? What the\nhell do you want!? Did you come to kill me!?
+d1411	Ness	dialogue	meet0		そんな事はしないよ	I'd never do that.
+d1412	Ness	dialogue	meet0		この施設の事で何か知っていたら\n教えて欲しいだけだ	I just want you to tell me anything\nyou know about this facility.
+d1413	Wynn	dialogue	meet0		信用出来るか！	Like I can trust you!
+d1414	Ness	dialogue	meet0		あのな、もしお前を殺しに来たのなら\nこんな問答はしないだろ	Look, if I'd come to kill you, we wouldn't\nbe having this argument, would we?
+d1415	Ness	dialogue	meet0		そこからは逃げられないのだから\n何も言わずに殺して終わりじゃないか	You can't get out of there. I'd just kill\nyou without a word, and that'd be that.
+d1416	Wynn	dialogue	meet0		[0000]・[0000]・[0000]・[0000]それもそうか、\nすまん	[0000].[0000].[0000].Yeah, I guess so. Sorry.
+d1417	Wynn	dialogue	meet0		俺はＴＨＸ８９２９\nウィン	I'm THX8929, Wynn.
+d1418	Wynn/Matt/Agi	dialogue	meet0		ショックウェーブブルーの能力者だ	I have the Shock Wave Blue ability.
+d1419	Ness	dialogue	meet0		施設の事で何か知っている？	Do you know anything about the facility?
+d1420	Wynn	dialogue	meet0		俺達の事なんだけど\n俺達が持ってる特別な力は\n年齢制限があるんだと	It's about us, actually. They say there's an\nage limit on these special powers we've got.
+d1421	Ness	dialogue	meet0		年齢制限？	An age limit?
+d1422	Wynn	dialogue	meet0		何か１０代から２０代の間みたいだ	Seems you've gotta be in your teens or twenties.
+d1423	Wynn	dialogue	meet0		だから今この施設にいる\n他の連中もその年齢らしい	So all the others in this facility right\nnow are supposed to be that age, too.
+d1424	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]能力がなくなれば\nどうなるか知っているか？	[0000].[0000].[0000].Do you know what happens\nto you if you lose your ability?
+d1425	Wynn	dialogue	meet0		さぁ[0000]・[0000]・[0000]・[0000]まさか殺される？	Who knows[0000].[0000].[0000]. Don't tell me they kill you?
+d1426	Ness	dialogue	meet0		今、僕も命をかけさせられているからな。\nおそらくだけど	They're making me risk my life\nright now, too. So, probably.
+d1427	Wynn	dialogue	meet0		なぁ、俺をここから出してくれ！\nお願いだ！	Hey, get me out of here! I'm begging you!
+d1428	Wynn	dialogue	meet0		く、くそー	D-damn it!
+d1429	Wynn	dialogue	meet1		戻ってきてくれたか。\n一緒に行けるんだな？	You came back for me! So I can go with you, right?
+d1430	Wynn	dialogue	talk0		強いな	You're strong.
+d1431	Wynn	dialogue	talk1		俺は一生ついて行くよ	I'll follow you for the rest of my life.
+d1432	Wynn	dialogue	talk2		さすがだな、凄過ぎだ	That's what I expected from you!\nYou're incredible!
+d1433	Wynn	dialogue	talk3		俺が今まで見た中で一番強い奴だな	You're the strongest guy I've ever seen.
+d1434	Wynn	dialogue	talk4		次もお前なら楽勝だよ	The next one'll be a breeze for you, too.

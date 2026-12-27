@@ -1,34 +1,34 @@
 id	speaker	box	scene	max	jp	en
-d0273	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0274	Reiko	dialogue	meet0		わたし[0000]・[0000]・[0000]・[0000]？	
-d0275	Reiko	dialogue	meet0		あなた誰？	
-d0276	Reiko	dialogue	meet0		助けてくれるの？	
-d0277	Ness	dialogue	meet0		僕はネス。\n君の話を聞かせてほしい	
-d0278	Reiko	dialogue	meet0		なんだ[0000]・[0000]・[0000]・[0000]	
-d0279	Reiko	dialogue	meet0		わたしの不安を取り除いてくれる\nヒーローかと思ったんだけどな	
-d0280	Reiko	dialogue	meet0		あなた実験の対象者ね。\nバタフライのゲームの	
-d0281	Reiko	dialogue	meet0		わたしに、何を聞きたいの？	
-d0282	Ness	dialogue	meet0		この施設の事で何か知っていたら教えて欲しい	
-d0283	Reiko	dialogue	meet0		この場所の事[0000]・[0000]・[0000]・[0000]？	
-d0284	Reiko	dialogue	meet0		ここに来るまでに変なやつらを見たでしょ？	
-d0285	Ness	dialogue	meet0		あの化け物達の事、知ってるの？	
-d0286	Reiko	dialogue	meet0		ミミックだよ[0000]・[0000]・[0000]・[0000]	
-d0287	Reiko	dialogue	meet0		あいつらはね、\n虫の成長過程の名前がつけられているの。\n幼虫とか、サナギとか[0000]・[0000]・[0000]・[0000]	
-d0288	Reiko	dialogue	meet0		あの化け物、ミミック達も、\nまだ実験の過程のひとつに過ぎないの	
-d0289	Ness	dialogue	meet0		そうなのか[0000]・[0000]・[0000]・[0000]	
-d0290	Reiko	dialogue	meet0		ねぇ、話したんだから\nここから出してよ！	
-d0291	Reiko	dialogue	meet0		わたし、ほんとはすごく怖いの。\nすぐにここから出して	
-d0292	Reiko	dialogue	meet0		わたしの名前はＴＨＸ００７５\nレイコ	
-d0293	Reiko	dialogue	meet0		能力はショックウェーブレッド\nあなたのハンドショックウェーブに\n高熱の力を付けられるよ	
-d0294	Reiko	dialogue	meet0		うん！\n協力する！	
-d0295	Ness	dialogue	meet0		今は連れて行くことはできない。\nすまない	
-d0296	Reiko	dialogue	meet0		えー[0000]・[0000]・[0000]・[0000]そんな、ひどい	
-d0297	Reiko	dialogue	meet1		[0000]・[0000]・[0000]・[0000]気が変わったの？	
-d0298	Reiko	dialogue	meet1		良かった！\n一緒に行けるんだね？	
-d0299	Reiko	dialogue	meet1		えー[0000]・[0000]・[0000]・[0000]そんな、ひどい	
-d0300	Reiko	dialogue	talk0		この先も気をつけてね	
-d0301	Reiko	dialogue	talk1		強いね、\nわたしびっくりしたよ	
-d0302	Reiko	dialogue	talk2		一緒に頑張ろう	
-d0303	Reiko	dialogue	talk3		君ほんとすごいね。\n生きてここから出られる気がしてきたよ	
-d0304	Reiko	dialogue	talk4		君に任せておけば安心だね	
-d0305	Reiko	dialogue	talk6		強いね。\nわたしびっくりしたよ	
+d0273	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0274	Reiko	dialogue	meet0		わたし[0000]・[0000]・[0000]・[0000]？	Me[0000].[0000].[0000].?
+d0275	Reiko	dialogue	meet0		あなた誰？	Who are you?
+d0276	Reiko	dialogue	meet0		助けてくれるの？	Are you gonna help me?
+d0277	Ness	dialogue	meet0		僕はネス。\n君の話を聞かせてほしい	I'm Ness. I'd like to hear what you have to say.
+d0278	Reiko	dialogue	meet0		なんだ[0000]・[0000]・[0000]・[0000]	Oh, is that all[0000].[0000].[0000].
+d0279	Reiko	dialogue	meet0		わたしの不安を取り除いてくれる\nヒーローかと思ったんだけどな	And here I thought you were a hero\nwho'd come to take my worries away.
+d0280	Reiko	dialogue	meet0		あなた実験の対象者ね。\nバタフライのゲームの	You're the test subject, right?\nThe one in Butterfly's game.
+d0281	Reiko	dialogue	meet0		わたしに、何を聞きたいの？	So what do you wanna ask me?
+d0282	Ness	dialogue	meet0		この施設の事で何か知っていたら教えて欲しい	If you know anything about this\nfacility, I'd like you to tell me.
+d0283	Reiko	dialogue	meet0		この場所の事[0000]・[0000]・[0000]・[0000]？	About this place[0000].[0000].[0000].?
+d0284	Reiko	dialogue	meet0		ここに来るまでに変なやつらを見たでしょ？	You saw those weird things\non your way here, didn't you?
+d0285	Ness	dialogue	meet0		あの化け物達の事、知ってるの？	Those monsters? You know about them?
+d0286	Reiko	dialogue	meet0		ミミックだよ[0000]・[0000]・[0000]・[0000]	They're mimics[0000].[0000].[0000].
+d0287	Reiko	dialogue	meet0		あいつらはね、\n虫の成長過程の名前がつけられているの。\n幼虫とか、サナギとか[0000]・[0000]・[0000]・[0000]	See, they're named after the stages bugs go\nthrough as they grow up. Like larva and pupa[0000].[0000].[0000].
+d0288	Reiko	dialogue	meet0		あの化け物、ミミック達も、\nまだ実験の過程のひとつに過ぎないの	Those monsters, the mimics, are\nstill just one step in the experiment.
+d0289	Ness	dialogue	meet0		そうなのか[0000]・[0000]・[0000]・[0000]	So that's how it is[0000].[0000].[0000].
+d0290	Reiko	dialogue	meet0		ねぇ、話したんだから\nここから出してよ！	Hey, I talked, so now let me out of here!
+d0291	Reiko	dialogue	meet0		わたし、ほんとはすごく怖いの。\nすぐにここから出して	I'm actually super scared.\nGet me out of here right now.
+d0292	Reiko	dialogue	meet0		わたしの名前はＴＨＸ００７５\nレイコ	My name's THX0075, Reiko.
+d0293	Reiko	dialogue	meet0		能力はショックウェーブレッド\nあなたのハンドショックウェーブに\n高熱の力を付けられるよ	My ability is Shock Wave Red.\nI can make your Hand Shock Wave burn red-hot!
+d0294	Reiko	dialogue	meet0		うん！\n協力する！	Yeah! I'll help you!
+d0295	Ness	dialogue	meet0		今は連れて行くことはできない。\nすまない	Sorry, but I can't take you with me now.
+d0296	Reiko	dialogue	meet0		えー[0000]・[0000]・[0000]・[0000]そんな、ひどい	Whaaat[0000].[0000].[0000]. No way, that's so mean.
+d0297	Reiko	dialogue	meet1		[0000]・[0000]・[0000]・[0000]気が変わったの？	[0000].[0000].[0000].Did you change your mind?
+d0298	Reiko	dialogue	meet1		良かった！\n一緒に行けるんだね？	Yay! So I get to go with you, right?
+d0299	Reiko	dialogue	meet1		えー[0000]・[0000]・[0000]・[0000]そんな、ひどい	Whaaat[0000].[0000].[0000]. No way, that's so mean.
+d0300	Reiko	dialogue	talk0		この先も気をつけてね	Keep being careful, okay?
+d0301	Reiko	dialogue	talk1		強いね、\nわたしびっくりしたよ	You're so strong! You really surprised me.
+d0302	Reiko	dialogue	talk2		一緒に頑張ろう	Let's do our best together!
+d0303	Reiko	dialogue	talk3		君ほんとすごいね。\n生きてここから出られる気がしてきたよ	You're really amazing, you know? I'm starting\nto feel like we can get out of here alive.
+d0304	Reiko	dialogue	talk4		君に任せておけば安心だね	I can relax if I leave it all to you.
+d0305	Reiko	dialogue	talk6		強いね。\nわたしびっくりしたよ	You're so strong! You really surprised me.

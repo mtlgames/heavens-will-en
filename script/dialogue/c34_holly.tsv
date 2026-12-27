@@ -1,23 +1,23 @@
 id	speaker	box	scene	max	jp	en
-d1100	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1101	Holly	dialogue	meet0		あーくそっ、だっるいなー	
-d1102	Holly	dialogue	meet0		あれ、初めて見る奴だな。\nあたしの事心配してくれてるの？	
-d1103	Ness	dialogue	meet0		ああ、僕はネス。	
-d1104	Holly	dialogue	meet0		へぇ、あたしはホリー	
-d1105	Holly	dialogue	meet0		えっと、ＴＨＸ８９３１\nホリー	
-d1106	Holly	dialogue	meet0		能力はレーダー	
-d1107	Holly	dialogue	meet0		あなたここで何してるの？	
-d1108	Ness	dialogue	meet0		僕はここでバタフライという奴に\nサバイバルゲームをさせられているんだ	
-d1109	Holly	dialogue	meet0		へぇ、面白そう	
-d1110	Ness	dialogue	meet0		えっ、面白いって[0000]・[0000]・[0000]・[0000]命がけなんだぞ？	
-d1111	Holly	dialogue	meet0		別にいいじゃない	
-d1112	Holly	dialogue	meet0		ここ退屈なのよ。\nねぇねぇ、私も連れてってよー	
-d1113	Holly	dialogue	meet0		オッケー	
-d1114	Holly	dialogue	meet0		えー[0000]・[0000]・[0000]・[0000]まぁいいか	
-d1115	Holly	dialogue	meet1		なんだ、\nやっぱりついて行ってもいいのね	
-d1116	Holly	dialogue	meet1		えー[0000]・[0000]・[0000]・[0000]まぁいいか	
-d1117	Holly	dialogue	talk0		君を見ていると飽きないよ	
-d1118	Holly	dialogue	talk1		これからもっと面白くなるかな？\nあっネスも頑張ってね	
-d1119	Holly	dialogue	talk2		あなた強いのね	
-d1120	Holly	dialogue	talk3		中々スリルがあったよ。\nこれからも宜しく	
-d1121	Holly	dialogue	talk4		私の事は気にしなくていいから頑張ってよ	
+d1100	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1101	Holly	dialogue	meet0		あーくそっ、だっるいなー	Ugh, damn it, this is sooo boring.
+d1102	Holly	dialogue	meet0		あれ、初めて見る奴だな。\nあたしの事心配してくれてるの？	Huh, never seen you before.\nWhat, are you worried about me?
+d1103	Ness	dialogue	meet0		ああ、僕はネス。	Yeah. I'm Ness.
+d1104	Holly	dialogue	meet0		へぇ、あたしはホリー	Huh. I'm Holly.
+d1105	Holly	dialogue	meet0		えっと、ＴＨＸ８９３１\nホリー	Umm, THX8931, Holly.
+d1106	Holly	dialogue	meet0		能力はレーダー	My ability's Radar.
+d1107	Holly	dialogue	meet0		あなたここで何してるの？	So what're you doing here?
+d1108	Ness	dialogue	meet0		僕はここでバタフライという奴に\nサバイバルゲームをさせられているんだ	Some guy called Butterfly is forcing\nme to play a survival game here.
+d1109	Holly	dialogue	meet0		へぇ、面白そう	Ooh, sounds fun.
+d1110	Ness	dialogue	meet0		えっ、面白いって[0000]・[0000]・[0000]・[0000]命がけなんだぞ？	What? Fun[0000].[0000].[0000].? My life's on the line, you know.
+d1111	Holly	dialogue	meet0		別にいいじゃない	So what? Who cares?
+d1112	Holly	dialogue	meet0		ここ退屈なのよ。\nねぇねぇ、私も連れてってよー	It's so dull here. Hey, hey,\ntake me with you, pleeease.
+d1113	Holly	dialogue	meet0		オッケー	Okey-doke.
+d1114	Holly	dialogue	meet0		えー[0000]・[0000]・[0000]・[0000]まぁいいか	Awww[0000].[0000].[0000].Oh well, whatever.
+d1115	Holly	dialogue	meet1		なんだ、\nやっぱりついて行ってもいいのね	Oh, so I can come along after all, huh?
+d1116	Holly	dialogue	meet1		えー[0000]・[0000]・[0000]・[0000]まぁいいか	Awww[0000].[0000].[0000].Oh well, whatever.
+d1117	Holly	dialogue	talk0		君を見ていると飽きないよ	Watching you never gets boring.
+d1118	Holly	dialogue	talk1		これからもっと面白くなるかな？\nあっネスも頑張ってね	Think it'll get even more fun from here?\nOh, and good luck, Ness.
+d1119	Holly	dialogue	talk2		あなた強いのね	You're pretty strong, huh?
+d1120	Holly	dialogue	talk3		中々スリルがあったよ。\nこれからも宜しく	That was a pretty good thrill.\nI'm counting on you for more.
+d1121	Holly	dialogue	talk4		私の事は気にしなくていいから頑張ってよ	Don't worry about me, just go for it.

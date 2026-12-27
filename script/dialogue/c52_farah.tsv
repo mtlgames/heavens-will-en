@@ -1,38 +1,38 @@
 id	speaker	box	scene	max	jp	en
-d1620	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1621	Farah	dialogue	meet0		誰！？\n近寄らないでよ！！	
-d1622	Ness	dialogue	meet0		君に危害を加えるつもりはない	
-d1623	Farah	dialogue	meet0		つもりって何よ！	
-d1624	Farah	dialogue	meet0		やっぱり殺す気なんでしょ！！	
-d1625	Ness	dialogue	meet0		言い方が悪かった	
-d1626	Ness	dialogue	meet0		絶対にそんな事はない	
-d1627	Ness	dialogue	meet0		だからまず名前を教えてくれ	
-d1628	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]私はＴＨＸ５０００\nファラ	
-d1629	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ガンブルーの能力者よ	
-d1630	Ness	dialogue	meet0		この施設の事で何か知っているかい？	
-d1631	Farah	dialogue	meet0		さぁ、知らない	
-d1632	Farah	dialogue	meet0		私は記憶が曖昧で、\n何故こんな所にいるかも分からないわ	
-d1633	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]私はＴＨＸ５０００\nファラ	
-d1634	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ガンブルーの能力者よ	
-d1635	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]私が、いる	
-d1636	Farah	dialogue	meet0		別の自分がいるなんて[0000]・[0000]・[0000]・[0000]	
-d1637	Farah	dialogue	meet0		ＯＲＩＺＯＮ[0000]・[0000]・[0000]・[0000]何て事をしてくれるの	
-d1638	Ness	dialogue	meet0		ＯＲＩＺＯＮが君に何をしたの？	
-d1639	Farah	dialogue	meet0		色んな事をされたと思うけど[0000]・[0000]・[0000]・[0000]	
-d1640	Farah	dialogue	meet0		でも記憶を操作されて\n詳しくは覚えていないのよ	
-d1641	Ness	dialogue	meet0		そうか。\n君も大変だな	
-d1642	Farah	dialogue	meet0		あなた、簡単に真に受けるのね	
-d1643	Farah	dialogue	meet0		私が嘘をついていると思わないの？	
-d1644	Farah	dialogue	meet0		私の事、信用するの？	
-d1645	Ness	dialogue	meet0		僕は信じる事からはじめている	
-d1646	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]変わってるね	
-d1647	Farah	dialogue	meet0		私を信用出来るのなら、\nここから連れ出せる？	
-d1648	Ness	dialogue	meet0		ここを脱出するために\n僕に力を貸してくれるならいいよ	
-d1649	Farah	dialogue	meet0		そう、分かったわ	
-d1650	Farah	dialogue	meet0		やっぱり、信用してないのね	
-d1651	Farah	dialogue	meet1		私の力を必要としているの？\n本当？	
-d1652	Farah	dialogue	talk0		じゃ、この調子で宜しくね	
-d1653	Farah	dialogue	talk1		少しは見直したわ	
-d1654	Farah	dialogue	talk2		このまま任せるけど大丈夫？	
-d1655	Farah	dialogue	talk3		油断したら死ぬかもね	
-d1656	Farah	dialogue	talk4		私に指示する時は正確にお願いするわ	
+d1620	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1621	Farah	dialogue	meet0		誰！？\n近寄らないでよ！！	Who's there!? Don't come near me!!
+d1622	Ness	dialogue	meet0		君に危害を加えるつもりはない	I don't intend to hurt you.
+d1623	Farah	dialogue	meet0		つもりって何よ！	What do you mean, "intend"!?
+d1624	Farah	dialogue	meet0		やっぱり殺す気なんでしょ！！	I knew it! You're going to kill me!!
+d1625	Ness	dialogue	meet0		言い方が悪かった	I put that badly.
+d1626	Ness	dialogue	meet0		絶対にそんな事はない	I would absolutely never do that.
+d1627	Ness	dialogue	meet0		だからまず名前を教えてくれ	So first, please tell me your name.
+d1628	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]私はＴＨＸ５０００\nファラ	[0000].[0000].[0000].I'm THX5000, Farah.
+d1629	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ガンブルーの能力者よ	[0000].[0000].[0000].I have the Gun Blue ability.
+d1630	Ness	dialogue	meet0		この施設の事で何か知っているかい？	Do you know anything about this facility?
+d1631	Farah	dialogue	meet0		さぁ、知らない	Who knows? I don't.
+d1632	Farah	dialogue	meet0		私は記憶が曖昧で、\n何故こんな所にいるかも分からないわ	My memory's hazy. I don't even\nknow why I'm in a place like this.
+d1633	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]私はＴＨＸ５０００\nファラ	[0000].[0000].[0000].I'm THX5000, Farah.
+d1634	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ガンブルーの能力者よ	[0000].[0000].[0000].I have the Gun Blue ability.
+d1635	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]私が、いる	[0000].[0000].[0000].That's me, over there.
+d1636	Farah	dialogue	meet0		別の自分がいるなんて[0000]・[0000]・[0000]・[0000]	I can't believe there's another me[0000].[0000].[0000].
+d1637	Farah	dialogue	meet0		ＯＲＩＺＯＮ[0000]・[0000]・[0000]・[0000]何て事をしてくれるの	ORIZON[0000].[0000].[0000]. What have they done to me?
+d1638	Ness	dialogue	meet0		ＯＲＩＺＯＮが君に何をしたの？	What did ORIZON do to you?
+d1639	Farah	dialogue	meet0		色んな事をされたと思うけど[0000]・[0000]・[0000]・[0000]	I think they did all sorts of things to me[0000].[0000].[0000].
+d1640	Farah	dialogue	meet0		でも記憶を操作されて\n詳しくは覚えていないのよ	But they tampered with my memory,\nso I don't remember the details.
+d1641	Ness	dialogue	meet0		そうか。\n君も大変だな	I see. You've had it rough, too.
+d1642	Farah	dialogue	meet0		あなた、簡単に真に受けるのね	You take things at face value\npretty easily, don't you?
+d1643	Farah	dialogue	meet0		私が嘘をついていると思わないの？	Don't you think I might be lying?
+d1644	Farah	dialogue	meet0		私の事、信用するの？	Are you going to trust me?
+d1645	Ness	dialogue	meet0		僕は信じる事からはじめている	I start by trusting people.
+d1646	Farah	dialogue	meet0		[0000]・[0000]・[0000]・[0000]変わってるね	[0000].[0000].[0000].You're strange.
+d1647	Farah	dialogue	meet0		私を信用出来るのなら、\nここから連れ出せる？	If you can trust me, can you take me out of here?
+d1648	Ness	dialogue	meet0		ここを脱出するために\n僕に力を貸してくれるならいいよ	Sure, if you'll lend me your\npower so we can escape.
+d1649	Farah	dialogue	meet0		そう、分かったわ	I see. All right.
+d1650	Farah	dialogue	meet0		やっぱり、信用してないのね	So you don't trust me after all.
+d1651	Farah	dialogue	meet1		私の力を必要としているの？\n本当？	You need my power? Really?
+d1652	Farah	dialogue	talk0		じゃ、この調子で宜しくね	Well, keep it up, then. I'm counting on you.
+d1653	Farah	dialogue	talk1		少しは見直したわ	I think a little better of you now.
+d1654	Farah	dialogue	talk2		このまま任せるけど大丈夫？	I'm leaving it all to you. You can handle that, right?
+d1655	Farah	dialogue	talk3		油断したら死ぬかもね	Let your guard down, and you might die.
+d1656	Farah	dialogue	talk4		私に指示する時は正確にお願いするわ	When you give me orders,\nmake them precise, please.

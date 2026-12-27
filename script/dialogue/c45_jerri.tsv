@@ -1,38 +1,38 @@
 id	speaker	box	scene	max	jp	en
-d1435	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1436	Jerri	dialogue	meet0		あ、あんた誰だい？	
-d1437	Ness	dialogue	meet0		ここでバタフライという奴に\nサバイバルゲームをさせられています	
-d1438	Jerri	dialogue	meet0		私はＴＨＸ９０９９\nジェリー	
-d1439	Jerri	dialogue	meet0		ソードブルーの能力者さ	
-d1440	Jerri	dialogue	meet0		ここに来る前に化け物にあったかい？	
-d1441	Jerri	dialogue	meet0		そいつらには私らの特殊能力を\n応用した能力もあるみたいだよ	
-d1442	Ness	dialogue	meet0		応用ですか[0000]・[0000]・[0000]・[0000]	
-d1443	Jerri	dialogue	meet0		そうさ	
-d1444	Ness	dialogue	meet0		どうやって応用しているか知ってますか？	
-d1445	Jerri	dialogue	meet0		細かい方法は知らないけどあいつら自体が\n私らの遺伝子をベースに造られたらしいから\nその段階でじゃないかな？	
-d1446	Ness	dialogue	meet0		えっ、そんな！？	
-d1447	Jerri	dialogue	meet0		ああ、虫唾の走る話さ	
-d1448	Jerri	dialogue	meet0		なぁ、あんた私をここから出せるんだろ？	
-d1449	Ness	dialogue	meet0		あ、はい	
-d1450	Jerri	dialogue	meet0		だったら出しておくれよ	
-d1451	Jerri	dialogue	meet0		私の妹もここにいるんだ。\n酷い目にあっていないか心配なんだ！	
-d1452	Emmy	dialogue	meet0		あの[0000]・[0000]・[0000]・[0000]\n姉さん[0000]・[0000]・[0000]・[0000]ですか？	
-d1453	Jerri	dialogue	meet0		エミー、エミーじゃないかい！\n心配したよ	
-d1454	Emmy	dialogue	meet0		姉さんなんですね？	
-d1455	Jerri	dialogue	meet0		なんだい、その言い方は？	
-d1456	Emmy	dialogue	meet0		ごめんなさい、記憶が曖昧だったので	
-d1457	Jerri	dialogue	meet0		何て事だい[0000]・[0000]・[0000]・[0000]\nあんた、本当なのかい？	
-d1458	Ness	dialogue	meet0		ええ、僕が初めて会った時も\n自分の名前が分からない状態でした	
-d1459	Jerri	dialogue	meet0		そうか、ならここから出してくれないかい？\n妹を１人にする訳にはいかないからさ！	
-d1460	Jerri	dialogue	meet0		任せな！	
-d1461	Ness	dialogue	meet0		すみませんが出すことはできません	
-d1462	Jerri	dialogue	meet0		あんたには男気ってもんがないのかい	
-d1463	Emmy	dialogue	meet0		姉さん[0000]・[0000]・[0000]・[0000]無事で	
-d1464	Jerri	dialogue	meet1		なんだい戻ってきちまったの。\n私を連れに来たのかい？	
-d1465	Ness	dialogue	meet1		すみませんが連れて行くことはできません	
-d1466	Jerri	dialogue	talk0		さすが私が見込んだ男だ	
-d1467	Jerri	dialogue	talk1		やるねぇ\n次はもっと頑張りなよ	
-d1468	Jerri	dialogue	talk2		余力は残して戦いなよ	
-d1469	Jerri	dialogue	talk3		気合を入れな！\n男だろ	
-d1470	Jerri	dialogue	talk4		これで終わりじゃない。\n気を抜くんじゃないよ	
-d1471	Jerri	dialogue	talk9		これで終わりじゃない\n気を抜くんじゃないよ	
+d1435	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1436	Jerri	dialogue	meet0		あ、あんた誰だい？	H-hey, who are you?
+d1437	Ness	dialogue	meet0		ここでバタフライという奴に\nサバイバルゲームをさせられています	Some guy called Butterfly is forcing\nme to play a survival game here.
+d1438	Jerri	dialogue	meet0		私はＴＨＸ９０９９\nジェリー	I'm THX9099, Jerri.
+d1439	Jerri	dialogue	meet0		ソードブルーの能力者さ	My ability is Sword Blue, hon.
+d1440	Jerri	dialogue	meet0		ここに来る前に化け物にあったかい？	Did you run into any monsters on your way here?
+d1441	Jerri	dialogue	meet0		そいつらには私らの特殊能力を\n応用した能力もあるみたいだよ	Seems some of their abilities\nwere adapted from ours.
+d1442	Ness	dialogue	meet0		応用ですか[0000]・[0000]・[0000]・[0000]	Adapted[0000].[0000].[0000].
+d1443	Jerri	dialogue	meet0		そうさ	That's right.
+d1444	Ness	dialogue	meet0		どうやって応用しているか知ってますか？	Do you know how they adapted them?
+d1445	Jerri	dialogue	meet0		細かい方法は知らないけどあいつら自体が\n私らの遺伝子をベースに造られたらしいから\nその段階でじゃないかな？	I ain't sure of the details, but I hear\nthose things were made from our genes.\nMaybe it was done then?
+d1446	Ness	dialogue	meet0		えっ、そんな！？	What? No way!?
+d1447	Jerri	dialogue	meet0		ああ、虫唾の走る話さ	Yeah, it makes my skin crawl.
+d1448	Jerri	dialogue	meet0		なぁ、あんた私をここから出せるんだろ？	Say, you can get me out of here, can't you?
+d1449	Ness	dialogue	meet0		あ、はい	Oh, yes.
+d1450	Jerri	dialogue	meet0		だったら出しておくれよ	Then let me out, hon.
+d1451	Jerri	dialogue	meet0		私の妹もここにいるんだ。\n酷い目にあっていないか心配なんだ！	My little sister's in here, too. I'm worried\nsick they've done something awful to her!
+d1452	Emmy	dialogue	meet0		あの[0000]・[0000]・[0000]・[0000]\n姉さん[0000]・[0000]・[0000]・[0000]ですか？	Um[0000].[0000].[0000]. Sis[0000].[0000].[0000]. Is that you?
+d1453	Jerri	dialogue	meet0		エミー、エミーじゃないかい！\n心配したよ	Emmy! If it ain't Emmy!\nI was worried about you, hon!
+d1454	Emmy	dialogue	meet0		姉さんなんですね？	It is you, isn't it, Sis?
+d1455	Jerri	dialogue	meet0		なんだい、その言い方は？	What kind of way to talk is that?
+d1456	Emmy	dialogue	meet0		ごめんなさい、記憶が曖昧だったので	I'm sorry. My memory was hazy.
+d1457	Jerri	dialogue	meet0		何て事だい[0000]・[0000]・[0000]・[0000]\nあんた、本当なのかい？	Oh, no[0000].[0000].[0000]. Hey, is that true?
+d1458	Ness	dialogue	meet0		ええ、僕が初めて会った時も\n自分の名前が分からない状態でした	Yes. When I first met her, she\ndidn't even know her own name.
+d1459	Jerri	dialogue	meet0		そうか、ならここから出してくれないかい？\n妹を１人にする訳にはいかないからさ！	I see. Then won't you let me out of here?\nI ain't about to leave my little sister all alone!
+d1460	Jerri	dialogue	meet0		任せな！	Leave it to me, hon!
+d1461	Ness	dialogue	meet0		すみませんが出すことはできません	I'm sorry, but I can't let you out.
+d1462	Jerri	dialogue	meet0		あんたには男気ってもんがないのかい	What, you ain't man enough to help me?
+d1463	Emmy	dialogue	meet0		姉さん[0000]・[0000]・[0000]・[0000]無事で	Sis[0000].[0000].[0000]. Stay safe.
+d1464	Jerri	dialogue	meet1		なんだい戻ってきちまったの。\n私を連れに来たのかい？	What, you came back?\nAre you here to take me with you?
+d1465	Ness	dialogue	meet1		すみませんが連れて行くことはできません	Sorry, but I can't take you with me.
+d1466	Jerri	dialogue	talk0		さすが私が見込んだ男だ	That's the man I took you for!
+d1467	Jerri	dialogue	talk1		やるねぇ\n次はもっと頑張りなよ	Not bad, hon! Try even harder next time.
+d1468	Jerri	dialogue	talk2		余力は残して戦いなよ	Keep some strength in\nreserve when you fight, hon.
+d1469	Jerri	dialogue	talk3		気合を入れな！\n男だろ	Put some spirit into it! Be a man!
+d1470	Jerri	dialogue	talk4		これで終わりじゃない。\n気を抜くんじゃないよ	This ain't the end of it.\nDon't you let your guard down.
+d1471	Jerri	dialogue	talk9		これで終わりじゃない\n気を抜くんじゃないよ	This ain't the end of it.\nDon't you let your guard down.

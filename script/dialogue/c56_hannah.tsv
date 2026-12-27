@@ -1,28 +1,28 @@
 id	speaker	box	scene	max	jp	en
-d1747	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1748	Hannah	dialogue	meet0		誰、また検査なの？\nもういい加減にしてよ	
-d1749	Ness	dialogue	meet0		検査？	
-d1750	Hannah	dialogue	meet0		ごめん、早とちりだったわ	
-d1751	Hannah	dialogue	meet0		この頃、無理矢理訳の分からない\n検査ばかりやらされていたから	
-d1752	Ness	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]君の名は？	
-d1753	Hannah	dialogue	meet0		私はＴＨＸ６０００\nハンナ	
-d1754	Hannah	dialogue	meet0		レーダーの能力者よ	
-d1755	Hannah	dialogue	meet0		何て事[0000]・[0000]・[0000]・[0000]	
-d1756	Ness	dialogue	meet0		んっ？	
-d1757	Hannah	dialogue	meet0		別な自分が他にいるなんて[0000]・[0000]・[0000]・[0000]。\nＯＲＩＺＯＮは私のクローンを作っていたのね	
-d1758	Ness	dialogue	meet0		彼女は君の姉妹じゃないのか？	
-d1759	Hannah	dialogue	meet0		違うわ、初めて会うもの	
-d1760	Hannah	dialogue	meet0		ネス、あなたは今何をしているの？	
-d1761	Ness	dialogue	meet0		ここでバタフライという奴に\nサバイバルゲームをやらされているんだ	
-d1762	Hannah	dialogue	meet0		サバイバルゲーム[0000]・[0000]・[0000]・[0000]	
-d1763	Ness	dialogue	meet0		ああ、これに勝たないと\nここにいる君達もみんな犠牲になる	
-d1764	Hannah	dialogue	meet0		あなたの力になるわ。\n私も手伝わせて！	
-d1765	Hannah	dialogue	meet0		サポート頑張るわ	
-d1766	Hannah	dialogue	meet0		ええ！	
-d1767	Hannah	dialogue	meet0		なぜ？\nどうして？	
-d1768	Hannah	dialogue	meet1		なんだい、\nやっぱり私の力が必要になったんだね	
-d1769	Hannah	dialogue	talk0		守ってくれて、ありがとう	
-d1770	Hannah	dialogue	talk1		まだまだ頑張るわ	
-d1771	Hannah	dialogue	talk2		ネス、強い！\n最高！	
-d1772	Hannah	dialogue	talk3		頼りにしてるんだから、頑張れ！	
-d1773	Hannah	dialogue	talk4		私は何時も後ろで\n応援しているから頑張ってね	
+d1747	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1748	Hannah	dialogue	meet0		誰、また検査なの？\nもういい加減にしてよ	Who is it? Another test? Give me a break already!
+d1749	Ness	dialogue	meet0		検査？	A test?
+d1750	Hannah	dialogue	meet0		ごめん、早とちりだったわ	Sorry, I jumped to conclusions.
+d1751	Hannah	dialogue	meet0		この頃、無理矢理訳の分からない\n検査ばかりやらされていたから	Lately they've done nothing but force me\nthrough tests that make no sense at all.
+d1752	Ness	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]君の名は？	I see[0000].[0000].[0000]. What's your name?
+d1753	Hannah	dialogue	meet0		私はＴＨＸ６０００\nハンナ	I'm THX6000, Hannah.
+d1754	Hannah	dialogue	meet0		レーダーの能力者よ	I have the Radar ability.
+d1755	Hannah	dialogue	meet0		何て事[0000]・[0000]・[0000]・[0000]	Oh, my God[0000].[0000].[0000].
+d1756	Ness	dialogue	meet0		んっ？	Hm?
+d1757	Hannah	dialogue	meet0		別な自分が他にいるなんて[0000]・[0000]・[0000]・[0000]。\nＯＲＩＺＯＮは私のクローンを作っていたのね	I can't believe there's another me[0000].[0000].[0000].\nSo ORIZON's been making clones of me.
+d1758	Ness	dialogue	meet0		彼女は君の姉妹じゃないのか？	Isn't she your sister?
+d1759	Hannah	dialogue	meet0		違うわ、初めて会うもの	No. I've never met her before.
+d1760	Hannah	dialogue	meet0		ネス、あなたは今何をしているの？	Ness, what are you doing now?
+d1761	Ness	dialogue	meet0		ここでバタフライという奴に\nサバイバルゲームをやらされているんだ	Some guy called Butterfly is forcing\nme to play a survival game here.
+d1762	Hannah	dialogue	meet0		サバイバルゲーム[0000]・[0000]・[0000]・[0000]	A survival game[0000].[0000].[0000].
+d1763	Ness	dialogue	meet0		ああ、これに勝たないと\nここにいる君達もみんな犠牲になる	Yeah. If I don't win it, all of you\nhere will be sacrificed, too.
+d1764	Hannah	dialogue	meet0		あなたの力になるわ。\n私も手伝わせて！	I'll help you. Let me do my part, too!
+d1765	Hannah	dialogue	meet0		サポート頑張るわ	I'll do my best to support you!
+d1766	Hannah	dialogue	meet0		ええ！	Yes!
+d1767	Hannah	dialogue	meet0		なぜ？\nどうして？	Why? How come?
+d1768	Hannah	dialogue	meet1		なんだい、\nやっぱり私の力が必要になったんだね	What's this? So you do need my power after all!
+d1769	Hannah	dialogue	talk0		守ってくれて、ありがとう	Thanks for protecting me!
+d1770	Hannah	dialogue	talk1		まだまだ頑張るわ	I've still got plenty of fight left in me!
+d1771	Hannah	dialogue	talk2		ネス、強い！\n最高！	Ness, you're so strong! You're the best!
+d1772	Hannah	dialogue	talk3		頼りにしてるんだから、頑張れ！	I'm relying on you, so go for it!
+d1773	Hannah	dialogue	talk4		私は何時も後ろで\n応援しているから頑張ってね	I'm always behind you,\ncheering you on, so do your best!

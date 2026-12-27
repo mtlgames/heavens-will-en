@@ -1,36 +1,36 @@
 id	speaker	box	scene	max	jp	en
-d0306	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0307	Sally	dialogue	meet0		あ[0000]・[0000]・[0000]・[0000]あなたは	
-d0308	Ness	dialogue	meet0		時間がありません。\n僕の話を聞いてくれますか[0000]・[0000]・[0000]・[0000]？	
-d0309	Sally	dialogue	meet0		あなたは選ばれた人ですか？	
-d0310	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	
-d0311	Ness	dialogue	meet0		過去の記憶を消されているので\n自分の事はわかりません	
-d0312	Sally	dialogue	meet0		私はＴＨＸ９１９０\nサリーです	
-d0313	Sally/Jose	dialogue	meet0		あなたは何故ここに？	
-d0314	Ness	dialogue	meet0		わからない[0000]・[0000]・[0000]・[0000]。\n気がつくとここに[0000]・[0000]・[0000]・[0000]	
-d0315	Ness	dialogue	meet0		バタフライという男に\nサバイバルゲームをやらされているんだ	
-d0316	Sally	dialogue	meet0		彼のゲーム[0000]・[0000]・[0000]・[0000]。\nそう[0000]・[0000]・[0000]・[0000]、あなたを試しているのね	
-d0317	Sally	dialogue	meet0		私にはレーダーの力があるの	
-d0318	Sally	dialogue	meet0		協力させて下さい	
-d0319	Erica/Dolly	dialogue	meet0		姉さん！	
-d0320	Sally	dialogue	meet0		[0000]・[0000]・[0000]・[0000]エリカ？	
-d0321	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]君の姉さん？	
-d0322	Erica/Sally/Ness	dialogue	meet0		はい	
-d0323	Sally	dialogue	meet0		エリカ、よく無事だったわね？	
-d0324	Erica	dialogue	meet0		彼に護ってもらったの	
-d0325	Erica	dialogue	meet0		彼はネス。実験の対象者よ。\n私もここを出たくて力を貸しているの	
-d0326	Erica	dialogue	meet0		ここで姉さんに会ったのは\n神のお導きね	
-d0327	Sally	dialogue	meet0		そうだったの[0000]・[0000]・[0000]・[0000]	
-d0328	Sally	dialogue	meet0		ネス、\n私にはレーダーの力があります	
-d0329	Sally	dialogue	meet0		エリカと一緒に協力させて下さい	
-d0330	Ness	dialogue	meet0		すまないが今は無理だ	
-d0331	Sally	dialogue	meet0		あなたの無事を祈っているわ	
-d0332	Erica	dialogue	meet0		姉さん、無事を祈っているわ	
-d0333	Sally	dialogue	meet1		今度こそ、連れていって！\nお願い[0000]・[0000]・[0000]・[0000]協力させて下さい	
-d0334	Sally	dialogue	talk0		強いのですね	
-d0335	Sally	dialogue	talk1		次の階も頑張りましょう	
-d0336	Sally	dialogue	talk2		最後まで気を引き締めて	
-d0337	Sally	dialogue	talk3		私は手助けしか出来ないけど[0000]・[0000]・[0000]・[0000]、\n決して諦めないわ	
-d0338	Sally	dialogue	talk4		順調に進んでいますね	
-d0339	Sally	dialogue	talk5		出口まで頑張りましょう	
-d0340	Sally	dialogue	talk8		私は手助けしか出来ないけど[0000]・[0000]・[0000]・[0000]、\n決して諦めないわ	
+d0306	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0307	Sally	dialogue	meet0		あ[0000]・[0000]・[0000]・[0000]あなたは	Oh[0000].[0000].[0000]. You're...
+d0308	Ness	dialogue	meet0		時間がありません。\n僕の話を聞いてくれますか[0000]・[0000]・[0000]・[0000]？	There isn't much time.\nWill you please hear me out[0000].[0000].[0000].?
+d0309	Sally	dialogue	meet0		あなたは選ばれた人ですか？	Are you the one who was chosen?
+d0310	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	I'm Ness[0000].[0000].[0000].
+d0311	Ness	dialogue	meet0		過去の記憶を消されているので\n自分の事はわかりません	My memories of the past have been erased,\nso I don't know anything about myself.
+d0312	Sally	dialogue	meet0		私はＴＨＸ９１９０\nサリーです	I'm THX9190, Sally.
+d0313	Sally/Jose	dialogue	meet0		あなたは何故ここに？	Why are you here?
+d0314	Ness	dialogue	meet0		わからない[0000]・[0000]・[0000]・[0000]。\n気がつくとここに[0000]・[0000]・[0000]・[0000]	I don't know[0000].[0000].[0000]. When I came to, I was here[0000].[0000].[0000].
+d0315	Ness	dialogue	meet0		バタフライという男に\nサバイバルゲームをやらされているんだ	A man called Butterfly is forcing\nme to play a survival game.
+d0316	Sally	dialogue	meet0		彼のゲーム[0000]・[0000]・[0000]・[0000]。\nそう[0000]・[0000]・[0000]・[0000]、あなたを試しているのね	His game[0000].[0000].[0000]. I see[0000].[0000].[0000]. He's testing you.
+d0317	Sally	dialogue	meet0		私にはレーダーの力があるの	I have the power of Radar.
+d0318	Sally	dialogue	meet0		協力させて下さい	Please, let me help you.
+d0319	Erica/Dolly	dialogue	meet0		姉さん！	Sis!
+d0320	Sally	dialogue	meet0		[0000]・[0000]・[0000]・[0000]エリカ？	[0000].[0000].[0000].Erica?
+d0321	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]君の姉さん？	[0000].[0000].[0000].Your big sister?
+d0322	Erica/Sally/Ness	dialogue	meet0		はい	Yes.
+d0323	Sally	dialogue	meet0		エリカ、よく無事だったわね？	Erica! How did you manage to stay safe?
+d0324	Erica	dialogue	meet0		彼に護ってもらったの	He protected me.
+d0325	Erica	dialogue	meet0		彼はネス。実験の対象者よ。\n私もここを出たくて力を貸しているの	This is Ness. He's the test subject. I want to get\nout of here too, so I'm lending him my power.
+d0326	Erica	dialogue	meet0		ここで姉さんに会ったのは\n神のお導きね	God must have guided me to you, Sis.
+d0327	Sally	dialogue	meet0		そうだったの[0000]・[0000]・[0000]・[0000]	So that's what happened[0000].[0000].[0000].
+d0328	Sally	dialogue	meet0		ネス、\n私にはレーダーの力があります	Ness, I have the power of Radar.
+d0329	Sally	dialogue	meet0		エリカと一緒に協力させて下さい	Please let me help you alongside Erica.
+d0330	Ness	dialogue	meet0		すまないが今は無理だ	Sorry, but I can't take you with me now.
+d0331	Sally	dialogue	meet0		あなたの無事を祈っているわ	I will be praying for your safety.
+d0332	Erica	dialogue	meet0		姉さん、無事を祈っているわ	Sis, I'll be praying for your safety.
+d0333	Sally	dialogue	meet1		今度こそ、連れていって！\nお願い[0000]・[0000]・[0000]・[0000]協力させて下さい	This time, please take me with you!\nI beg you[0000].[0000].[0000]. Let me help you.
+d0334	Sally	dialogue	talk0		強いのですね	You're very strong.
+d0335	Sally	dialogue	talk1		次の階も頑張りましょう	Let's do our best on the next floor, too.
+d0336	Sally	dialogue	talk2		最後まで気を引き締めて	Please stay focused until the very end.
+d0337	Sally	dialogue	talk3		私は手助けしか出来ないけど[0000]・[0000]・[0000]・[0000]、\n決して諦めないわ	All I can do is lend a hand,\nbut[0000].[0000].[0000]. I will never give up.
+d0338	Sally	dialogue	talk4		順調に進んでいますね	We're making good progress.
+d0339	Sally	dialogue	talk5		出口まで頑張りましょう	Let's keep doing our best until we reach the exit.
+d0340	Sally	dialogue	talk8		私は手助けしか出来ないけど[0000]・[0000]・[0000]・[0000]、\n決して諦めないわ	All I can do is lend a hand,\nbut[0000].[0000].[0000]. I will never give up.

@@ -1,34 +1,34 @@
 id	speaker	box	scene	max	jp	en
-d1799	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1800	Jose	dialogue	meet0		私は被験者ＴＨＸ４２１８\nジュゼ	
-d1801	Noah	dialogue	meet0		兄さん、良かった無事で	
-d1802	Jose	dialogue	meet0		ノア、よくここまで来られたな	
-d1803	Noah	dialogue	meet0		ああ、ここにいるネスに連れて来てもらった	
-d1804	Jose	dialogue	meet0		ネス、弟に会えた礼を言います	
-d1805	Ness	dialogue	meet0		いえ、ここであなたに会ったのは\n偶然ですから	
-d1806	Jose	dialogue	meet0		では、他にどんな目的が？	
-d1807	Ness	dialogue	meet0		今僕はバタフライという奴に\nサバイバルゲームをやらされているんだ	
-d1808	Jose	dialogue	meet0		サバイバルゲーム[0000]・[0000]・[0000]・[0000]	
-d1809	Ness	dialogue	meet0		やらなければ僕も君達も殺すと言われている	
-d1810	Jose	dialogue	meet0		バタフライの言っている事を\n信用しているのか？	
-d1811	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]それは信用するというより、\nやるしかなかった	
-d1812	Jose	dialogue	meet0		ではこの先、最悪の展開もありえるね	
-d1813	Ness	dialogue	meet0		最悪の展開[0000]・[0000]・[0000]・[0000]？	
-d1814	Jose	dialogue	meet0		死だよ	
-d1815	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]	
-d1816	Jose	dialogue	meet0		覚悟だけはしておいた方がいい	
-d1817	Jose	dialogue	meet0		私には弟がいます	
-d1818	Ness	dialogue	meet0		弟ですか？	
-d1819	Jose	dialogue	meet0		私は死を覚悟していたけれども、\n君と会って弟に会いたくなりました	
-d1820	Jose	dialogue	meet0		ネス、私は死を覚悟していたけれども\n弟や君と会って生きる希望が持てました	
-d1821	Jose	dialogue	meet0		私をここから出してくれないか？	
-d1822	Jose	dialogue	meet0		お互い生き残れるといいですね	
-d1823	Jose	dialogue	meet0		分かりました[0000]・[0000]・[0000]・[0000]。\n私はここで死を待ちます	
-d1824	Noah	dialogue	meet0		ふざけるな！\n兄さんを置いて行くなんて！	
-d1825	Jose	dialogue	meet1		今度は連れて行ってくれますか？	
-d1826	Jose	dialogue	meet1		分かりました[0000]・[0000]・[0000]・[0000]。\n私はここで死を待ちます	
-d1827	Jose	dialogue	talk0		体力の減少には一番気を付けて下さい	
-d1828	Jose	dialogue	talk1		注意を怠ると死に繋がりますよ	
-d1829	Jose	dialogue	talk2		死はいつも隣り合わせと\n考えておいた方がいいですよ	
-d1830	Jose	dialogue	talk3		最後の最後まで気を抜かないで下さい	
-d1831	Jose	dialogue	talk4		強さを過信しないように	
+d1799	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1800	Jose	dialogue	meet0		私は被験者ＴＨＸ４２１８\nジュゼ	I'm test subject THX4218, Jose.
+d1801	Noah	dialogue	meet0		兄さん、良かった無事で	Brother, thank goodness you're safe.
+d1802	Jose	dialogue	meet0		ノア、よくここまで来られたな	Noah. You did well to make it this far.
+d1803	Noah	dialogue	meet0		ああ、ここにいるネスに連れて来てもらった	Yeah. Ness here brought me with him.
+d1804	Jose	dialogue	meet0		ネス、弟に会えた礼を言います	Ness, you have my thanks for\nletting me see my brother.
+d1805	Ness	dialogue	meet0		いえ、ここであなたに会ったのは\n偶然ですから	Not at all. It was only by\nchance that I met you here.
+d1806	Jose	dialogue	meet0		では、他にどんな目的が？	Then what other purpose do you have?
+d1807	Ness	dialogue	meet0		今僕はバタフライという奴に\nサバイバルゲームをやらされているんだ	Right now, some guy called Butterfly\nis forcing me to play a survival game.
+d1808	Jose	dialogue	meet0		サバイバルゲーム[0000]・[0000]・[0000]・[0000]	A survival game[0000].[0000].[0000].
+d1809	Ness	dialogue	meet0		やらなければ僕も君達も殺すと言われている	I've been told that if I don't play,\nhe'll kill me and all of you, too.
+d1810	Jose	dialogue	meet0		バタフライの言っている事を\n信用しているのか？	Do you trust what Butterfly says?
+d1811	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]それは信用するというより、\nやるしかなかった	[0000].[0000].[0000].It's not so much that I trust him.\nI had no choice but to do it.
+d1812	Jose	dialogue	meet0		ではこの先、最悪の展開もありえるね	Then the worst may well lie ahead.
+d1813	Ness	dialogue	meet0		最悪の展開[0000]・[0000]・[0000]・[0000]？	The worst[0000].[0000].[0000].?
+d1814	Jose	dialogue	meet0		死だよ	Death.
+d1815	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]	[0000].[0000].[0000].
+d1816	Jose	dialogue	meet0		覚悟だけはしておいた方がいい	You should at least be prepared for it.
+d1817	Jose	dialogue	meet0		私には弟がいます	I have a younger brother.
+d1818	Ness	dialogue	meet0		弟ですか？	A brother?
+d1819	Jose	dialogue	meet0		私は死を覚悟していたけれども、\n君と会って弟に会いたくなりました	I was prepared for death, but meeting\nyou has made me want to see my brother.
+d1820	Jose	dialogue	meet0		ネス、私は死を覚悟していたけれども\n弟や君と会って生きる希望が持てました	Ness, I was prepared to die, but seeing you\nand my brother has given me hope again.
+d1821	Jose	dialogue	meet0		私をここから出してくれないか？	Won't you let me out of here?
+d1822	Jose	dialogue	meet0		お互い生き残れるといいですね	I hope we both survive.
+d1823	Jose	dialogue	meet0		分かりました[0000]・[0000]・[0000]・[0000]。\n私はここで死を待ちます	I understand[0000].[0000].[0000]. I'll wait here for death.
+d1824	Noah	dialogue	meet0		ふざけるな！\n兄さんを置いて行くなんて！	Don't give me that! How can\nyou leave my brother behind!?
+d1825	Jose	dialogue	meet1		今度は連れて行ってくれますか？	Will you take me with you this time?
+d1826	Jose	dialogue	meet1		分かりました[0000]・[0000]・[0000]・[0000]。\n私はここで死を待ちます	I understand[0000].[0000].[0000]. I'll wait here for death.
+d1827	Jose	dialogue	talk0		体力の減少には一番気を付けて下さい	Above all, please watch out\nfor your strength running low.
+d1828	Jose	dialogue	talk1		注意を怠ると死に繋がりますよ	Carelessness leads to death, you know.
+d1829	Jose	dialogue	talk2		死はいつも隣り合わせと\n考えておいた方がいいですよ	You'd do well to think of death\nas always being right beside you.
+d1830	Jose	dialogue	talk3		最後の最後まで気を抜かないで下さい	Please stay on your guard until the very, very end.
+d1831	Jose	dialogue	talk4		強さを過信しないように	Don't put too much faith in your own strength.

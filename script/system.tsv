@@ -1,6 +1,6 @@
 id	speaker	box	scene	max	jp	en
-x0AA724		save_title			セーブデータ	
-x0B8154		save_detail			プレイ時間　%02d:%02d:%02d\n%d周目\n%dステージクリア\n	
+x0AA724		save_title			セーブデータ	Save Data
+x0B8154		save_detail			プレイ時間　%02d:%02d:%02d\n%d周目\n%dステージクリア\n	Play time: %02d:%02d:%02d\nPlaythrough %d\nStages cleared: %d\n
 x0B818C		unused			このゲームを終了して\n大江戸ランドメニューに戻りますか？	
 x0B81C4		unused			ムービーシアターを出て\n大江戸ランドメニューに戻りますか？	
 x0B8200		unused			対戦の館を出て\n大江戸ランドメニューに戻りますか？	
@@ -23,7 +23,7 @@ x0B8630		unused			×戻る
 x0B8638		unused			◎Ｂ戻る	
 x0B8644		unused			×戻る　○決定	
 x0B8654		unused			セーブデータが壊れています。◎Ｂ	
-x1D228C		prompt			このＥＯを戦闘に連れて行きますか？	
-x1D22B0		prompt			ＥＯを連れて行けるのは３人までです\nすでにいるＥＯと入れ替えて下さい	
-x1D22F4		prompt			新しいＥＯを連れていくのを\nやめますか？	
-x1D231C		prompt			このＥＯでよろしいですか？	
+x1D228C		prompt			このＥＯを戦闘に連れて行きますか？	Take this EO into battle?
+x1D22B0		prompt			ＥＯを連れて行けるのは３人までです\nすでにいるＥＯと入れ替えて下さい	You can take up to 3 EOs with you.\nSwap out one you already have.
+x1D22F4		prompt			新しいＥＯを連れていくのを\nやめますか？	Give up on taking the new EO?
+x1D231C		prompt			このＥＯでよろしいですか？	Is this EO all right?

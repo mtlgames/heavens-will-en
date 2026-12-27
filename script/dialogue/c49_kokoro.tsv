@@ -1,34 +1,34 @@
 id	speaker	box	scene	max	jp	en
-d1540	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1541	Kokoro	dialogue	meet0		げほっ、げほっ、げほっ	
-d1542	Kokoro	dialogue	meet0		だ、大丈夫です	
-d1543	Jim	dialogue	meet0		兄さん、ご無事でしたか	
-d1544	Kokoro	dialogue	meet0		ジム、お前も無事でよかった	
-d1545	Jim	dialogue	meet0		ええ、こちらのネスのお蔭で\nここまで来る事が出来ました	
-d1546	Kokoro	dialogue	meet0		私はＴＨＸ４２１０\nココロ	
-d1547	Kokoro	dialogue	meet0		そうか、君も実験の被験者だね	
-d1548	Kokoro	dialogue	meet0		ＯＲＩＺＯＮという企業について\n知っているかい？	
-d1549	Ness	dialogue	meet0		いいえ、僕は記憶がないので	
-d1550	Kokoro	dialogue	meet0		ＯＲＩＺＯＮは軍産複合体につながる\n兵器メーカーの一つさ	
-d1551	Ness	dialogue	meet0		軍が関わっているのか	
-d1552	Kokoro/Orlando	dialogue	meet0		そうだ	
-d1553	Kokoro	dialogue	meet0		奴らはそのお蔭で\n非合法な事も平気で行っている	
-d1554	Kokoro	dialogue	meet0		それに政府も関わっているから\n世間では表沙汰にはならない	
-d1555	Ness	dialogue	meet0		奴らは何をしようとしているんだ？	
-d1556	Kokoro	dialogue	meet0		分からない	
-d1557	Kokoro	dialogue	meet0		何かの実験ではないかと思う	
-d1558	Kokoro	dialogue	meet0		私は弟と一緒にここに連れてこられたんだ	
-d1559	Ness	dialogue	meet0		弟さんもですか	
-d1560	Kokoro	dialogue	meet0		私は弟の事が知りたい。\nここから出してはくれないか？	
-d1561	Kokoro	dialogue	meet0		私は奴らが何をしようとしているか\n知りたいのです	
-d1562	Kokoro	dialogue	meet0		ここから連れ出してはもらえませんか？	
-d1563	Kokoro	dialogue	meet0		それはもう、\nこちらこそお願いする	
-d1564	Kokoro	dialogue	meet0		分かりました[0000]・[0000]・[0000]・[0000]	
-d1565	Jim	dialogue	meet0		兄さん、生きてお会いしましょう	
-d1566	Kokoro	dialogue	meet1		私の力が必要となったのですか？	
-d1567	Kokoro	dialogue	meet1		分かりました[0000]・[0000]・[0000]・[0000]	
-d1568	Kokoro	dialogue	talk0		命は大切にして下さい	
-d1569	Kokoro	dialogue	talk1		次は一段と厳しい戦いになるでしょう。\n覚悟は宜しいですか？	
-d1570	Kokoro	dialogue	talk2		疲れを溜めないように気を付けて下さい	
-d1571	Kokoro	dialogue	talk3		集中力を切らさないようにして下さい	
-d1572	Kokoro	dialogue	talk4		ゆめゆめ油断なきように	
+d1540	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1541	Kokoro	dialogue	meet0		げほっ、げほっ、げほっ	*cough* *cough* *cough*
+d1542	Kokoro	dialogue	meet0		だ、大丈夫です	I-I'm all right.
+d1543	Jim	dialogue	meet0		兄さん、ご無事でしたか	Brother, you are safe!
+d1544	Kokoro	dialogue	meet0		ジム、お前も無事でよかった	Jim, I'm glad that you're safe, too.
+d1545	Jim	dialogue	meet0		ええ、こちらのネスのお蔭で\nここまで来る事が出来ました	Yes. It is thanks to Ness here\nthat I was able to come this far.
+d1546	Kokoro	dialogue	meet0		私はＴＨＸ４２１０\nココロ	I am THX4210, Kokoro.
+d1547	Kokoro	dialogue	meet0		そうか、君も実験の被験者だね	I see. So you are a test subject, too.
+d1548	Kokoro	dialogue	meet0		ＯＲＩＺＯＮという企業について\n知っているかい？	Do you know of a corporation called ORIZON?
+d1549	Ness	dialogue	meet0		いいえ、僕は記憶がないので	No. I've lost my memory.
+d1550	Kokoro	dialogue	meet0		ＯＲＩＺＯＮは軍産複合体につながる\n兵器メーカーの一つさ	ORIZON is one of the weapons makers\ntied to the military-industrial complex.
+d1551	Ness	dialogue	meet0		軍が関わっているのか	So the military's involved?
+d1552	Kokoro/Orlando	dialogue	meet0		そうだ	That's right.
+d1553	Kokoro	dialogue	meet0		奴らはそのお蔭で\n非合法な事も平気で行っている	Thanks to that, they do illegal\nthings without a second thought.
+d1554	Kokoro	dialogue	meet0		それに政府も関わっているから\n世間では表沙汰にはならない	And as the government is involved as\nwell, none of it ever comes to light.
+d1555	Ness	dialogue	meet0		奴らは何をしようとしているんだ？	What are they trying to do?
+d1556	Kokoro	dialogue	meet0		分からない	I do not know.
+d1557	Kokoro	dialogue	meet0		何かの実験ではないかと思う	I believe it may be some kind of experiment.
+d1558	Kokoro	dialogue	meet0		私は弟と一緒にここに連れてこられたんだ	I was brought here together\nwith my younger brother.
+d1559	Ness	dialogue	meet0		弟さんもですか	Your brother, too?
+d1560	Kokoro	dialogue	meet0		私は弟の事が知りたい。\nここから出してはくれないか？	I want to know what has become of my brother.\nWill you not let me out of here?
+d1561	Kokoro	dialogue	meet0		私は奴らが何をしようとしているか\n知りたいのです	I want to know what it is they are trying to do.
+d1562	Kokoro	dialogue	meet0		ここから連れ出してはもらえませんか？	Will you not take me out of here?
+d1563	Kokoro	dialogue	meet0		それはもう、\nこちらこそお願いする	But of course. It is I who should be asking you.
+d1564	Kokoro	dialogue	meet0		分かりました[0000]・[0000]・[0000]・[0000]	I understand[0000].[0000].[0000].
+d1565	Jim	dialogue	meet0		兄さん、生きてお会いしましょう	Brother, let us both live to meet again.
+d1566	Kokoro	dialogue	meet1		私の力が必要となったのですか？	Do you need my power now?
+d1567	Kokoro	dialogue	meet1		分かりました[0000]・[0000]・[0000]・[0000]	I understand[0000].[0000].[0000].
+d1568	Kokoro	dialogue	talk0		命は大切にして下さい	Please value your life.
+d1569	Kokoro	dialogue	talk1		次は一段と厳しい戦いになるでしょう。\n覚悟は宜しいですか？	The next battle will surely be harsher still.\nAre you prepared for it?
+d1570	Kokoro	dialogue	talk2		疲れを溜めないように気を付けて下さい	Please take care not to wear yourself out.
+d1571	Kokoro	dialogue	talk3		集中力を切らさないようにして下さい	Please do not lose your concentration.
+d1572	Kokoro	dialogue	talk4		ゆめゆめ油断なきように	Never, ever let down your guard.

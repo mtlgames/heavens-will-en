@@ -1,55 +1,55 @@
 id	speaker	box	scene	max	jp	en
-d0000	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0001	Tia	dialogue	meet0		私は被験者ＴＨＸ７０２１\nティアよ	
-d0002	Ness	dialogue	meet0		ここで何してる？	
-d0003	Ness	dialogue	meet0		ここはいったい何なんだ？	
-d0004	Tia	dialogue	meet0		ここから出して[0000]・[0000]・[0000]・[0000]怖い	
-d0005	Ness	dialogue	meet0		何に怯えているの？	
-d0006	Tia	dialogue	meet0		私達はみんなそうよ	
-d0007	Tia	dialogue	meet0		怯えているの。\n何か計りしれないものから	
-d0008	Ness	dialogue	meet0		私達[0000]・[0000]・[0000]・[0000]\n君はここの事を知っているの？	
-d0009	Ness	dialogue	meet0		君達はいったい何？	
-d0010	Tia	dialogue	meet0		私たちはＥＯと呼ばれているわ	
-d0011	Ness	dialogue	meet0		ＥＯ[0000]・[0000]・[0000]・[0000]	
-d0012	Tia	dialogue	meet0		ＥＯはエクスペリメント・オブジェクト	
-d0013	Tia	dialogue	meet0		実験対象物の事よ。\n私たちは実験の道具なの	
-d0014	Ness	dialogue	meet0		そこから出られないの？	
-d0015	Tia	dialogue	meet0		特殊防護バリアーで囲われて\n逃げられないようにされているわ	
-d0016	Ness	dialogue	meet0		俺はどうすればいい？	
-d0017	Tia	dialogue	meet0		彼がゲームを始めたのね	
-d0018	Ness	dialogue	meet0		奴を知っているのか？\nバタフライっていう男を[0000]・[0000]・[0000]・[0000]	
-d0019	Tia	dialogue	meet0		全部は知らない。\n多分私達は記憶を部分的に消されているから	
-d0020	Tia	dialogue	meet0		でも他に知っている人がいるはずよ	
-d0021	Ness	dialogue	meet0		バタフライは君達が\n僕の助けになってくれると言っていた	
-d0022	Tia/Rafa	dialogue	meet0		そうよ	
-d0023	Tia	dialogue	meet0		あなたが身に付けている物のほとんどは\nあなたの時代の人は知らないものばかりのはずよ	
-d0024	Ness	dialogue	meet0		コスプレだと思っていたよ。\nでもこの武器だとかほんとに使えるの？	
-d0025	Tia	dialogue	meet0		使えるわ	
-d0026	Tia	dialogue	meet0		そして私達はその武器の能力を変化させたり\n強化させたりする事が出来る	
-d0027	Ness	dialogue	meet0		武器の能力を変化[0000]・[0000]・[0000]・[0000]	
-d0028	Tia	dialogue	meet0		その武器はＯＶＥＲ　ＵＮＩＴＹ（超効率）\nという技術から開発されたものよ	
-d0029	Ness	dialogue	meet0		ＯＶＥＲ　ＵＮＩＴＹ[0000]・[0000]・[0000]・[0000]\n武器の能力を変化？	
-d0030	Tia	dialogue	meet0		ゼロポイント・エネルギー[0000]・[0000]・[0000]・[0000]\nフリーエネルギーの事よ	
-d0031	Ness	dialogue	meet0		ゼロポイント・エネルギー[0000]・[0000]・[0000]・[0000]？	
-d0032	Ness	dialogue	meet0		何の事だ？\n聞いた事もない	
-d0033	Tia	dialogue	meet0		時間がないわ。\nここから出してくれたら、\n私の力を貸してあげる	
-d0034	Tia	dialogue	meet0		その武器は武器単体でも当然使用できるけど、\n私があなたのそばについている事で\nその武器の能力を強化させてあげられるわ	
-d0035	Ness	dialogue	meet0		武器を強化[0000]・[0000]・[0000]・[0000]	
-d0036	Tia	dialogue	meet0		私達はそういうふうに作られたのよ	
-d0037	Tia	dialogue	meet0		私の力はガンブルー	
-d0038	Tia	dialogue	meet0		あなたが持つ銃のパワーに\n特殊磁気を加えてあげられる	
-d0039	Tia	dialogue	meet0		あなたが闘う敵を\nその磁気で破壊出来るわ	
-d0040	Ness	dialogue	meet0		君たちを防護バリアーの外に出すためには\nどうすればいい[0000]・[0000]・[0000]・[0000]？	
-d0041	Tia	dialogue	meet0		あなたが必要なＥＯを連れていく事を\n決めれば解除出来るわ	
-d0042	Ness	dialogue	meet0		ここを脱出するために\n僕に力を貸してくれないか？	
-d0043	Tia	dialogue	meet0		わかった[0000]・[0000]・[0000]・[0000]\nやってみるわ	
-d0044	Ness	dialogue	meet0		すまないが、一緒に行くことは無理だ	
-d0045	Tia	dialogue	meet0		そんな、私怖い[0000]・[0000]・[0000]・[0000]	
-d0046	Tia	dialogue	meet1		やっぱり来てくれた[0000]・[0000]・[0000]・[0000]	
-d0047	Tia	dialogue	meet1		わかった[0000]・[0000]・[0000]・[0000]\nやってみるわ	
-d0048	Tia	dialogue	meet1		そんな、私怖い[0000]・[0000]・[0000]・[0000]	
-d0049	Tia	dialogue	talk0		あなたなら出来るわ	
-d0050	Tia	dialogue	talk1		気を抜いちゃだめよ	
-d0051	Tia	dialogue	talk2		あせらないでね	
-d0052	Tia	dialogue	talk3		あなたすごいわ	
-d0053	Tia	dialogue	talk4		私がんばるわ	
+d0000	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0001	Tia	dialogue	meet0		私は被験者ＴＨＸ７０２１\nティアよ	I'm test subject THX7021, Tia.
+d0002	Ness	dialogue	meet0		ここで何してる？	What are you doing here?
+d0003	Ness	dialogue	meet0		ここはいったい何なんだ？	What is this place?
+d0004	Tia	dialogue	meet0		ここから出して[0000]・[0000]・[0000]・[0000]怖い	Let me out of here[0000].[0000].[0000].I'm scared.
+d0005	Ness	dialogue	meet0		何に怯えているの？	What are you so afraid of?
+d0006	Tia	dialogue	meet0		私達はみんなそうよ	All of us here are the same.
+d0007	Tia	dialogue	meet0		怯えているの。\n何か計りしれないものから	We're terrified. Of something\nbeyond our understanding.
+d0008	Ness	dialogue	meet0		私達[0000]・[0000]・[0000]・[0000]\n君はここの事を知っているの？	"We"[0000].[0000].[0000]. Do you know about this place?
+d0009	Ness	dialogue	meet0		君達はいったい何？	What are you people?
+d0010	Tia	dialogue	meet0		私たちはＥＯと呼ばれているわ	They call us EOs.
+d0011	Ness	dialogue	meet0		ＥＯ[0000]・[0000]・[0000]・[0000]	EOs[0000].[0000].[0000].
+d0012	Tia	dialogue	meet0		ＥＯはエクスペリメント・オブジェクト	EO stands for Experiment Object.
+d0013	Tia	dialogue	meet0		実験対象物の事よ。\n私たちは実験の道具なの	It means an object used in experiments.\nWe're just tools for their experiments.
+d0014	Ness	dialogue	meet0		そこから出られないの？	You can't get out of there?
+d0015	Tia	dialogue	meet0		特殊防護バリアーで囲われて\n逃げられないようにされているわ	Special protective barriers\nkeep us from escaping.
+d0016	Ness	dialogue	meet0		俺はどうすればいい？	What am I supposed to do?
+d0017	Tia	dialogue	meet0		彼がゲームを始めたのね	So he's started the game.
+d0018	Ness	dialogue	meet0		奴を知っているのか？\nバタフライっていう男を[0000]・[0000]・[0000]・[0000]	You know him? A man called Butterfly[0000].[0000].[0000].
+d0019	Tia	dialogue	meet0		全部は知らない。\n多分私達は記憶を部分的に消されているから	Not everything. I think they've\nerased parts of our memories.
+d0020	Tia	dialogue	meet0		でも他に知っている人がいるはずよ	But there should be others who know more.
+d0021	Ness	dialogue	meet0		バタフライは君達が\n僕の助けになってくれると言っていた	Butterfly said you'd all help me.
+d0022	Tia/Rafa	dialogue	meet0		そうよ	That's right.
+d0023	Tia	dialogue	meet0		あなたが身に付けている物のほとんどは\nあなたの時代の人は知らないものばかりのはずよ	People from your time probably wouldn't\nrecognize most of what you're wearing.
+d0024	Ness	dialogue	meet0		コスプレだと思っていたよ。\nでもこの武器だとかほんとに使えるの？	I thought it was cosplay.\nBut does this weapon actually work?
+d0025	Tia	dialogue	meet0		使えるわ	They work.
+d0026	Tia	dialogue	meet0		そして私達はその武器の能力を変化させたり\n強化させたりする事が出来る	And we can change that weapon's\nabilities, or make them stronger.
+d0027	Ness	dialogue	meet0		武器の能力を変化[0000]・[0000]・[0000]・[0000]	Change the weapon's abilities[0000].[0000].[0000].
+d0028	Tia	dialogue	meet0		その武器はＯＶＥＲ　ＵＮＩＴＹ（超効率）\nという技術から開発されたものよ	That weapon was developed from a technology\ncalled OVER UNITY (super-efficiency).
+d0029	Ness	dialogue	meet0		ＯＶＥＲ　ＵＮＩＴＹ[0000]・[0000]・[0000]・[0000]\n武器の能力を変化？	OVER UNITY[0000].[0000].[0000]. Change the weapon's abilities?
+d0030	Tia	dialogue	meet0		ゼロポイント・エネルギー[0000]・[0000]・[0000]・[0000]\nフリーエネルギーの事よ	Zero-point energy[0000].[0000].[0000]. In other words, free energy.
+d0031	Ness	dialogue	meet0		ゼロポイント・エネルギー[0000]・[0000]・[0000]・[0000]？	Zero-point energy[0000].[0000].[0000].?
+d0032	Ness	dialogue	meet0		何の事だ？\n聞いた事もない	What's that? I've never even heard of it.
+d0033	Tia	dialogue	meet0		時間がないわ。\nここから出してくれたら、\n私の力を貸してあげる	There's no time. If you let me out\nof here, I'll lend you my power.
+d0034	Tia	dialogue	meet0		その武器は武器単体でも当然使用できるけど、\n私があなたのそばについている事で\nその武器の能力を強化させてあげられるわ	Of course you can use it on your own.\nBut if I'm with you, I can strengthen its abilities.
+d0035	Ness	dialogue	meet0		武器を強化[0000]・[0000]・[0000]・[0000]	Strengthen the weapon[0000].[0000].[0000].
+d0036	Tia	dialogue	meet0		私達はそういうふうに作られたのよ	That's how we were made.
+d0037	Tia	dialogue	meet0		私の力はガンブルー	My power is Gun Blue.
+d0038	Tia	dialogue	meet0		あなたが持つ銃のパワーに\n特殊磁気を加えてあげられる	I can give your gun a special magnetic power.
+d0039	Tia	dialogue	meet0		あなたが闘う敵を\nその磁気で破壊出来るわ	You can use that magnetism\nto destroy your enemies.
+d0040	Ness	dialogue	meet0		君たちを防護バリアーの外に出すためには\nどうすればいい[0000]・[0000]・[0000]・[0000]？	How do I get you all past\nthe protective barriers[0000].[0000].[0000].?
+d0041	Tia	dialogue	meet0		あなたが必要なＥＯを連れていく事を\n決めれば解除出来るわ	Once you decide which EO you need to take\nwith you, you can deactivate their barrier.
+d0042	Ness	dialogue	meet0		ここを脱出するために\n僕に力を貸してくれないか？	Will you lend me your power so we can escape?
+d0043	Tia	dialogue	meet0		わかった[0000]・[0000]・[0000]・[0000]\nやってみるわ	All right[0000].[0000].[0000]. I'll try.
+d0044	Ness	dialogue	meet0		すまないが、一緒に行くことは無理だ	Sorry, but I can't take you with me.
+d0045	Tia	dialogue	meet0		そんな、私怖い[0000]・[0000]・[0000]・[0000]	No, please, I'm scared[0000].[0000].[0000].
+d0046	Tia	dialogue	meet1		やっぱり来てくれた[0000]・[0000]・[0000]・[0000]	I knew you'd come back[0000].[0000].[0000].
+d0047	Tia	dialogue	meet1		わかった[0000]・[0000]・[0000]・[0000]\nやってみるわ	All right[0000].[0000].[0000]. I'll try.
+d0048	Tia	dialogue	meet1		そんな、私怖い[0000]・[0000]・[0000]・[0000]	No, please, I'm scared[0000].[0000].[0000].
+d0049	Tia	dialogue	talk0		あなたなら出来るわ	You can do it.
+d0050	Tia	dialogue	talk1		気を抜いちゃだめよ	Don't let your guard down.
+d0051	Tia	dialogue	talk2		あせらないでね	Don't rush, okay?
+d0052	Tia	dialogue	talk3		あなたすごいわ	You're amazing.
+d0053	Tia	dialogue	talk4		私がんばるわ	I'll do my best.

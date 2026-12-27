@@ -1,35 +1,35 @@
 id	speaker	box	scene	max	jp	en
-d0537	Ness	dialogue	meet0		僕はネス。\n君は[0000]・[0000]・[0000]・[0000]？	
-d0538	Luper	dialogue	meet0		[0000]・[0000]・[0000]・[0000]俺か[0000]・[0000]・[0000]・[0000]	
-d0539	Luper	dialogue	meet0		俺はＴＨＸ００８６\nルパー[0000]・[0000]・[0000]・[0000]	
-d0540	Luper	dialogue	meet0		能力はガンブルー	
-d0541	Luper	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]どこからきたんだ	
-d0542	Ness	dialogue	meet0		よくわからない。\n気づくとここにいて、記憶も消されていた	
-d0543	Ness	dialogue	meet0		ここから生きて出るために\n君たちＥＯが手を貸してくれると\nバタフライという男に言われたんだ	
-d0544	Ness	dialogue	meet0		だから僕は君たちを探しながら\nここまで来た	
-d0545	Luper	dialogue	meet0		俺には兄がいるんだ。\n同じこのハイパーシリンダーの中で\n囚われているはずだ	
-d0546	Luper	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]君に力を貸すよ。\nだから僕をここから出してくれ。\n兄さんを探したいんだ！	
-d0547	Agi	dialogue	meet0		あっ、ルパー！	
-d0548	Luper	dialogue	meet0		えっ[0000]・[0000]・[0000]・[0000]ヘイデン？	
-d0549	Agi	dialogue	meet0		ああ、すまない直ぐ気付かなくて	
-d0550	Luper	dialogue	meet0		いや、俺もすぐには分からなかった	
-d0551	Ness	dialogue	meet0		そうか、２人とも記憶が曖昧だったんだな	
-d0552	Agi	dialogue	meet0		まぁ、そういう事になるな	
-d0553	Ness	dialogue	meet0		僕もそうだけど、\n全てバタフライが仕組んだ事なんだろうな	
-d0554	Luper	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうだな。\n俺も奴に色々やらされたよ	
-d0555	Luper	dialogue	meet0		ネス、俺も連れて行ってもらえないか？\nもう奴の言いなりは御免なんだ！	
-d0556	Luper	dialogue	meet0		[0000]・[0000]・[0000]・[0000]やってみるよ	
-d0557	Ness	dialogue	meet0		すまないが、連れて行くことはできない	
-d0558	Luper	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうか	
-d0559	Agi	dialogue	meet0		ルパー[0000]・[0000]・[0000]・[0000]\n１人になってしまうが、死ぬなよ	
-d0560	Luper	dialogue	meet1		[0000]・[0000]・[0000]・[0000]ありがと\n連れてって[0000]・[0000]・[0000]・[0000]くれるのか？	
-d0561	Luper	dialogue	meet1		[0000]・[0000]・[0000]・[0000]やってみるよ	
-d0562	Luper	dialogue	meet1		[0000]・[0000]・[0000]・[0000]そうか	
-d0563	Luper	dialogue	talk0		[0000]・[0000]・[0000]・[0000]凄いな	
-d0564	Luper	dialogue	talk1		へぇぇ	
-d0565	Luper	dialogue	talk2		調子はどうだ？	
-d0566	Luper	dialogue	talk3		苦しいだろうが[0000]・[0000]・[0000]・[0000]頼むよ	
-d0567	Luper	dialogue	talk4		ケガはないか[0000]・[0000]・[0000]・[0000]	
-d0568	Luper	dialogue	talk5		[0000]・[0000]・[0000]・[0000]凄いな	
-d0569	Luper	dialogue	talk8		苦しいだろうが[0000]・[0000]・[0000]・[0000]頼むよ	
-d0570	Luper	dialogue	talk9		ふぅ[0000]・[0000]・[0000]・[0000]疲れたな	
+d0537	Ness	dialogue	meet0		僕はネス。\n君は[0000]・[0000]・[0000]・[0000]？	I'm Ness. You're[0000].[0000].[0000].?
+d0538	Luper	dialogue	meet0		[0000]・[0000]・[0000]・[0000]俺か[0000]・[0000]・[0000]・[0000]	[0000].[0000].[0000].Me[0000].[0000].[0000].?
+d0539	Luper	dialogue	meet0		俺はＴＨＸ００８６\nルパー[0000]・[0000]・[0000]・[0000]	I'm THX0086, Luper[0000].[0000].[0000].
+d0540	Luper	dialogue	meet0		能力はガンブルー	My ability is Gun Blue.
+d0541	Luper	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]どこからきたんだ	Where did you[0000].[0000].[0000].come from?
+d0542	Ness	dialogue	meet0		よくわからない。\n気づくとここにいて、記憶も消されていた	I'm not sure. I came to and I was\nhere, with my memory erased.
+d0543	Ness	dialogue	meet0		ここから生きて出るために\n君たちＥＯが手を貸してくれると\nバタフライという男に言われたんだ	A man called Butterfly told me that you\nEOs would help me get out of here alive.
+d0544	Ness	dialogue	meet0		だから僕は君たちを探しながら\nここまで来た	So I've come this far, looking\nfor all of you along the way.
+d0545	Luper	dialogue	meet0		俺には兄がいるんだ。\n同じこのハイパーシリンダーの中で\n囚われているはずだ	I have an older brother. He should be locked\nup somewhere in this Hyper Cylinder too.
+d0546	Luper	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]君に力を貸すよ。\nだから僕をここから出してくれ。\n兄さんを探したいんだ！	Ness[0000].[0000].[0000].I'll lend you my power. So let me\nout of here. I want to find my big brother!
+d0547	Agi	dialogue	meet0		あっ、ルパー！	Ah, Luper!
+d0548	Luper	dialogue	meet0		えっ[0000]・[0000]・[0000]・[0000]ヘイデン？	Huh[0000].[0000].[0000].Hayden?
+d0549	Agi	dialogue	meet0		ああ、すまない直ぐ気付かなくて	Yeah. Sorry I didn't recognize you right away.
+d0550	Luper	dialogue	meet0		いや、俺もすぐには分からなかった	I didn't recognize you right away either.
+d0551	Ness	dialogue	meet0		そうか、２人とも記憶が曖昧だったんだな	I see. So both of your memories were hazy.
+d0552	Agi	dialogue	meet0		まぁ、そういう事になるな	Well, I suppose that's what it comes down to.
+d0553	Ness	dialogue	meet0		僕もそうだけど、\n全てバタフライが仕組んだ事なんだろうな	Mine too. I guess Butterfly arranged it all.
+d0554	Luper	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうだな。\n俺も奴に色々やらされたよ	[0000].[0000].[0000].Yeah. He made me do all sorts of things, too.
+d0555	Luper	dialogue	meet0		ネス、俺も連れて行ってもらえないか？\nもう奴の言いなりは御免なんだ！	Ness, won't you take me with you too?\nI'm through doing what he says!
+d0556	Luper	dialogue	meet0		[0000]・[0000]・[0000]・[0000]やってみるよ	[0000].[0000].[0000].I'll give it a try.
+d0557	Ness	dialogue	meet0		すまないが、連れて行くことはできない	Sorry, but I can't take you with me.
+d0558	Luper	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうか	[0000].[0000].[0000].I see.
+d0559	Agi	dialogue	meet0		ルパー[0000]・[0000]・[0000]・[0000]\n１人になってしまうが、死ぬなよ	Luper[0000].[0000].[0000].you'll be on your\nown now, but don't you die.
+d0560	Luper	dialogue	meet1		[0000]・[0000]・[0000]・[0000]ありがと\n連れてって[0000]・[0000]・[0000]・[0000]くれるのか？	[0000].[0000].[0000].Thanks. You'll[0000].[0000].[0000].take me with you?
+d0561	Luper	dialogue	meet1		[0000]・[0000]・[0000]・[0000]やってみるよ	[0000].[0000].[0000].I'll give it a try.
+d0562	Luper	dialogue	meet1		[0000]・[0000]・[0000]・[0000]そうか	[0000].[0000].[0000].I see.
+d0563	Luper	dialogue	talk0		[0000]・[0000]・[0000]・[0000]凄いな	[0000].[0000].[0000].Amazing.
+d0564	Luper	dialogue	talk1		へぇぇ	Huh. Wow.
+d0565	Luper	dialogue	talk2		調子はどうだ？	How are you holding up?
+d0566	Luper	dialogue	talk3		苦しいだろうが[0000]・[0000]・[0000]・[0000]頼むよ	I know it's hard[0000].[0000].[0000].but we need you.
+d0567	Luper	dialogue	talk4		ケガはないか[0000]・[0000]・[0000]・[0000]	You're not hurt[0000].[0000].[0000].are you?
+d0568	Luper	dialogue	talk5		[0000]・[0000]・[0000]・[0000]凄いな	[0000].[0000].[0000].Amazing.
+d0569	Luper	dialogue	talk8		苦しいだろうが[0000]・[0000]・[0000]・[0000]頼むよ	I know it's hard[0000].[0000].[0000].but we need you.
+d0570	Luper	dialogue	talk9		ふぅ[0000]・[0000]・[0000]・[0000]疲れたな	Phew[0000].[0000].[0000].I'm tired.

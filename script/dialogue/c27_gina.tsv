@@ -1,46 +1,46 @@
 id	speaker	box	scene	max	jp	en
-d0850	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0851	Gina	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]誰[0000]・[0000]・[0000]・[0000]？	
-d0852	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	
-d0853	Gina	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]\nあなたここで何をしてるの？	
-d0854	Ness	dialogue	meet0		バタフライって男[0000]・[0000]・[0000]・[0000]\nわかるかい？	
-d0855	Gina	dialogue	meet0		バタフライ[0000]・[0000]・[0000]・[0000]？\nわからないわ	
-d0856	Ness	dialogue	meet0		僕はその男にここへ連れてこられたんだ	
-d0857	Ness	dialogue	meet0		でも、どうやって連れてこられたのか\n記憶がない[0000]・[0000]・[0000]・[0000]	
-d0858	Gina	dialogue	meet0		記憶が[0000]・[0000]・[0000]・[0000]	
-d0859	Ness	dialogue	meet0		この施設から脱出するために\n君たちＥＯの力を借りてここまで来たんだ	
-d0860	Gina	dialogue	meet0		ここから出れるの？	
-d0861	Ness	dialogue	meet0		わからない	
-d0862	Ness	dialogue	meet0		外は化け物でいっぱいだ。\n生きて出られるかどうか	
-d0863	Gina	dialogue	meet0		ここから出られるなら何でもする	
-d0864	Gina	dialogue	meet0		私はＴＨＸ２０００\nジーナ	
-d0865	Gina/Kaori	dialogue	meet0		ショックウェーブレッドの能力者よ	
-d0866	Gina	dialogue	meet0		私はここで死にたくない。\nお願い、私をここから出して	
-d0867	Ness	dialogue	meet0		僕はバタフライって男に\nサバイバルゲームをさせられている[0000]・[0000]・[0000]・[0000]	
-d0868	Ness	dialogue	meet0		記憶が無いんだ。\n君はここの事を何か知ってるかい？	
-d0869	Gina	dialogue	meet0		[0000]・[0000]・[0000]・[0000]その人	
-d0870	Ness	dialogue	meet0		えっ[0000]・[0000]・[0000]・[0000]	
-d0871	Gina	dialogue	meet0		あなたの後ろの人[0000]・[0000]・[0000]・[0000]	
-d0872	Arlie	dialogue	meet0		[0000]・[0000]・[0000]・[0000]あなた	
-d0873	Tara	dialogue	meet0		[0000]・[0000]・[0000]・[0000]あなた	
-d0874	Gina	dialogue	meet0		あなた、私と同じ顔[0000]・[0000]・[0000]・[0000]\nそうか、私のクローンね	
-d0875	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]クローン	
-d0876	Gina	dialogue	meet0		変な気分ね[0000]・[0000]・[0000]・[0000]\nもう一人の自分を見るなんて	
-d0877	Ness	dialogue	meet0		バタフライがやったのか。\nでもなんで[0000]・[0000]・[0000]・[0000]	
-d0878	Gina	dialogue	meet0		たぶん、\nこれも何かの実験だったんでしょう[0000]・[0000]・[0000]・[0000]	
-d0879	Ness	dialogue	meet0		君は実験について何か知ってるの？	
-d0880	Gina	dialogue	meet0		わからないわ。\n私たちは人として見られていないし	
-d0881	Gina	dialogue	meet0		だけど酷いわね、こんな事するなんて	
-d0882	Gina	dialogue	meet0		ネス、私をここから出して。\nこんな事するここの人間はゆるせない。\nあなたに力を貸すわ	
-d0883	Gina	dialogue	meet0		ショックウェーブレッドの能力者よ。\nお願い、私をここから出して	
-d0884	Ness	dialogue	meet0		僕に力を貸してくれないか？	
-d0885	Ness	dialogue	meet0		ごめん、君を連れていけない	
-d0886	Gina	dialogue	meet0		[0000]・[0000]・[0000]・[0000]仕方ないわ。\nでも残酷ね	
-d0887	Gina	dialogue	meet1		私を連れて行ってもらえるの？	
-d0888	Gina	dialogue	meet1		[0000]・[0000]・[0000]・[0000]仕方ないわ。\nでも残酷ね	
-d0889	Gina	dialogue	talk0		無理させてごめんね	
-d0890	Gina	dialogue	talk1		怪我してない[0000]・[0000]・[0000]・[0000]\n見てあげようか？	
-d0891	Gina	dialogue	talk2		最後まであきらめないで頑張りましょう	
-d0892	Gina	dialogue	talk3		これからはもっと辛い戦いになりますね	
-d0893	Gina	dialogue	talk4		あなたの強さには驚きました	
-d0894	Gina	dialogue	talk6		怪我してない[0000]・[0000]・[0000]・[0000]\n見てあげようか？	
+d0850	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0851	Gina	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]誰[0000]・[0000]・[0000]・[0000]？	Who[0000].[0000].[0000].are you[0000].[0000].[0000].?
+d0852	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	I'm Ness[0000].[0000].[0000].
+d0853	Gina	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]\nあなたここで何をしてるの？	Ness[0000].[0000].[0000]. What are you doing here?
+d0854	Ness	dialogue	meet0		バタフライって男[0000]・[0000]・[0000]・[0000]\nわかるかい？	A man called Butterfly[0000].[0000].[0000]. Do you know him?
+d0855	Gina	dialogue	meet0		バタフライ[0000]・[0000]・[0000]・[0000]？\nわからないわ	Butterfly[0000].[0000].[0000].? No, I don't.
+d0856	Ness	dialogue	meet0		僕はその男にここへ連れてこられたんだ	He's the man who brought me here.
+d0857	Ness	dialogue	meet0		でも、どうやって連れてこられたのか\n記憶がない[0000]・[0000]・[0000]・[0000]	But I have no memory of how I was brought here[0000].[0000].[0000].
+d0858	Gina	dialogue	meet0		記憶が[0000]・[0000]・[0000]・[0000]	No memory[0000].[0000].[0000].
+d0859	Ness	dialogue	meet0		この施設から脱出するために\n君たちＥＯの力を借りてここまで来たんだ	I've made it this far thanks to the power you EOs\nhave lent me. I'm trying to escape this facility.
+d0860	Gina	dialogue	meet0		ここから出れるの？	We can get out of here?
+d0861	Ness	dialogue	meet0		わからない	I don't know.
+d0862	Ness	dialogue	meet0		外は化け物でいっぱいだ。\n生きて出られるかどうか	It's full of monsters out there.\nI can't say if we'll get out alive.
+d0863	Gina	dialogue	meet0		ここから出られるなら何でもする	If I can get out of here, I'll do anything.
+d0864	Gina	dialogue	meet0		私はＴＨＸ２０００\nジーナ	I'm THX2000, Gina.
+d0865	Gina/Kaori	dialogue	meet0		ショックウェーブレッドの能力者よ	I have the Shock Wave Red ability.
+d0866	Gina	dialogue	meet0		私はここで死にたくない。\nお願い、私をここから出して	I don't want to die here.\nPlease, let me out of here.
+d0867	Ness	dialogue	meet0		僕はバタフライって男に\nサバイバルゲームをさせられている[0000]・[0000]・[0000]・[0000]	A man called Butterfly is forcing\nme to play a survival game[0000].[0000].[0000].
+d0868	Ness	dialogue	meet0		記憶が無いんだ。\n君はここの事を何か知ってるかい？	I have no memory.\nDo you know anything about this place?
+d0869	Gina	dialogue	meet0		[0000]・[0000]・[0000]・[0000]その人	[0000].[0000].[0000].That person.
+d0870	Ness	dialogue	meet0		えっ[0000]・[0000]・[0000]・[0000]	Huh[0000].[0000].[0000].?
+d0871	Gina	dialogue	meet0		あなたの後ろの人[0000]・[0000]・[0000]・[0000]	The person behind you[0000].[0000].[0000].
+d0872	Arlie	dialogue	meet0		[0000]・[0000]・[0000]・[0000]あなた	[0000].[0000].[0000].You.
+d0873	Tara	dialogue	meet0		[0000]・[0000]・[0000]・[0000]あなた	[0000].[0000].[0000].You.
+d0874	Gina	dialogue	meet0		あなた、私と同じ顔[0000]・[0000]・[0000]・[0000]\nそうか、私のクローンね	You have the same face as me[0000].[0000].[0000].\nI see. You're my clone.
+d0875	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]クローン	[0000].[0000].[0000].A clone.
+d0876	Gina	dialogue	meet0		変な気分ね[0000]・[0000]・[0000]・[0000]\nもう一人の自分を見るなんて	What a strange feeling[0000].[0000].[0000]. Seeing another me.
+d0877	Ness	dialogue	meet0		バタフライがやったのか。\nでもなんで[0000]・[0000]・[0000]・[0000]	Did Butterfly do this? But why[0000].[0000].[0000].
+d0878	Gina	dialogue	meet0		たぶん、\nこれも何かの実験だったんでしょう[0000]・[0000]・[0000]・[0000]	It was probably some kind of experiment, too[0000].[0000].[0000].
+d0879	Ness	dialogue	meet0		君は実験について何か知ってるの？	Do you know something about the experiments?
+d0880	Gina	dialogue	meet0		わからないわ。\n私たちは人として見られていないし	I don't know. They don't\nsee us as people, after all.
+d0881	Gina	dialogue	meet0		だけど酷いわね、こんな事するなんて	But it's awful, isn't it? Doing a thing like this.
+d0882	Gina	dialogue	meet0		ネス、私をここから出して。\nこんな事するここの人間はゆるせない。\nあなたに力を貸すわ	Ness, let me out of here. I can't forgive the\npeople here for doing this. I'll lend you my power.
+d0883	Gina	dialogue	meet0		ショックウェーブレッドの能力者よ。\nお願い、私をここから出して	I have the Shock Wave Red ability.\nPlease, let me out of here.
+d0884	Ness	dialogue	meet0		僕に力を貸してくれないか？	Will you lend me your power?
+d0885	Ness	dialogue	meet0		ごめん、君を連れていけない	Sorry, but I can't take you with me.
+d0886	Gina	dialogue	meet0		[0000]・[0000]・[0000]・[0000]仕方ないわ。\nでも残酷ね	[0000].[0000].[0000].It can't be helped. But it's cruel of you.
+d0887	Gina	dialogue	meet1		私を連れて行ってもらえるの？	Will you take me with you?
+d0888	Gina	dialogue	meet1		[0000]・[0000]・[0000]・[0000]仕方ないわ。\nでも残酷ね	[0000].[0000].[0000].It can't be helped. But it's cruel of you.
+d0889	Gina	dialogue	talk0		無理させてごめんね	Sorry for pushing you so hard.
+d0890	Gina	dialogue	talk1		怪我してない[0000]・[0000]・[0000]・[0000]\n見てあげようか？	You're not hurt, are you[0000].[0000].[0000].?\nWant me to take a look?
+d0891	Gina	dialogue	talk2		最後まであきらめないで頑張りましょう	Let's keep going right to the end. No giving up.
+d0892	Gina	dialogue	talk3		これからはもっと辛い戦いになりますね	The fighting will only get\nharder from here, won't it?
+d0893	Gina	dialogue	talk4		あなたの強さには驚きました	Your strength amazed me.
+d0894	Gina	dialogue	talk6		怪我してない[0000]・[0000]・[0000]・[0000]\n見てあげようか？	You're not hurt, are you[0000].[0000].[0000].?\nWant me to take a look?

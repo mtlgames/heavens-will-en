@@ -12,7 +12,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?
 - `[0000]` is a short pause before the next character: `[0000]・[0000]・[0000]・` is a slowly typed ellipsis,
   written `[0000].[0000].[0000].` in English (no other digits may appear outside `[0000]`).
-- Character voices: to be written in phase 6 from the extracted script.
+- In batch and fix files write that ellipsis as `…`; `batches.py` turns it into the codes and wraps the text.
+- Character voices and fixed phrasings: `docs/style-reference.md`.
 
 ## Characters
 Card numbers match `c_statusNNN.gim` and `script/dialogue/cNN_*.tsv`; most subjects introduce themselves as
@@ -82,8 +83,9 @@ Card numbers match `c_statusNNN.gim` and `script/dialogue/cNN_*.tsv`; most subje
 | トビー | Toby |  | 59, male; his own line d1833 says ビート (Beat): keep it there | |
 | フォニカ | Phonica |  | 60, female | |
 | ビート | Beat |  | what character 59 calls himself in d1833 | |
-| バタフライ | Butterfly |  | the man who runs the "game" | |
-| メンゲレ / メンゲル | Mengele |  | Dr. Mengele (ドクター・メンゲレ, メンゲル博士), Butterfly's real name | |
+| バタフライ | Butterfly |  | the masked man who runs the "game" | |
+| ドクター・メンゲレ / メンゲル博士 / ドクターメンゲレ | Dr. Mengele |  | EOs believe he is Butterfly; the true ending says otherwise (docs/synopsis.md) | Doctor Mengele, Mengel |
+| ヘイデン | Hayden |  | what Luper first calls Agi | |
 | ヨゼフ・レイ・メンゲレ | Josef Rei Mengele |  | his full name | |
 
 ## Places
@@ -108,7 +110,19 @@ Card numbers match `c_statusNNN.gim` and `script/dialogue/cNN_*.tsv`; most subje
 | スーパーソルジャー | super soldier |  | | |
 | ゼロポイント・エネルギー | zero-point energy |  | | |
 | ＯＶＥＲ　ＵＮＩＴＹ | OVER UNITY |  | written in capitals | |
-| ＯＲＩＺＯＮ | ORIZON |  | arms maker | |
+| ＯＲＩＺＯＮ / オリゾン | ORIZON |  | arms maker | |
+| ハイパーシリンダー | Hyper Cylinder |  | the underground tower | |
+| ハンドショックウェーブ | Hand Shock Wave |  | Ness's wrist weapon | |
+| マップ | Map |  | ability: remote viewing of the floor | |
+| レーダー | Radar |  | ability: detection | |
+| ディフェンス | Defense |  | ability: strengthens the bodysuit | Defence |
+| ボディースーツ | bodysuit |  | | body suit |
+| 防護バリアー | protective barrier |  | what closes each cell | |
+| スーパーソルジャー計画 | Super Soldier Project |  | | |
+| ＳＳ計画 / SS計画 | SS Project |  | the same project, in the movies | |
+| 死の商人 | merchants of death / merchant of death |  | arms dealers | |
+| 軍産複合体 | military-industrial complex |  | | |
+| 能力者 | ability |  | "I have the X ability", "do you have an ability too?" | ability user, esper, psychic |
 
 ## Decisions from earlier batches
 (none yet)

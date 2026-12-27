@@ -1,23 +1,23 @@
 id	speaker	box	scene	max	jp	en
-d1697	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1698	Pael	dialogue	meet0		私はＴＨＸ１０５９\nパーエル	
-d1699	Pael	dialogue	meet0		ディフェンスの能力者だ	
-d1700	Ness	dialogue	meet0		僕はネス。\nこの施設の事で何か知っていたら教えて欲しい	
-d1701	Pael	dialogue	meet0		バタフライという男を知っているかい？	
-d1702	Pael	dialogue	meet0		これは私だから知っている事なのだが\nバタフライという名は変身、転生、進化の\n意味を持って自らをそう自称しているらしいよ	
-d1703	Ness	dialogue	meet0		変身、転生、進化？	
-d1704	Pael	dialogue	meet0		恐らく、そういった分野の\nスペシャリストなんだろう	
-d1705	Ness	dialogue	meet0		君はこの事をどこで知ったんだ？	
-d1706	Pael	dialogue	meet0		僕が実験されている最中に耳に入ってきたんだ。\n普段は意識はないのだがその時は少しあったんだ	
-d1707	Ness	dialogue	meet0		そんな事が	
-d1708	Pael	dialogue	meet0		ところでどうだいネス。\nこんな私について来てもらいたいだろ？	
-d1709	Pael	dialogue	meet0		任せてくれたまえ	
-d1710	Ness	dialogue	meet0		すみませんがついて来て\nもらわなくても大丈夫です	
-d1711	Pael	dialogue	meet0		な、なんと[0000]・[0000]・[0000]・[0000]	
-d1712	Pael	dialogue	meet1		やはり私の力が必要になったのだな？	
-d1713	Pael	dialogue	meet1		な、なんと[0000]・[0000]・[0000]・[0000]	
-d1714	Pael	dialogue	talk0		おお、素晴らしい力だね	
-d1715	Pael	dialogue	talk1		私のお蔭とはいえ、よくやっているじゃないか	
-d1716	Pael	dialogue	talk2		私の力は役に立っているだろう？	
-d1717	Pael	dialogue	talk3		これからも良いパートナーでありたいものだ	
-d1718	Pael	dialogue	talk4		私直々に期待しているよ	
+d1697	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1698	Pael	dialogue	meet0		私はＴＨＸ１０５９\nパーエル	I am THX1059, Pael.
+d1699	Pael	dialogue	meet0		ディフェンスの能力者だ	My ability is Defense.
+d1700	Ness	dialogue	meet0		僕はネス。\nこの施設の事で何か知っていたら教えて欲しい	I'm Ness. If you know anything about\nthis facility, I'd like you to tell me.
+d1701	Pael	dialogue	meet0		バタフライという男を知っているかい？	Do you know of a man called Butterfly?
+d1702	Pael	dialogue	meet0		これは私だから知っている事なのだが\nバタフライという名は変身、転生、進化の\n意味を持って自らをそう自称しているらしいよ	Only I would know this, but it seems he\ncalls himself Butterfly because it means\ntransformation, rebirth and evolution.
+d1703	Ness	dialogue	meet0		変身、転生、進化？	Transformation, rebirth and evolution?
+d1704	Pael	dialogue	meet0		恐らく、そういった分野の\nスペシャリストなんだろう	He is most likely a specialist in fields of that sort.
+d1705	Ness	dialogue	meet0		君はこの事をどこで知ったんだ？	Where did you learn this?
+d1706	Pael	dialogue	meet0		僕が実験されている最中に耳に入ってきたんだ。\n普段は意識はないのだがその時は少しあったんだ	I overheard it while they were experimenting\non me. I am usually unconscious,\nbut that time I was partly conscious.
+d1707	Ness	dialogue	meet0		そんな事が	I can't believe that happened.
+d1708	Pael	dialogue	meet0		ところでどうだいネス。\nこんな私について来てもらいたいだろ？	By the way, Ness, my good man,\nhow about it? You would like a man such\nas myself to come along, wouldn't you?
+d1709	Pael	dialogue	meet0		任せてくれたまえ	Leave it to me, my good man.
+d1710	Ness	dialogue	meet0		すみませんがついて来て\nもらわなくても大丈夫です	I'm sorry, but I'll be fine\nwithout you coming along.
+d1711	Pael	dialogue	meet0		な、なんと[0000]・[0000]・[0000]・[0000]	Wh-what's this[0000].[0000].[0000].?
+d1712	Pael	dialogue	meet1		やはり私の力が必要になったのだな？	So you have come to need my power after all, eh?
+d1713	Pael	dialogue	meet1		な、なんと[0000]・[0000]・[0000]・[0000]	Wh-what's this[0000].[0000].[0000].?
+d1714	Pael	dialogue	talk0		おお、素晴らしい力だね	Ooh, what magnificent power you have.
+d1715	Pael	dialogue	talk1		私のお蔭とはいえ、よくやっているじゃないか	It may be thanks to me,\nbut you are doing rather well.
+d1716	Pael	dialogue	talk2		私の力は役に立っているだろう？	My power is proving useful, is it not?
+d1717	Pael	dialogue	talk3		これからも良いパートナーでありたいものだ	I do hope we shall remain good\npartners from here on, too.
+d1718	Pael	dialogue	talk4		私直々に期待しているよ	I personally expect great things of you.

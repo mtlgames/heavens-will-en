@@ -1,31 +1,31 @@
 id	speaker	box	scene	max	jp	en
-d0972	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0973	Garrett	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]誰？	
-d0974	Ness	dialogue	meet0		僕は[0000]・[0000]・[0000]・[0000]ネス	
-d0975	Garrett	dialogue	meet0		私はギャレット[0000]・[0000]・[0000]・[0000]	
-d0976	Garrett/Phonica	dialogue	meet0		ソードブルーの能力者よ	
-d0977	Garrett	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]見ない顔ね	
-d0978	Garrett	dialogue	meet0		それとそのスーツ。\n私達の特殊能力を反映させるための\n特殊スーツ[0000]・[0000]・[0000]・[0000]	
-d0979	Ness	dialogue	meet0		これが[0000]・[0000]・[0000]・[0000]。\nそうか、そういう働きをしてるのか	
-d0980	Garrett	dialogue	meet0		何も知らないのね[0000]・[0000]・[0000]・[0000]、\nバタフライのおもちゃさん	
-d0981	Ness	dialogue	meet0		バタフライの事[0000]・[0000]・[0000]・[0000]\n知っているんですか？	
-d0982	Garrett	dialogue	meet0		ここの最高責任者よ	
-d0983	Garrett	dialogue	meet0		あなたここを脱出しなきゃいけないんでしょ？\n力を貸してもいいわよ	
-d0984	Garrett	dialogue	meet0		ねぇ[0000]・[0000]・[0000]・[0000]	
-d0985	Garrett	dialogue	meet0		あなたの隣の人。\n私のクローンね	
-d0986	Ness	dialogue	meet0		クローン[0000]・[0000]・[0000]・[0000]	
-d0987	Garrett	dialogue	meet0		気味が悪いわね。\nもう一人の自分をみるなんて	
-d0988	Garrett	dialogue	meet0		こんな事して何をしたいのかしら、\nここの連中[0000]・[0000]・[0000]・[0000]	
-d0989	Garrett	dialogue	meet0		ねぇ、あなたここを出るつもりでしょう？	
-d0990	Garrett	dialogue	meet0		私はＴＨＸ７０００\nギャレット	
-d0991	Garrett	dialogue	meet0		ソードブルーの能力者よ。\n私も連れて行って	
-d0992	Garrett	dialogue	meet0		勿論よ。\n任せておきなさい	
-d0993	Ness	dialogue	meet0		ごめん[0000]・[0000]・[0000]・[0000]連れていけない	
-d0994	Garrett	dialogue	meet0		何よ、意地悪！	
-d0995	Garrett	dialogue	meet1		私の事が忘れられなかったのね。\nいいわ、一緒に行きましょう！	
-d0996	Ness	dialogue	meet1		ごめん[0000]・[0000]・[0000]・[0000]連れていけない	
-d0997	Garrett	dialogue	talk0		凄いじゃない	
-d0998	Garrett	dialogue	talk1		これからも頼むわ	
-d0999	Garrett	dialogue	talk2		もうひと踏ん張りよ	
-d1000	Garrett	dialogue	talk3		諦めちゃだめよ	
-d1001	Garrett	dialogue	talk4		あなた凄く強いじゃないの	
+d0972	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0973	Garrett	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]誰？	And who[0000].[0000].[0000].are you?
+d0974	Ness	dialogue	meet0		僕は[0000]・[0000]・[0000]・[0000]ネス	I'm[0000].[0000].[0000].Ness.
+d0975	Garrett	dialogue	meet0		私はギャレット[0000]・[0000]・[0000]・[0000]	I'm Garrett[0000].[0000].[0000].
+d0976	Garrett/Phonica	dialogue	meet0		ソードブルーの能力者よ	I have the Sword Blue ability.
+d0977	Garrett	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]見ない顔ね	Well[0000].[0000].[0000].That's a face I haven't seen before.
+d0978	Garrett	dialogue	meet0		それとそのスーツ。\n私達の特殊能力を反映させるための\n特殊スーツ[0000]・[0000]・[0000]・[0000]	And that suit. It's a special one,\nmade to channel our special abilities[0000].[0000].[0000].
+d0979	Ness	dialogue	meet0		これが[0000]・[0000]・[0000]・[0000]。\nそうか、そういう働きをしてるのか	This is[0000].[0000].[0000].? I see, so that's what it does.
+d0980	Garrett	dialogue	meet0		何も知らないのね[0000]・[0000]・[0000]・[0000]、\nバタフライのおもちゃさん	You don't know a thing,\ndo you[0000].[0000].[0000].Butterfly's little toy?
+d0981	Ness	dialogue	meet0		バタフライの事[0000]・[0000]・[0000]・[0000]\n知っているんですか？	Butterfly[0000].[0000].[0000].Do you know about him?
+d0982	Garrett	dialogue	meet0		ここの最高責任者よ	He's the one in charge of this whole place.
+d0983	Garrett	dialogue	meet0		あなたここを脱出しなきゃいけないんでしょ？\n力を貸してもいいわよ	You have to escape from here, don't you?\nI wouldn't mind lending you my power.
+d0984	Garrett	dialogue	meet0		ねぇ[0000]・[0000]・[0000]・[0000]	Say[0000].[0000].[0000].
+d0985	Garrett	dialogue	meet0		あなたの隣の人。\n私のクローンね	That person next to you. She's my clone, isn't she?
+d0986	Ness	dialogue	meet0		クローン[0000]・[0000]・[0000]・[0000]	A clone[0000].[0000].[0000].
+d0987	Garrett	dialogue	meet0		気味が悪いわね。\nもう一人の自分をみるなんて	How creepy. Imagine having\nto look at another me.
+d0988	Garrett	dialogue	meet0		こんな事して何をしたいのかしら、\nここの連中[0000]・[0000]・[0000]・[0000]	What do the people here hope\nto accomplish by doing this[0000].[0000].[0000].?
+d0989	Garrett	dialogue	meet0		ねぇ、あなたここを出るつもりでしょう？	Say, you're planning to get out of here, aren't you?
+d0990	Garrett	dialogue	meet0		私はＴＨＸ７０００\nギャレット	I'm THX7000, Garrett.
+d0991	Garrett	dialogue	meet0		ソードブルーの能力者よ。\n私も連れて行って	I have the Sword Blue ability.\nTake me with you, too.
+d0992	Garrett	dialogue	meet0		勿論よ。\n任せておきなさい	But of course. Leave it to me.
+d0993	Ness	dialogue	meet0		ごめん[0000]・[0000]・[0000]・[0000]連れていけない	Sorry[0000].[0000].[0000].but I can't take you with me.
+d0994	Garrett	dialogue	meet0		何よ、意地悪！	Oh, you're so mean!
+d0995	Garrett	dialogue	meet1		私の事が忘れられなかったのね。\nいいわ、一緒に行きましょう！	You just couldn't forget me, could you?\nAll right, let's go together!
+d0996	Ness	dialogue	meet1		ごめん[0000]・[0000]・[0000]・[0000]連れていけない	Sorry[0000].[0000].[0000].but I can't take you with me.
+d0997	Garrett	dialogue	talk0		凄いじゃない	Well, aren't you amazing.
+d0998	Garrett	dialogue	talk1		これからも頼むわ	Keep it up for me, won't you?
+d0999	Garrett	dialogue	talk2		もうひと踏ん張りよ	Just one more push.
+d1000	Garrett	dialogue	talk3		諦めちゃだめよ	Now, now, no giving up.
+d1001	Garrett	dialogue	talk4		あなた凄く強いじゃないの	My, you're awfully strong, aren't you?

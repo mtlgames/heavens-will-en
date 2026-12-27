@@ -1,22 +1,22 @@
 id	speaker	box	scene	max	jp	en
-d1599	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1600	Kaori	dialogue	meet0		こ、怖い、誰か助けてちょうだい！	
-d1601	Kaori	dialogue	meet0		あ、あなたは私を助けに来た王子様？	
-d1602	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]大丈夫か？	
-d1603	Kaori	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ごめんなさい。\n取り乱していたみたい	
-d1604	Ness	dialogue	meet0		そうか、僕はネス	
-d1605	Kaori	dialogue	meet0		私はＴＨＸ０８７５\nカオリ	
-d1606	Kaori	dialogue	meet0		あなたは何故ここに来たの？	
-d1607	Kaori	dialogue	meet0		まぁ怖い。\n人を殺したりするの？	
-d1608	Ness	dialogue	meet0		いや、人とは戦っていない。\n得体の知れない化け物と戦わされている	
-d1609	Kaori	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ねぇ、\nお願いがあるのだけど	
-d1610	Ness	dialogue	meet0		何ですか？	
-d1611	Kaori	dialogue	meet0		ここから連れ出してくれない？\nこんな怖い所から早く出たいの！	
-d1612	Kaori	dialogue	meet0		ええ、任せてちょうだい！	
-d1613	Kaori	dialogue	meet0		そんな、酷い！　酷いわ！！	
-d1614	Kaori	dialogue	meet1		やっぱり来てくれたのね[0000]・[0000]・[0000]・[0000]	
-d1615	Kaori	dialogue	talk0		へぇぇ凄いじゃない	
-d1616	Kaori	dialogue	talk1		最後まで見捨てないでね	
-d1617	Kaori	dialogue	talk2		がんばっているじゃない	
-d1618	Kaori	dialogue	talk3		あなたがいれば安心ね	
-d1619	Kaori	dialogue	talk4		死んだら承知しないわよ	
+d1599	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1600	Kaori	dialogue	meet0		こ、怖い、誰か助けてちょうだい！	I-I'm scared! Somebody, please, save me!
+d1601	Kaori	dialogue	meet0		あ、あなたは私を助けに来た王子様？	A-are you my prince, come to rescue me?
+d1602	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]大丈夫か？	[0000].[0000].[0000].Are you all right?
+d1603	Kaori	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ごめんなさい。\n取り乱していたみたい	[0000].[0000].[0000].I'm sorry. I must have lost my head.
+d1604	Ness	dialogue	meet0		そうか、僕はネス	I see. I'm Ness.
+d1605	Kaori	dialogue	meet0		私はＴＨＸ０８７５\nカオリ	I'm THX0875, Kaori.
+d1606	Kaori	dialogue	meet0		あなたは何故ここに来たの？	Why did you come here?
+d1607	Kaori	dialogue	meet0		まぁ怖い。\n人を殺したりするの？	Oh, how frightening! Do you kill people?
+d1608	Ness	dialogue	meet0		いや、人とは戦っていない。\n得体の知れない化け物と戦わされている	No, I'm not fighting people. They're making\nme fight monsters I can't even identify.
+d1609	Kaori	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ねぇ、\nお願いがあるのだけど	[0000].[0000].[0000].Say, I have a favor to ask you.
+d1610	Ness	dialogue	meet0		何ですか？	What is it?
+d1611	Kaori	dialogue	meet0		ここから連れ出してくれない？\nこんな怖い所から早く出たいの！	Won't you take me out of here? I want to\nget out of this horrible place right away!
+d1612	Kaori	dialogue	meet0		ええ、任せてちょうだい！	Why, yes! Leave it to me!
+d1613	Kaori	dialogue	meet0		そんな、酷い！　酷いわ！！	No! How awful! How awful of you!!
+d1614	Kaori	dialogue	meet1		やっぱり来てくれたのね[0000]・[0000]・[0000]・[0000]	You came for me after all[0000].[0000].[0000].
+d1615	Kaori	dialogue	talk0		へぇぇ凄いじゃない	My, my, aren't you amazing!
+d1616	Kaori	dialogue	talk1		最後まで見捨てないでね	Promise you'll stay with me right to the end.
+d1617	Kaori	dialogue	talk2		がんばっているじゃない	My, you're doing your best, aren't you?
+d1618	Kaori	dialogue	talk3		あなたがいれば安心ね	I feel so safe when you're here.
+d1619	Kaori	dialogue	talk4		死んだら承知しないわよ	I'll never forgive you if you die!

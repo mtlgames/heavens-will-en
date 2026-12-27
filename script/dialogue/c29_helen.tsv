@@ -1,43 +1,43 @@
 id	speaker	box	scene	max	jp	en
-d0930	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0931	Helen	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]誰？	
-d0932	Ness	dialogue	meet0		こわがらないで、\n僕はネス[0000]・[0000]・[0000]・[0000]	
-d0933	Helen	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]	
-d0934	Ness	dialogue	meet0		本当の名前じゃないよ	
-d0935	Ness	dialogue	meet0		バタフライって、男につけられたんだ。\n僕の記憶はそいつに奪われたらしい	
-d0936	Helen	dialogue	meet0		私[0000]・[0000]・[0000]・[0000]あなたの事、知ってます	
-d0937	Ness	dialogue	meet0		本当[0000]・[0000]・[0000]・[0000]！	
-d0938	Helen	dialogue	meet0		ほんの少しだけど博士のところで\nあなたに関するデータを見た事があるの	
-d0939	Helen	dialogue	meet0		あれは[0000]・[0000]・[0000]・[0000]\nたぶんあなただった	
-d0940	Ness	dialogue	meet0		僕に関するデータ[0000]・[0000]・[0000]・[0000]。\nそんなものが	
-d0941	Ness	dialogue	meet0		そこには何が書いてあったんだ？	
-d0942	Helen	dialogue	meet0		もう、よく[0000]・[0000]・[0000]・[0000]覚えていない	
-d0943	Helen	dialogue	meet0		けど、あなたは子供の頃から\nずっと博士の監視下にあったのよ	
-d0944	Ness	dialogue	meet0		僕が監視されていた[0000]・[0000]・[0000]・[0000]	
-d0945	Helen	dialogue	meet0		適合者だって[0000]・[0000]・[0000]・[0000]言ってた	
-d0946	Ness	dialogue	meet0		なんの適合者だったのか、思い出せる？	
-d0947	Helen	dialogue	meet0		たぶんスーパーソルジャー計画の事だったと思う	
-d0948	Ness	dialogue	meet0		それは何のための計画[0000]・[0000]・[0000]・[0000]？	
-d0949	Helen	dialogue	meet0		戦争に[0000]・[0000]・[0000]・[0000]使うって、言ってた	
-d0950	Ness	dialogue	meet0		戦争に[0000]・[0000]・[0000]・[0000]	
-d0951	Ness	dialogue	meet0		さっき、博士って言ってたね。\n博士って[0000]・[0000]・[0000]・[0000]	
-d0952	Helen	dialogue	meet0		ヨゼフ・レイ・メンゲレ博士	
-d0953	Helen	dialogue	meet0		天才って、言われてる[0000]・[0000]・[0000]・[0000]	
-d0954	Helen	dialogue	meet0		けど、とても怖い人よ。\nみんな本当は悪魔だって言ってる	
-d0955	Ness	dialogue	meet0		ヨゼフ・レイ・メンゲレ[0000]・[0000]・[0000]・[0000]\n何のために僕を[0000]・[0000]・[0000]・[0000]	
-d0956	Helen	dialogue	meet0		ネス、私を連れて行って下さい	
-d0957	Helen	dialogue	meet0		私はＴＨＸ０９７１\nヘレン	
-d0958	Helen	dialogue	meet0		お願いします、\nここを出て一緒に戦いたいんです	
-d0959	Helen	dialogue	meet0		ありがとう、\n必死でついていきます	
-d0960	Ness	dialogue	meet0		すまないが一緒には行けない	
-d0961	Helen	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]	
-d0962	Helen	dialogue	meet1		お願いします、連れて行ってください	
-d0963	Helen	dialogue	meet1		そんな[0000]・[0000]・[0000]・[0000]	
-d0964	Helen	dialogue	talk0		凄いですね[0000]・[0000]・[0000]・[0000]さすがです	
-d0965	Helen	dialogue	talk1		必ず生きてここを出ましょう	
-d0966	Helen	dialogue	talk2		私[0000]・[0000]・[0000]・[0000]最後まであきらめません	
-d0967	Helen	dialogue	talk3		大丈夫ですか？\n[0000]・[0000]・[0000]・[0000]とても辛そう	
-d0968	Helen	dialogue	talk4		あなたのためにもがんばります	
-d0969	Helen	dialogue	talk5		凄いですね[0000]・[0000]・[0000]・[0000]さすがです	
-d0970	Helen	dialogue	talk7		私[0000]・[0000]・[0000]・[0000]最後まであきらめません	
-d0971	Helen	dialogue	talk8		大丈夫ですか？\n[0000]・[0000]・[0000]・[0000]とても辛そう	
+d0930	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0931	Helen	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]誰？	Who[0000].[0000].[0000].are you?
+d0932	Ness	dialogue	meet0		こわがらないで、\n僕はネス[0000]・[0000]・[0000]・[0000]	Don't be scared. I'm Ness[0000].[0000].[0000].
+d0933	Helen	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]	Ness[0000].[0000].[0000].
+d0934	Ness	dialogue	meet0		本当の名前じゃないよ	It's not my real name.
+d0935	Ness	dialogue	meet0		バタフライって、男につけられたんだ。\n僕の記憶はそいつに奪われたらしい	A man called Butterfly gave it to me.\nIt seems he's the one who stole my memories.
+d0936	Helen	dialogue	meet0		私[0000]・[0000]・[0000]・[0000]あなたの事、知ってます	I[0000].[0000].[0000].I know about you.
+d0937	Ness	dialogue	meet0		本当[0000]・[0000]・[0000]・[0000]！	Really[0000].[0000].[0000].!
+d0938	Helen	dialogue	meet0		ほんの少しだけど博士のところで\nあなたに関するデータを見た事があるの	Just a little, but...I saw some data\nabout you once, in the doctor's lab.
+d0939	Helen	dialogue	meet0		あれは[0000]・[0000]・[0000]・[0000]\nたぶんあなただった	That was[0000].[0000].[0000].I think it was you.
+d0940	Ness	dialogue	meet0		僕に関するデータ[0000]・[0000]・[0000]・[0000]。\nそんなものが	Data about me[0000].[0000].[0000].They have that?
+d0941	Ness	dialogue	meet0		そこには何が書いてあったんだ？	What did it say?
+d0942	Helen	dialogue	meet0		もう、よく[0000]・[0000]・[0000]・[0000]覚えていない	I don't[0000].[0000].[0000].really remember anymore.
+d0943	Helen	dialogue	meet0		けど、あなたは子供の頃から\nずっと博士の監視下にあったのよ	But the doctor had you under watch the\nwhole time, ever since you were a child.
+d0944	Ness	dialogue	meet0		僕が監視されていた[0000]・[0000]・[0000]・[0000]	I was being watched[0000].[0000].[0000].
+d0945	Helen	dialogue	meet0		適合者だって[0000]・[0000]・[0000]・[0000]言ってた	They said[0000].[0000].[0000].you were a match.
+d0946	Ness	dialogue	meet0		なんの適合者だったのか、思い出せる？	A match for what? Can you remember?
+d0947	Helen	dialogue	meet0		たぶんスーパーソルジャー計画の事だったと思う	I think it was probably for\nthe Super Soldier Project.
+d0948	Ness	dialogue	meet0		それは何のための計画[0000]・[0000]・[0000]・[0000]？	What's that project for[0000].[0000].[0000].?
+d0949	Helen	dialogue	meet0		戦争に[0000]・[0000]・[0000]・[0000]使うって、言ってた	To use[0000].[0000].[0000].in war. That's what they said.
+d0950	Ness	dialogue	meet0		戦争に[0000]・[0000]・[0000]・[0000]	In war[0000].[0000].[0000].
+d0951	Ness	dialogue	meet0		さっき、博士って言ってたね。\n博士って[0000]・[0000]・[0000]・[0000]	You said "the doctor" just now.\nWho's the doctor[0000].[0000].[0000].?
+d0952	Helen	dialogue	meet0		ヨゼフ・レイ・メンゲレ博士	Dr. Josef Rei Mengele.
+d0953	Helen	dialogue	meet0		天才って、言われてる[0000]・[0000]・[0000]・[0000]	They say[0000].[0000].[0000].he's a genius[0000].[0000].[0000].
+d0954	Helen	dialogue	meet0		けど、とても怖い人よ。\nみんな本当は悪魔だって言ってる	But he's a very frightening man.\nEveryone says he's really a devil.
+d0955	Ness	dialogue	meet0		ヨゼフ・レイ・メンゲレ[0000]・[0000]・[0000]・[0000]\n何のために僕を[0000]・[0000]・[0000]・[0000]	Josef Rei Mengele[0000].[0000].[0000].What did he want with me[0000].[0000].[0000].?
+d0956	Helen	dialogue	meet0		ネス、私を連れて行って下さい	Ness, please take me with you.
+d0957	Helen	dialogue	meet0		私はＴＨＸ０９７１\nヘレン	I'm THX0971, Helen.
+d0958	Helen	dialogue	meet0		お願いします、\nここを出て一緒に戦いたいんです	Please. I want to get out of\nhere and fight alongside you.
+d0959	Helen	dialogue	meet0		ありがとう、\n必死でついていきます	Thank you. I'll do everything I can to keep up.
+d0960	Ness	dialogue	meet0		すまないが一緒には行けない	Sorry, but I can't take you with me.
+d0961	Helen	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]	Oh, no[0000].[0000].[0000].
+d0962	Helen	dialogue	meet1		お願いします、連れて行ってください	Please, take me with you.
+d0963	Helen	dialogue	meet1		そんな[0000]・[0000]・[0000]・[0000]	Oh, no[0000].[0000].[0000].
+d0964	Helen	dialogue	talk0		凄いですね[0000]・[0000]・[0000]・[0000]さすがです	That was amazing[0000].[0000].[0000].Just what I'd expect of you.
+d0965	Helen	dialogue	talk1		必ず生きてここを出ましょう	Let's make sure we get out of here alive.
+d0966	Helen	dialogue	talk2		私[0000]・[0000]・[0000]・[0000]最後まであきらめません	I[0000].[0000].[0000].I won't give up, not until the very end.
+d0967	Helen	dialogue	talk3		大丈夫ですか？\n[0000]・[0000]・[0000]・[0000]とても辛そう	Are you all right? [0000].[0000].[0000].You look like you're in pain.
+d0968	Helen	dialogue	talk4		あなたのためにもがんばります	I'll do my best, for your sake too.
+d0969	Helen	dialogue	talk5		凄いですね[0000]・[0000]・[0000]・[0000]さすがです	That was amazing[0000].[0000].[0000].Just what I'd expect of you.
+d0970	Helen	dialogue	talk7		私[0000]・[0000]・[0000]・[0000]最後まであきらめません	I[0000].[0000].[0000].I won't give up, not until the very end.
+d0971	Helen	dialogue	talk8		大丈夫ですか？\n[0000]・[0000]・[0000]・[0000]とても辛そう	Are you all right? [0000].[0000].[0000].You look like you're in pain.

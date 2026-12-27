@@ -1,22 +1,22 @@
 id	speaker	box	scene	max	jp	en
-d1519	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1520	Guy	dialogue	meet0		くそっ、この私が[0000]・[0000]・[0000]・[0000]	
-d1521	Guy	dialogue	meet0		貴様に心配されるいわれはない	
-d1522	Guy	dialogue	meet0		それで、君は誰だ？\n何故ここにいる？	
-d1523	Ness	dialogue	meet0		君の名は？	
-d1524	Guy	dialogue	meet0		特別に教えてやろう	
-d1525	Guy	dialogue	meet0		私はＴＨＸ１０３１\nガイ	
-d1526	Guy	dialogue	meet0		レーダーの力がある	
-d1527	Ness	dialogue	meet0		レーダーか	
-d1528	Guy	dialogue	meet0		どうだネスよ。\n私がここから力を貸してやろう	
-d1529	Guy	dialogue	meet0		私の力を見せてやるぞ	
-d1530	Ness	dialogue	meet0		すまない、間に合っている	
-d1531	Guy	dialogue	meet0		な、何ぃ！	
-d1532	Guy	dialogue	meet1		やはり、私の助力が必要なのだな	
-d1533	Guy	dialogue	meet1		かまわんぞ、\nついて行ってやっても	
-d1534	Guy	dialogue	talk0		中々やるな\n誉めてやる	
-d1535	Guy	dialogue	talk1		次も私がいれば問題ない	
-d1536	Guy	dialogue	talk2		ほほぅ、やるではないか	
-d1537	Guy	dialogue	talk3		次も油断せず精進する事だ	
-d1538	Guy	dialogue	talk4		私を完璧に守るのだぞ	
-d1539	Guy	dialogue	talk5		中々やるな。\n誉めてやる	
+d1519	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1520	Guy	dialogue	meet0		くそっ、この私が[0000]・[0000]・[0000]・[0000]	Curses! That I, of all people[0000].[0000].[0000].
+d1521	Guy	dialogue	meet0		貴様に心配されるいわれはない	I have no need of concern from the likes of you.
+d1522	Guy	dialogue	meet0		それで、君は誰だ？\n何故ここにいる？	Now then, who are you? Why are you here?
+d1523	Ness	dialogue	meet0		君の名は？	What's your name?
+d1524	Guy	dialogue	meet0		特別に教えてやろう	I shall make an exception and tell you.
+d1525	Guy	dialogue	meet0		私はＴＨＸ１０３１\nガイ	I am THX1031, Guy.
+d1526	Guy	dialogue	meet0		レーダーの力がある	I possess the power of Radar.
+d1527	Ness	dialogue	meet0		レーダーか	Radar, huh?
+d1528	Guy	dialogue	meet0		どうだネスよ。\n私がここから力を貸してやろう	What say you, Ness?\nI shall lend you my power from here on.
+d1529	Guy	dialogue	meet0		私の力を見せてやるぞ	I shall show you what my power can do!
+d1530	Ness	dialogue	meet0		すまない、間に合っている	Sorry, but I've got all the help I need.
+d1531	Guy	dialogue	meet0		な、何ぃ！	Wh-what!?
+d1532	Guy	dialogue	meet1		やはり、私の助力が必要なのだな	So you do require my assistance after all.
+d1533	Guy	dialogue	meet1		かまわんぞ、\nついて行ってやっても	Very well. I do not mind accompanying you.
+d1534	Guy	dialogue	talk0		中々やるな\n誉めてやる	Not bad. You have earned my praise.
+d1535	Guy	dialogue	talk1		次も私がいれば問題ない	As long as I am here, the next\none will pose no problem either.
+d1536	Guy	dialogue	talk2		ほほぅ、やるではないか	Oho, you are not half bad.
+d1537	Guy	dialogue	talk3		次も油断せず精進する事だ	Do not let your guard down next\ntime, either. Apply yourself.
+d1538	Guy	dialogue	talk4		私を完璧に守るのだぞ	You are to protect me perfectly.
+d1539	Guy	dialogue	talk5		中々やるな。\n誉めてやる	Not bad. You have earned my praise.

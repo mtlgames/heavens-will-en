@@ -1,26 +1,26 @@
 id	speaker	box	scene	max	jp	en
-d1774	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1775	Orlando	dialogue	meet0		貴様か！\n俺をこんな所に閉じ込めたのは！	
-d1776	Ness	dialogue	meet0		違います。\n僕もここに連れて来られたんです	
-d1777	Ness	dialogue	meet0		ここではバタフライという奴に\nサバイバルゲームをやらされているんだ	
-d1778	Orlando	dialogue	meet0		本当か？	
-d1779	Ness	dialogue	meet0		嘘は言っていない	
-d1780	Orlando	dialogue	meet0		[0000]・[0000]・[0000]・[0000]分かった、\n信じてやる	
-d1781	Ness	dialogue	meet0		それで[0000]・[0000]・[0000]・[0000]君は？	
-d1782	Orlando	dialogue	meet0		俺はＴＨＸ４０３０\nオーランド	
-d1783	Orlando	dialogue	meet0		知るかっ、そんな事！	
-d1784	Orlando	dialogue	meet0		俺も連れて来られているから\n訳が分からんのだ	
-d1785	Ness	dialogue	meet0		外から連れて来られたのか？	
-d1786	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうか	
-d1787	Orlando	dialogue	meet0		おい、貴様ここまで来たのなら\n俺をここから出していけ！	
-d1788	Orlando	dialogue	meet0		頼む[0000]・[0000]・[0000]・[0000]ここは嫌なんだ！	
-d1789	Orlando	dialogue	meet0		おお、そうか。\nありがとう	
-d1790	Orlando	dialogue	meet0		何[0000]・[0000]・[0000]・[0000]ふざけるな！	
-d1791	Orlando	dialogue	meet1		貴様、今度こそ必ず連れて行け！	
-d1792	Orlando	dialogue	meet1		何[0000]・[0000]・[0000]・[0000]ふざけるな！	
-d1793	Orlando	dialogue	talk0		俺をちゃんと最後まで連れて行けよ	
-d1794	Orlando	dialogue	talk1		俺を見捨てたら承知せんぞ！	
-d1795	Orlando	dialogue	talk2		命を預けているんだ。\n頼むぞ	
-d1796	Orlando	dialogue	talk3		油断なんかするな。\nいいか肝に命じておけ！	
-d1797	Orlando	dialogue	talk4		よくやったな！	
-d1798	Orlando	dialogue	talk7		命を預けているんだ、\n頼むぞ！	
+d1774	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1775	Orlando	dialogue	meet0		貴様か！\n俺をこんな所に閉じ込めたのは！	So it was you! You're the bastard\nwho locked me up in here!
+d1776	Ness	dialogue	meet0		違います。\n僕もここに連れて来られたんです	No, I'm not. I was brought here, too.
+d1777	Ness	dialogue	meet0		ここではバタフライという奴に\nサバイバルゲームをやらされているんだ	Some guy called Butterfly is forcing\nme to play a survival game here.
+d1778	Orlando	dialogue	meet0		本当か？	Is that true?
+d1779	Ness	dialogue	meet0		嘘は言っていない	I'm not lying.
+d1780	Orlando	dialogue	meet0		[0000]・[0000]・[0000]・[0000]分かった、\n信じてやる	[0000].[0000].[0000].Got it. I'll take your word for it.
+d1781	Ness	dialogue	meet0		それで[0000]・[0000]・[0000]・[0000]君は？	So[0000].[0000].[0000]. who are you?
+d1782	Orlando	dialogue	meet0		俺はＴＨＸ４０３０\nオーランド	I'm THX4030, Orlando!
+d1783	Orlando	dialogue	meet0		知るかっ、そんな事！	How the hell should I know!?
+d1784	Orlando	dialogue	meet0		俺も連れて来られているから\n訳が分からんのだ	I was dragged here too, so I've\ngot no damn idea what's going on!
+d1785	Ness	dialogue	meet0		外から連れて来られたのか？	Were you brought here from outside?
+d1786	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうか	[0000].[0000].[0000].I see.
+d1787	Orlando	dialogue	meet0		おい、貴様ここまで来たのなら\n俺をここから出していけ！	Hey, you! If you've made it this far,\nthen get me out of here before you go!
+d1788	Orlando	dialogue	meet0		頼む[0000]・[0000]・[0000]・[0000]ここは嫌なんだ！	Please[0000].[0000].[0000]. I can't stand it here!
+d1789	Orlando	dialogue	meet0		おお、そうか。\nありがとう	Ohh, really? Thank you!
+d1790	Orlando	dialogue	meet0		何[0000]・[0000]・[0000]・[0000]ふざけるな！	What[0000].[0000].[0000].? Don't you mess with me!
+d1791	Orlando	dialogue	meet1		貴様、今度こそ必ず連れて行け！	You bastard, this time you're\ndamn well taking me with you!
+d1792	Orlando	dialogue	meet1		何[0000]・[0000]・[0000]・[0000]ふざけるな！	What[0000].[0000].[0000].? Don't you mess with me!
+d1793	Orlando	dialogue	talk0		俺をちゃんと最後まで連れて行けよ	You'd better take me along right to the very end!
+d1794	Orlando	dialogue	talk1		俺を見捨てたら承知せんぞ！	Abandon me, and I'll make you pay for it!
+d1795	Orlando	dialogue	talk2		命を預けているんだ。\n頼むぞ	I'm trusting you with my life here.\nDon't let me down.
+d1796	Orlando	dialogue	talk3		油断なんかするな。\nいいか肝に命じておけ！	Don't you let your guard down!\nYou hear me? Burn that into your skull!
+d1797	Orlando	dialogue	talk4		よくやったな！	Damn good work!
+d1798	Orlando	dialogue	talk7		命を預けているんだ、\n頼むぞ！	I'm trusting you with my life here!\nDon't let me down!

@@ -1,24 +1,24 @@
 id	speaker	box	scene	max	jp	en
-d1832	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1833	Toby	dialogue	meet0		俺はＴＨＸ３８３８\nビート	
-d1834	Toby	dialogue	meet0		レーダーの能力者だ	
-d1835	Ness	dialogue	meet0		僕はネスって、言われている	
-d1836	Toby	dialogue	meet0		君は何故防護バリアーの外に出ているんだ？	
-d1837	Ness	dialogue	meet0		僕は命をかけたゲームをやらされている。\n僕と君達の命を使ってね	
-d1838	Toby	dialogue	meet0		酷いな、人の命を何だと思っているんだ	
-d1839	Ness	dialogue	meet0		僕にこんなサバイバルゲームをさせて\n一体どうしたいのだろう[0000]・[0000]・[0000]・[0000]？	
-d1840	Toby	dialogue	meet0		案外、闘争本能を見ているのかもな	
-d1841	Ness	dialogue	meet0		闘争本能？	
-d1842	Toby	dialogue	meet0		命を脅かされたら嫌でも戦うだろ？\nだから、そうじゃないかと思っただけさ	
-d1843	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]	
-d1844	Toby	dialogue	meet0		なぁネス、この防護バリアーから俺を出せる？	
-d1845	Toby	dialogue	meet0		じゃあ、出してくれよ。\nそしたら俺も力を貸すからさ	
-d1846	Toby	dialogue	meet0		ここにいるのは嫌なんだ[0000]・[0000]・[0000]・[0000]頼む！	
-d1847	Toby	dialogue	meet0		そうか、\nありがとうな	
-d1848	Toby	dialogue	meet0		もうこの中からは出られないかな	
-d1849	Toby	dialogue	meet1		頼む！\n連れて行ってくれ！！	
-d1850	Toby	dialogue	talk0		強いねぇ	
-d1851	Toby	dialogue	talk1		僕の守りも忘れないでくれよ	
-d1852	Toby	dialogue	talk2		僕を忘れて先に行かないでくれよ	
-d1853	Toby	dialogue	talk3		頼んだよ、\nネス	
-d1854	Toby	dialogue	talk4		僕の命もかかってる、\n頼んだぞ	
+d1832	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1833	Toby	dialogue	meet0		俺はＴＨＸ３８３８\nビート	I'm THX3838, Beat.
+d1834	Toby	dialogue	meet0		レーダーの能力者だ	My ability is Radar.
+d1835	Ness	dialogue	meet0		僕はネスって、言われている	They call me Ness.
+d1836	Toby	dialogue	meet0		君は何故防護バリアーの外に出ているんだ？	How come you're outside the protective barrier?
+d1837	Ness	dialogue	meet0		僕は命をかけたゲームをやらされている。\n僕と君達の命を使ってね	I'm being forced to play a game with\nlives at stake. Mine, and all of yours.
+d1838	Toby	dialogue	meet0		酷いな、人の命を何だと思っているんだ	That's awful. Do people's\nlives mean nothing to them?
+d1839	Ness	dialogue	meet0		僕にこんなサバイバルゲームをさせて\n一体どうしたいのだろう[0000]・[0000]・[0000]・[0000]？	What could they possibly want, making\nme play a survival game like this[0000].[0000].[0000].?
+d1840	Toby	dialogue	meet0		案外、闘争本能を見ているのかもな	Who knows, maybe they're\nlooking at your fighting instinct.
+d1841	Ness	dialogue	meet0		闘争本能？	Fighting instinct?
+d1842	Toby	dialogue	meet0		命を脅かされたら嫌でも戦うだろ？\nだから、そうじゃないかと思っただけさ	If your life's threatened, you'll fight\nwhether you like it or not, right?\nSo I just figured that might be it.
+d1843	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]	[0000].[0000].[0000].
+d1844	Toby	dialogue	meet0		なぁネス、この防護バリアーから俺を出せる？	Hey, Ness, can you get me out\nof this protective barrier?
+d1845	Toby	dialogue	meet0		じゃあ、出してくれよ。\nそしたら俺も力を貸すからさ	Then let me out, will you? Do that,\nand I'll lend you my power, too.
+d1846	Toby	dialogue	meet0		ここにいるのは嫌なんだ[0000]・[0000]・[0000]・[0000]頼む！	I hate being in here[0000].[0000].[0000]. Please!
+d1847	Toby	dialogue	meet0		そうか、\nありがとうな	Yeah? Thanks, man.
+d1848	Toby	dialogue	meet0		もうこの中からは出られないかな	Guess I'm never getting out of this thing, huh?
+d1849	Toby	dialogue	meet1		頼む！\n連れて行ってくれ！！	Please! Take me with you!!
+d1850	Toby	dialogue	talk0		強いねぇ	You're strong, all right.
+d1851	Toby	dialogue	talk1		僕の守りも忘れないでくれよ	Don't forget to protect me too, will you?
+d1852	Toby	dialogue	talk2		僕を忘れて先に行かないでくれよ	Don't go forgetting me and\nrunning on ahead, will you?
+d1853	Toby	dialogue	talk3		頼んだよ、\nネス	I'm counting on you, Ness.
+d1854	Toby	dialogue	talk4		僕の命もかかってる、\n頼んだぞ	My life's riding on this, too. I'm counting on you.

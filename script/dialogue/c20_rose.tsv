@@ -1,28 +1,28 @@
 id	speaker	box	scene	max	jp	en
-d0608	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0609	Rose	dialogue	meet0		あなた、誰？	
-d0610	Rose	dialogue	meet0		お願い、殺さないで	
-d0611	Ness	dialogue	meet0		僕は殺しに来たんじゃないよ	
-d0612	Rose	dialogue	meet0		本当？	
-d0613	Ness	dialogue	meet0		名前を教えてくれるかい？	
-d0614	Rose	dialogue	meet0		私はＴＨＸ４７７１\nローズ	
-d0615	Rose	dialogue	meet0		ショックウェーブブルーの能力者です	
-d0616	Ness	dialogue	meet0		僕は生き残るために\nここでゲームをさせられているんだ	
-d0617	Rose	dialogue	meet0		私も生きたい[0000]・[0000]・[0000]・[0000]	
-d0618	Rose	dialogue	meet0		お願い、私をここから出して。\nここで死にたくない	
-d0619	Ness	dialogue	meet0		ここから出ても外には見た事もない\n化け物たちが沢山いるんだ	
-d0620	Ness	dialogue	meet0		僕も無事脱出できるかはまだわからない	
-d0621	Rose	dialogue	meet0		でもあきらめてないんでしょ？	
-d0622	Rose	dialogue	meet0		なら私もあきらめない	
-d0623	Rose	dialogue	meet0		とても怖いけど、\nここにいればいつか殺される	
-d0624	Rose	dialogue	meet0		だから私も行きたいの	
-d0625	Rose	dialogue	meet0		分かったわ	
-d0626	Ness	dialogue	meet0		すまないけど、\n連れて行くことは無理だ	
-d0627	Rose	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]助けてくれないのね	
-d0628	Rose	dialogue	meet1		お願い、私を連れて行ってください	
-d0629	Rose	dialogue	meet1		そう[0000]・[0000]・[0000]・[0000]助けてくれないのね	
-d0630	Rose	dialogue	talk1		あなたといるとがんばれる気がする	
-d0631	Rose	dialogue	talk2		怖かったでも、\nあなたがいたから大丈夫	
-d0632	Rose	dialogue	talk3		なんだか不思議[0000]・[0000]・[0000]・[0000]\nこんな気持ちはじめて	
-d0633	Rose	dialogue	talk4		ネス、あなたは私たちの希望です	
-d0634	Rose	dialogue	talk8		なんだか不思議[0000]・[0000]・[0000]・[0000]\nこんな気持ちはじめて	
+d0608	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0609	Rose	dialogue	meet0		あなた、誰？	Who are you?
+d0610	Rose	dialogue	meet0		お願い、殺さないで	Please, don't kill me.
+d0611	Ness	dialogue	meet0		僕は殺しに来たんじゃないよ	I didn't come here to kill you.
+d0612	Rose	dialogue	meet0		本当？	Really?
+d0613	Ness	dialogue	meet0		名前を教えてくれるかい？	Will you tell me your name?
+d0614	Rose	dialogue	meet0		私はＴＨＸ４７７１\nローズ	I'm THX4771, Rose.
+d0615	Rose	dialogue	meet0		ショックウェーブブルーの能力者です	I have the Shock Wave Blue ability.
+d0616	Ness	dialogue	meet0		僕は生き残るために\nここでゲームをさせられているんだ	I'm being forced to play a game here to stay alive.
+d0617	Rose	dialogue	meet0		私も生きたい[0000]・[0000]・[0000]・[0000]	I want to live, too[0000].[0000].[0000].
+d0618	Rose	dialogue	meet0		お願い、私をここから出して。\nここで死にたくない	Please, let me out of here.\nI don't want to die in this place.
+d0619	Ness	dialogue	meet0		ここから出ても外には見た事もない\n化け物たちが沢山いるんだ	Even if you get out, there are monsters\neverywhere, unlike anything you've ever seen.
+d0620	Ness	dialogue	meet0		僕も無事脱出できるかはまだわからない	I don't know yet if I'll make it out safely myself.
+d0621	Rose	dialogue	meet0		でもあきらめてないんでしょ？	But you haven't given up, have you?
+d0622	Rose	dialogue	meet0		なら私もあきらめない	Then I won't give up either.
+d0623	Rose	dialogue	meet0		とても怖いけど、\nここにいればいつか殺される	I'm so scared, but if I stay here,\nthey'll kill me sooner or later.
+d0624	Rose	dialogue	meet0		だから私も行きたいの	That's why I want to go, too.
+d0625	Rose	dialogue	meet0		分かったわ	All right.
+d0626	Ness	dialogue	meet0		すまないけど、\n連れて行くことは無理だ	Sorry, but I can't take you with me.
+d0627	Rose	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]助けてくれないのね	Oh[0000].[0000].[0000].so you won't help me.
+d0628	Rose	dialogue	meet1		お願い、私を連れて行ってください	Please, take me with you.
+d0629	Rose	dialogue	meet1		そう[0000]・[0000]・[0000]・[0000]助けてくれないのね	Oh[0000].[0000].[0000].so you won't help me.
+d0630	Rose	dialogue	talk1		あなたといるとがんばれる気がする	When I'm with you, I feel like I can keep going.
+d0631	Rose	dialogue	talk2		怖かったでも、\nあなたがいたから大丈夫	I was scared. But you were\nthere, so I was all right.
+d0632	Rose	dialogue	talk3		なんだか不思議[0000]・[0000]・[0000]・[0000]\nこんな気持ちはじめて	It's kind of strange[0000].[0000].[0000].\nI've never felt this way before.
+d0633	Rose	dialogue	talk4		ネス、あなたは私たちの希望です	Ness, you're our hope.
+d0634	Rose	dialogue	talk8		なんだか不思議[0000]・[0000]・[0000]・[0000]\nこんな気持ちはじめて	It's kind of strange[0000].[0000].[0000].\nI've never felt this way before.

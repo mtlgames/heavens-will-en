@@ -7,6 +7,7 @@ so the drawing code needs no lookup:
 Sheets: gfx/font/dialogue.png and prompt.png, 32 x 4 cells of 16 px, drawn by tools/makefont.py. widths.tsv holds each
 character's advance in both.
 """
+import functools
 import re
 from pathlib import Path
 
@@ -25,6 +26,7 @@ CODES = {chr(c): c for c in range(0x20, 0x7F) if not chr(c).isdigit()} | \
 assert len(set(CODES.values())) == len(CODES) and 0x0A not in CODES.values() and 0 not in CODES.values()
 
 
+@functools.cache
 def widths():
     """{font: {character: advance in px}}."""
     out = {name: {} for name in FONTS}

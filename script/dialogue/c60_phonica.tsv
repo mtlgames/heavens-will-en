@@ -1,30 +1,30 @@
 id	speaker	box	scene	max	jp	en
-d1855	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1856	Phonica	dialogue	meet0		何よ、あなた？	
-d1857	Phonica	dialogue	meet0		私はＴＨＸ３１５６\nフォニカ	
-d1858	Ness	dialogue	meet0		ここの事で何か知っていたら教えて欲しい	
-d1859	Phonica	dialogue	meet0		バタフライって奴の事を少し知っているわ	
-d1860	Phonica	dialogue	meet0		バタフライはドクター・メンゲレという男で\nＯＲＩＺＯＮという兵器メーカーの\n生物兵器開発の責任者よ	
-d1861	Ness	dialogue	meet0		ドクター・メンゲレ、生物兵器[0000]・[0000]・[0000]・[0000]	
-d1862	Ness	dialogue	meet0		今、僕がさせられている事は\n兵器開発に関係する事なのか[0000]・[0000]・[0000]・[0000]	
-d1863	Phonica	dialogue	meet0		恐らくそんな所じゃない？	
-d1864	Ness	dialogue	meet0		君は何故この事を知っているんだ？	
-d1865	Phonica	dialogue	meet0		忘れたわ	
-d1866	Ness	dialogue	meet0		忘れた？	
-d1867	Phonica	dialogue	meet0		言い方が悪かったわね。\n記憶を消されたのよ	
-d1868	Ness	dialogue	meet0		記憶を消された[0000]・[0000]・[0000]・[0000]	
-d1869	Phonica	dialogue	meet0		どうも私は奴らにとって\n都合の悪い事を聞いたらしいの	
-d1870	Phonica	dialogue	meet0		それで記憶を洗いざらい消されたのよ	
-d1871	Phonica	dialogue	meet0		でも、バタフライの事と奴らへの\n強烈な恨みだけは忘れなかったみたいなの	
-d1872	Ness	dialogue	meet0		そうだったのか	
-d1873	Phonica	dialogue	meet0		分かってくれた？	
-d1874	Ness	dialogue	meet0		ああ	
-d1875	Phonica	dialogue	meet0		じゃあ、私をここから出して。\n奴らに恨みを晴らしたいのよ	
-d1876	Phonica	dialogue	meet0		やった。\nあなた、話が分かるわね	
-d1877	Phonica	dialogue	meet0		そんな、どうしてよ！？	
-d1878	Phonica	dialogue	meet1		また来たのね。\n連れて行ってもらえるの？	
-d1879	Phonica	dialogue	talk0		絶対大丈夫。\n必ず生き残れるわ	
-d1880	Phonica	dialogue	talk1		どんな強敵が現れても諦めなければ、\n必ず隙が出来るはずよ	
-d1881	Phonica	dialogue	talk2		心を強く持てばどんな事も切り抜けられるわ	
-d1882	Phonica	dialogue	talk3		私は最期まで諦めないわ	
-d1883	Phonica	dialogue	talk4		あなたみたいな凄い男とは初めて会ったわ	
+d1855	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1856	Phonica	dialogue	meet0		何よ、あなた？	What do you want?
+d1857	Phonica	dialogue	meet0		私はＴＨＸ３１５６\nフォニカ	I'm THX3156, Phonica.
+d1858	Ness	dialogue	meet0		ここの事で何か知っていたら教えて欲しい	If you know anything about this\nplace, I'd like you to tell me.
+d1859	Phonica	dialogue	meet0		バタフライって奴の事を少し知っているわ	I know a little about that guy called Butterfly.
+d1860	Phonica	dialogue	meet0		バタフライはドクター・メンゲレという男で\nＯＲＩＺＯＮという兵器メーカーの\n生物兵器開発の責任者よ	Butterfly is a man named Dr. Mengele.\nHe's in charge of developing bioweapons\nat a weapons maker called ORIZON.
+d1861	Ness	dialogue	meet0		ドクター・メンゲレ、生物兵器[0000]・[0000]・[0000]・[0000]	Dr. Mengele, bioweapons[0000].[0000].[0000].
+d1862	Ness	dialogue	meet0		今、僕がさせられている事は\n兵器開発に関係する事なのか[0000]・[0000]・[0000]・[0000]	Could what I'm being forced to do have\nsomething to do with weapons development[0000].[0000].[0000].?
+d1863	Phonica	dialogue	meet0		恐らくそんな所じゃない？	That's probably about the\nsize of it, don't you think?
+d1864	Ness	dialogue	meet0		君は何故この事を知っているんだ？	How do you know all this?
+d1865	Phonica	dialogue	meet0		忘れたわ	I forgot.
+d1866	Ness	dialogue	meet0		忘れた？	You forgot?
+d1867	Phonica	dialogue	meet0		言い方が悪かったわね。\n記憶を消されたのよ	I put that badly. My memory was erased.
+d1868	Ness	dialogue	meet0		記憶を消された[0000]・[0000]・[0000]・[0000]	Your memory was erased[0000].[0000].[0000].
+d1869	Phonica	dialogue	meet0		どうも私は奴らにとって\n都合の悪い事を聞いたらしいの	Apparently I heard something\nthat was inconvenient for them.
+d1870	Phonica	dialogue	meet0		それで記憶を洗いざらい消されたのよ	So they wiped my memory, every last bit of it.
+d1871	Phonica	dialogue	meet0		でも、バタフライの事と奴らへの\n強烈な恨みだけは忘れなかったみたいなの	But it seems I never forgot Butterfly,\nor how fiercely I hate them.
+d1872	Ness	dialogue	meet0		そうだったのか	So that's what happened.
+d1873	Phonica	dialogue	meet0		分かってくれた？	Do you understand now?
+d1874	Ness	dialogue	meet0		ああ	Yeah.
+d1875	Phonica	dialogue	meet0		じゃあ、私をここから出して。\n奴らに恨みを晴らしたいのよ	Then let me out of here. I want to\nmake them pay for what they did.
+d1876	Phonica	dialogue	meet0		やった。\nあなた、話が分かるわね	Yes! You know how to listen to reason.
+d1877	Phonica	dialogue	meet0		そんな、どうしてよ！？	No! Why not!?
+d1878	Phonica	dialogue	meet1		また来たのね。\n連れて行ってもらえるの？	So you're back.\nAre you going to take me with you?
+d1879	Phonica	dialogue	talk0		絶対大丈夫。\n必ず生き残れるわ	You'll be absolutely fine.\nYou're going to survive, no matter what.
+d1880	Phonica	dialogue	talk1		どんな強敵が現れても諦めなければ、\n必ず隙が出来るはずよ	However strong the enemy is, if you don't\ngive up, they're bound to leave an opening.
+d1881	Phonica	dialogue	talk2		心を強く持てばどんな事も切り抜けられるわ	Keep your heart strong, and\nyou can get through anything.
+d1882	Phonica	dialogue	talk3		私は最期まで諦めないわ	I won't give up until my last breath.
+d1883	Phonica	dialogue	talk4		あなたみたいな凄い男とは初めて会ったわ	I've never met a man as amazing as you before.

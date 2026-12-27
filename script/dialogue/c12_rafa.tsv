@@ -1,32 +1,32 @@
 id	speaker	box	scene	max	jp	en
-d0341	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0342	Rafa	dialogue	meet0		何よ！　あんた！？	
-d0343	Rafa	dialogue	meet0		あなた、ゲームをやらされている人？	
-d0344	Ness	dialogue	meet0		知っているの？	
-d0345	Rafa	dialogue	meet0		いえ、少し聞いた事があるだけよ	
-d0346	Ness	dialogue	meet0		君の名前と能力は？	
-d0347	Rafa	dialogue	meet0		私はＴＨＸ１１１１\nラファ	
-d0348	Rafa	dialogue	meet0		能力はソードレッドよ！	
-d0349	Ness	dialogue	meet0		この施設について何か知っている事はあるかい？	
-d0350	Rafa	dialogue	meet0		さぁ、詳しい事は知らない	
-d0351	Rafa	dialogue	meet0		私は何かの実験のための適合者なのよ。\nそれで誘拐されてきたの	
-d0352	Ness	dialogue	meet0		僕も君と同じだ。\n外から連れて来られたんだね？	
-d0353	Rafa	dialogue	meet0		ただ記憶を消されて\nママの顔も思い出せないわ	
-d0354	Ness	dialogue	meet0		僕も同じだよ。\n僕にも過去の記憶がない	
-d0355	Ness	dialogue	meet0		外の世界の事で記憶に残っている事はない？	
-d0356	Rafa	dialogue	meet0		かすかに覚えている事があるわ。\nこの床や施設のあちこちで見られる\nマークには意味があるわ	
-d0357	Ness	dialogue	meet0		マーク[0000]・[0000]・[0000]・[0000]君の足元にあるそのマーク	
-d0358	Rafa	dialogue	meet0		そうよこれよ	
-d0359	Rafa	dialogue	meet0		ただの企業じゃないわ。\nたぶん軍と医学関係の関連企業が関っている	
-d0360	Rafa	dialogue	meet0		以前にも何かで\nこのマークを見てたはずなのよ[0000]・[0000]・[0000]・[0000]	
-d0361	Ness	dialogue	meet0		何故、そんな奴らが僕を実験に選んだんだ[0000]・[0000]・[0000]・[0000]	
-d0362	Rafa	dialogue	meet0		ここを脱出するなら\n力になってあげてもいいわよ！	
-d0363	Rafa	dialogue	meet0		サポートは任せなさい、\nその代わりしっかり守りなさいよ	
-d0364	Ness	dialogue	meet0		すまないが今は一緒には行けない	
-d0365	Rafa	dialogue	meet0		な、何ですって！	
-d0366	Rafa	dialogue	meet1		次が最後のチャンスよ！\n私を連れて行くの？　行かないの！？	
-d0367	Rafa	dialogue	talk0		中々やるじゃない	
-d0368	Rafa	dialogue	talk1		次も気を抜かない事ね	
-d0369	Rafa	dialogue	talk2		精々頑張りなさい	
-d0370	Rafa	dialogue	talk3		このまま一気に行くわよ	
-d0371	Rafa	dialogue	talk4		私が一緒に行ってるんだから\n有り難く思いなさい	
+d0341	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0342	Rafa	dialogue	meet0		何よ！　あんた！？	What!? Who do you think you are!?
+d0343	Rafa	dialogue	meet0		あなた、ゲームをやらされている人？	Are you the one they're forcing to play the game?
+d0344	Ness	dialogue	meet0		知っているの？	You know about it?
+d0345	Rafa	dialogue	meet0		いえ、少し聞いた事があるだけよ	No, I've only heard a little about it.
+d0346	Ness	dialogue	meet0		君の名前と能力は？	What's your name? What ability do you have?
+d0347	Rafa	dialogue	meet0		私はＴＨＸ１１１１\nラファ	I'm THX1111, Rafa.
+d0348	Rafa	dialogue	meet0		能力はソードレッドよ！	And my ability is Sword Red!
+d0349	Ness	dialogue	meet0		この施設について何か知っている事はあるかい？	Do you know anything about this facility?
+d0350	Rafa	dialogue	meet0		さぁ、詳しい事は知らない	Who knows? I haven't heard any details.
+d0351	Rafa	dialogue	meet0		私は何かの実験のための適合者なのよ。\nそれで誘拐されてきたの	I was a match for some experiment,\nyou see. That's why they kidnapped\nme and brought me here.
+d0352	Ness	dialogue	meet0		僕も君と同じだ。\n外から連れて来られたんだね？	I'm the same as you.\nSo you were brought here from outside?
+d0353	Rafa	dialogue	meet0		ただ記憶を消されて\nママの顔も思い出せないわ	It's just that they erased my memory.\nI can't even remember Mama's face.
+d0354	Ness	dialogue	meet0		僕も同じだよ。\n僕にも過去の記憶がない	Same here. I don't have any\nmemories of the past, either.
+d0355	Ness	dialogue	meet0		外の世界の事で記憶に残っている事はない？	Isn't there anything you still\nremember about the outside world?
+d0356	Rafa	dialogue	meet0		かすかに覚えている事があるわ。\nこの床や施設のあちこちで見られる\nマークには意味があるわ	There's one thing I faintly recall. The mark on this\nfloor and all over the facility means something.
+d0357	Ness	dialogue	meet0		マーク[0000]・[0000]・[0000]・[0000]君の足元にあるそのマーク	The mark[0000].[0000].[0000]. That mark at your feet?
+d0358	Rafa	dialogue	meet0		そうよこれよ	Yes, this one.
+d0359	Rafa	dialogue	meet0		ただの企業じゃないわ。\nたぶん軍と医学関係の関連企業が関っている	This is no ordinary company. Firms tied to the\nmilitary and medicine are probably involved.
+d0360	Rafa	dialogue	meet0		以前にも何かで\nこのマークを見てたはずなのよ[0000]・[0000]・[0000]・[0000]	I'm sure I've seen this mark somewhere before[0000].[0000].[0000].
+d0361	Ness	dialogue	meet0		何故、そんな奴らが僕を実験に選んだんだ[0000]・[0000]・[0000]・[0000]	Why would people like that\nchoose me for their experiment[0000].[0000].[0000].
+d0362	Rafa	dialogue	meet0		ここを脱出するなら\n力になってあげてもいいわよ！	If you're escaping from here,\nI suppose I could lend you my power!
+d0363	Rafa	dialogue	meet0		サポートは任せなさい、\nその代わりしっかり守りなさいよ	I'll back you up. In return,\nyou'd better keep me safe!
+d0364	Ness	dialogue	meet0		すまないが今は一緒には行けない	Sorry, but I can't take you with me now.
+d0365	Rafa	dialogue	meet0		な、何ですって！	Wh-What did you say!?
+d0366	Rafa	dialogue	meet1		次が最後のチャンスよ！\n私を連れて行くの？　行かないの！？	You've got one last chance!\nAre you taking me with you or not!?
+d0367	Rafa	dialogue	talk0		中々やるじゃない	You're not half bad.
+d0368	Rafa	dialogue	talk1		次も気を抜かない事ね	Don't you let your guard down next time, either.
+d0369	Rafa	dialogue	talk2		精々頑張りなさい	Do your best, for whatever that's worth.
+d0370	Rafa	dialogue	talk3		このまま一気に行くわよ	We're going straight through! Keep up!
+d0371	Rafa	dialogue	talk4		私が一緒に行ってるんだから\n有り難く思いなさい	You've got me with you. Be grateful.

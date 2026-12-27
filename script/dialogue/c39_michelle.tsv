@@ -1,34 +1,34 @@
 id	speaker	box	scene	max	jp	en
-d1242	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1243	Michelle	dialogue	meet0		あなた、誰[0000]・[0000]・[0000]・[0000]？	
-d1244	Ness	dialogue	meet0		僕はネス。\n君に危害を加えたりはしない	
-d1245	Ness	dialogue	meet0		ここから脱出したいんだ	
-d1246	Michelle	dialogue	meet0		私を殺しにきたわけじゃないのね	
-d1247	Ness	dialogue	meet0		うん、君の名は？	
-d1248	Michelle	dialogue	meet0		私はＴＨＸ５０１７\nミシェル	
-d1249	Michelle	dialogue	meet0		あなた、ここを脱出する\n実験をさせられているんでしょ？	
-d1250	Ness	dialogue	meet0		このサバイバルゲームの事を\n知っているの[0000]・[0000]・[0000]・[0000]？	
-d1251	Michelle	dialogue	meet0		私が選ばれた人に会ったのは、\n今日が初めてよ[0000]・[0000]・[0000]・[0000]	
-d1252	Michelle	dialogue	meet0		でも聞いた事はある[0000]・[0000]・[0000]・[0000]\n同じ仲間から	
-d1253	Ness	dialogue	meet0		その人は今どこにいるの[0000]・[0000]・[0000]・[0000]？	
-d1254	Michelle	dialogue	meet0		もう死んだと思うわ[0000]・[0000]・[0000]・[0000]	
-d1255	Michelle	dialogue	meet0		[0000]・[0000]・[0000]・[0000]あるいは、化け物にされたのよ	
-d1256	Michelle	dialogue	meet0		外にいる、奴らみたいな姿にね[0000]・[0000]・[0000]・[0000]	
-d1257	Ness	dialogue	meet0		あれは君たちを\n改造したものだっていうのか[0000]・[0000]・[0000]・[0000]	
-d1258	Michelle	dialogue	meet0		たぶんそうよ[0000]・[0000]・[0000]・[0000]	
-d1259	Michelle	dialogue	meet0		ここの人間はああいう生物兵器を\n世界中にばらまく気なのよ	
-d1260	Ness	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]	
-d1261	Michelle	dialogue	meet0		私はあんな化け物にはなりたくない\nお願い、私をここから出して[0000]・[0000]・[0000]・[0000]	
-d1262	Ness	dialogue	meet0		分かった。\n脱出するために力を貸して下さい	
-d1263	Michelle	dialogue	meet0		ええ、ありがとう	
-d1264	Ness	dialogue	meet0		すみませんが\n今は出してあげることは出来ません	
-d1265	Michelle	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]	
-d1266	Michelle	dialogue	meet1		よかった。\n助けてくれるの？	
-d1267	Ness	dialogue	meet1		脱出するために力を貸して下さい	
-d1268	Ness	dialogue	meet1		すみませんが一緒に行くことは出来ません	
-d1269	Michelle	dialogue	meet1		そんな[0000]・[0000]・[0000]・[0000]	
-d1270	Michelle	dialogue	talk0		これからも頼りにしてるわ	
-d1271	Michelle	dialogue	talk1		早くここから脱出しましょう	
-d1272	Michelle	dialogue	talk2		あなたの役に立ててよかった	
-d1273	Michelle	dialogue	talk3		必ずここから無事脱出できるわ。\n頑張って！	
-d1274	Michelle	dialogue	talk4		あなたに全てまかせるわ。\nだから、死なないでね	
+d1242	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1243	Michelle	dialogue	meet0		あなた、誰[0000]・[0000]・[0000]・[0000]？	Who are you[0000].[0000].[0000].?
+d1244	Ness	dialogue	meet0		僕はネス。\n君に危害を加えたりはしない	I'm Ness. I'm not going to hurt you.
+d1245	Ness	dialogue	meet0		ここから脱出したいんだ	I want to escape from here.
+d1246	Michelle	dialogue	meet0		私を殺しにきたわけじゃないのね	So you haven't come to kill me.
+d1247	Ness	dialogue	meet0		うん、君の名は？	No. What's your name?
+d1248	Michelle	dialogue	meet0		私はＴＨＸ５０１７\nミシェル	I'm THX5017, Michelle.
+d1249	Michelle	dialogue	meet0		あなた、ここを脱出する\n実験をさせられているんでしょ？	They're making you do the experiment, aren't\nthey? The one where you escape from here.
+d1250	Ness	dialogue	meet0		このサバイバルゲームの事を\n知っているの[0000]・[0000]・[0000]・[0000]？	You know about this survival game[0000].[0000].[0000].?
+d1251	Michelle	dialogue	meet0		私が選ばれた人に会ったのは、\n今日が初めてよ[0000]・[0000]・[0000]・[0000]	Today's the first time I've\nmet anyone they picked[0000].[0000].[0000].
+d1252	Michelle	dialogue	meet0		でも聞いた事はある[0000]・[0000]・[0000]・[0000]\n同じ仲間から	But I'd heard about it[0000].[0000].[0000].From another one of us.
+d1253	Ness	dialogue	meet0		その人は今どこにいるの[0000]・[0000]・[0000]・[0000]？	Where is that person now[0000].[0000].[0000].?
+d1254	Michelle	dialogue	meet0		もう死んだと思うわ[0000]・[0000]・[0000]・[0000]	Dead by now, I think[0000].[0000].[0000].
+d1255	Michelle	dialogue	meet0		[0000]・[0000]・[0000]・[0000]あるいは、化け物にされたのよ	[0000].[0000].[0000].Or else turned into a monster.
+d1256	Michelle	dialogue	meet0		外にいる、奴らみたいな姿にね[0000]・[0000]・[0000]・[0000]	Into something like those things outside[0000].[0000].[0000].
+d1257	Ness	dialogue	meet0		あれは君たちを\n改造したものだっていうのか[0000]・[0000]・[0000]・[0000]	You're saying they turned people\nlike you into those things[0000].[0000].[0000].?
+d1258	Michelle	dialogue	meet0		たぶんそうよ[0000]・[0000]・[0000]・[0000]	They probably are[0000].[0000].[0000].
+d1259	Michelle	dialogue	meet0		ここの人間はああいう生物兵器を\n世界中にばらまく気なのよ	The people here mean to spread\nbioweapons like that all over the world.
+d1260	Ness	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]	No[0000].[0000].[0000].
+d1261	Michelle	dialogue	meet0		私はあんな化け物にはなりたくない\nお願い、私をここから出して[0000]・[0000]・[0000]・[0000]	I don't want to become a monster like that.\nPlease, let me out of here[0000].[0000].[0000].
+d1262	Ness	dialogue	meet0		分かった。\n脱出するために力を貸して下さい	All right. Please lend me your\npower so we can escape.
+d1263	Michelle	dialogue	meet0		ええ、ありがとう	Yes. Thank you.
+d1264	Ness	dialogue	meet0		すみませんが\n今は出してあげることは出来ません	I'm sorry, but I can't let you out now.
+d1265	Michelle	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]	Oh, no[0000].[0000].[0000].
+d1266	Michelle	dialogue	meet1		よかった。\n助けてくれるの？	Thank goodness. Are you going to help me?
+d1267	Ness	dialogue	meet1		脱出するために力を貸して下さい	Please lend me your power so we can escape.
+d1268	Ness	dialogue	meet1		すみませんが一緒に行くことは出来ません	Sorry, but I can't take you with me.
+d1269	Michelle	dialogue	meet1		そんな[0000]・[0000]・[0000]・[0000]	Oh, no[0000].[0000].[0000].
+d1270	Michelle	dialogue	talk0		これからも頼りにしてるわ	I'm still counting on you.
+d1271	Michelle	dialogue	talk1		早くここから脱出しましょう	Let's get out of here, quick.
+d1272	Michelle	dialogue	talk2		あなたの役に立ててよかった	I'm glad I could be of use to you.
+d1273	Michelle	dialogue	talk3		必ずここから無事脱出できるわ。\n頑張って！	We'll escape from here safely,\nI know it. Keep going!
+d1274	Michelle	dialogue	talk4		あなたに全てまかせるわ。\nだから、死なないでね	I'm leaving everything to you.\nSo don't die, all right?

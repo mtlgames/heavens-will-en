@@ -1,30 +1,30 @@
 id	speaker	box	scene	max	jp	en
-d1380	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1381	Jim	dialogue	meet0		あいたたっ、気分が悪い[0000]・[0000]・[0000]・[0000]	
-d1382	Jim	dialogue	meet0		これは恐れ入ります。\n私などに気を遣って頂いたようで、大丈夫です	
-d1383	Ness	dialogue	meet0		そうですか	
-d1384	Kokoro	dialogue	meet0		ジム、何時も通り丁寧な口調だな	
-d1385	Jim	dialogue	meet0		これは、兄さん。\nご無事でしたか	
-d1386	Kokoro	dialogue	meet0		ああ、このネスのお蔭でね	
-d1387	Ness	dialogue	meet0		ネスです	
-d1388	Jim	dialogue	meet0		私はＴＨＸ１８１８\nジム	
-d1389	Jim	dialogue	meet0		ガンブルーの力を持つ能力者です	
-d1390	Jim	dialogue	meet0		この施設はＯＲＩＺＯＮという会社が\n造ったようなのです	
-d1391	Jim	dialogue	meet0		そして世界屈指の兵器開発を\n行っている会社だそうです	
-d1392	Ness	dialogue	meet0		兵器開発の会社ですか？	
-d1393	Ness	dialogue	meet0		他には？	
-d1394	Jim	dialogue	meet0		申し訳ありませんが、私はそれだけしか[0000]・[0000]・[0000]・[0000]	
-d1395	Jim	dialogue	meet0		そうだ、兄ならばもう少し詳しい事を\n知っているかもしれません	
-d1396	Ness	dialogue	meet0		お兄さんが	
-d1397	Jim	dialogue	meet0		兄はＯＲＩＺＯＮの関連会社に\n勤めていた事があったと思いますので	
-d1398	Jim	dialogue	meet0		私をここから連れ出して頂けないですか？\n出来る限りのお手伝いは致しますので	
-d1399	Jim	dialogue	meet0		ありがとうございます	
-d1400	Jim	dialogue	meet0		はぁ[0000]・[0000]・[0000]・[0000]	
-d1401	Kokoro	dialogue	meet0		ジム、生き残ってくれよ	
-d1402	Jim	dialogue	meet1		私の力が必要なのですね？\n一緒に参りますよ	
-d1403	Jim	dialogue	meet1		はぁ[0000]・[0000]・[0000]・[0000]	
-d1404	Jim	dialogue	talk0		私の力など\n微々たるものですがお力添えします	
-d1405	Jim	dialogue	talk1		あなたのお力には感服致しました	
-d1406	Jim	dialogue	talk2		私も極力\n足手まといにならないように致します	
-d1407	Jim	dialogue	talk3		戦闘では集中力を絶やさないように\n気を付けて下さい	
-d1408	Jim	dialogue	talk4		体力の消耗には十分気を付けて下さい	
+d1380	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1381	Jim	dialogue	meet0		あいたたっ、気分が悪い[0000]・[0000]・[0000]・[0000]	Ow, ow, ow[0000].[0000].[0000]. I feel unwell[0000].[0000].[0000].
+d1382	Jim	dialogue	meet0		これは恐れ入ります。\n私などに気を遣って頂いたようで、大丈夫です	You are most kind. It seems I have made you\nworry over the likes of me. I am quite all right.
+d1383	Ness	dialogue	meet0		そうですか	I see.
+d1384	Kokoro	dialogue	meet0		ジム、何時も通り丁寧な口調だな	Jim, you're as polite as ever.
+d1385	Jim	dialogue	meet0		これは、兄さん。\nご無事でしたか	Why, Brother. You are safe, I see.
+d1386	Kokoro	dialogue	meet0		ああ、このネスのお蔭でね	Yes, thanks to Ness here.
+d1387	Ness	dialogue	meet0		ネスです	I'm Ness.
+d1388	Jim	dialogue	meet0		私はＴＨＸ１８１８\nジム	I am THX1818, Jim.
+d1389	Jim	dialogue	meet0		ガンブルーの力を持つ能力者です	I have the Gun Blue ability.
+d1390	Jim	dialogue	meet0		この施設はＯＲＩＺＯＮという会社が\n造ったようなのです	It appears that this facility was\nbuilt by a company called ORIZON.
+d1391	Jim	dialogue	meet0		そして世界屈指の兵器開発を\n行っている会社だそうです	And I am told that it is one of the\nworld's leading weapons developers.
+d1392	Ness	dialogue	meet0		兵器開発の会社ですか？	A weapons developer?
+d1393	Ness	dialogue	meet0		他には？	Anything else?
+d1394	Jim	dialogue	meet0		申し訳ありませんが、私はそれだけしか[0000]・[0000]・[0000]・[0000]	My sincere apologies, but that is all I know[0000].[0000].[0000].
+d1395	Jim	dialogue	meet0		そうだ、兄ならばもう少し詳しい事を\n知っているかもしれません	Ah, yes. My brother may perhaps\nknow a little more about it.
+d1396	Ness	dialogue	meet0		お兄さんが	Your brother?
+d1397	Jim	dialogue	meet0		兄はＯＲＩＺＯＮの関連会社に\n勤めていた事があったと思いますので	I believe he was once employed at\na company affiliated with ORIZON.
+d1398	Jim	dialogue	meet0		私をここから連れ出して頂けないですか？\n出来る限りのお手伝いは致しますので	Would you be so kind as to take me out of here?\nI shall assist you in every way I can.
+d1399	Jim	dialogue	meet0		ありがとうございます	Thank you very much.
+d1400	Jim	dialogue	meet0		はぁ[0000]・[0000]・[0000]・[0000]	Haah[0000].[0000].[0000].
+d1401	Kokoro	dialogue	meet0		ジム、生き残ってくれよ	Jim, please stay alive.
+d1402	Jim	dialogue	meet1		私の力が必要なのですね？\n一緒に参りますよ	You require my power, do you not?\nI shall accompany you.
+d1403	Jim	dialogue	meet1		はぁ[0000]・[0000]・[0000]・[0000]	Haah[0000].[0000].[0000].
+d1404	Jim	dialogue	talk0		私の力など\n微々たるものですがお力添えします	My power is a meager thing,\nbut I shall lend it to you.
+d1405	Jim	dialogue	talk1		あなたのお力には感服致しました	I am deeply impressed by your power.
+d1406	Jim	dialogue	talk2		私も極力\n足手まといにならないように致します	I, too, shall do my utmost\nnot to be a burden to you.
+d1407	Jim	dialogue	talk3		戦闘では集中力を絶やさないように\n気を付けて下さい	Please take care not to let your\nconcentration lapse in battle.
+d1408	Jim	dialogue	talk4		体力の消耗には十分気を付けて下さい	Please take great care not\nto exhaust your strength.

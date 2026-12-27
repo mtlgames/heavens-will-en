@@ -1,48 +1,48 @@
 id	speaker	box	scene	max	jp	en
-d1333	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1334	Emmy	dialogue	meet0		震えが[0000]・[0000]・[0000]・[0000]	
-d1335	Emmy	dialogue	meet0		ええ、今止まったから	
-d1336	Ness	dialogue	meet0		君も何かされたのか？	
-d1337	Emmy	dialogue	meet0		さぁ、記憶が殆どないから分からないわ	
-d1338	Ness	dialogue	meet0		じゃあ、名前は？	
-d1339	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]名前[0000]・[0000]・[0000]・[0000]	
-d1340	Ness	dialogue	meet0		思い出せないか？	
-d1341	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうだ	
-d1342	Emmy	dialogue	meet0		名前はエミーで双子の姉がいた	
-d1343	Ness	dialogue	meet0		君、能力者かどうかも忘れた？	
-d1344	Emmy	dialogue	meet0		能力[0000]・[0000]・[0000]・[0000]\nあっ、確かに私はマップの能力者のはず[0000]・[0000]・[0000]・[0000]	
-d1345	Emmy	dialogue	meet0		後、名前だけど\nＴＨＸ、９０９、４とも言われてた	
-d1346	Emmy	dialogue	meet0		あっ[0000]・[0000]・[0000]・[0000]	
-d1347	Ness	dialogue	meet0		どうしたの？	
-d1348	Emmy	dialogue	meet0		あなたの事だと思う事を思い出した	
-d1349	Ness	dialogue	meet0		本当？　聞かせてくれ！	
-d1350	Jerri	dialogue	meet0		エミー、大丈夫かい！	
-d1351	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]誰？	
-d1352	Jerri	dialogue	meet0		私だよ、双子の姉のジェリーさ	
-d1353	Emmy	dialogue	meet0		姉さん[0000]・[0000]・[0000]・[0000]、\n姉さん、私の名前ってエミーなの？	
-d1354	Jerri	dialogue	meet0		どうしてしまったんだい？	
-d1355	Emmy	dialogue	meet0		ごめんなさい、\n記憶が殆どないの	
-d1356	Jerri	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]ゆっくりでいい、\n何か思い出さないかい？	
-d1357	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうだ	
-d1358	Emmy	dialogue	meet0		名前はエミー、マップの能力者で、\n後、ＴＨＸ９０９、４とも言われてた	
-d1359	Jerri	dialogue	meet0		いいよ、他には？	
-d1360	Emmy	dialogue	meet0		あっ[0000]・[0000]・[0000]・[0000]\nそれと、あなたの事だと思う事を思い出した	
-d1361	Ness	dialogue	meet0		えっ、僕の事を！	
-d1362	Ness	dialogue	meet0		聞かせてくれ！	
-d1363	Emmy	dialogue	meet0		あなたは組織にとってある条件を満たしている\n特別な人間だったみたい	
-d1364	Ness	dialogue	meet0		ある条件？	
-d1365	Emmy	dialogue	meet0		それにここには、\nあなたと同じ子供が複数いるわ	
-d1366	Ness	dialogue	meet0		僕と同じ境遇の人がいるのか[0000]・[0000]・[0000]・[0000]\nそれをどこで知ったの？	
-d1367	Emmy	dialogue	meet0		それは分からない	
-d1368	Emmy	dialogue	meet0		あなたを見たから、\nあなたの事を思い出したんじゃないかな？	
-d1369	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ねぇ、ここから連れ出してくれない？\nあなたといると色々な事を思い出せそうだから	
-d1370	Emmy	dialogue	meet0		ええ、私のためでもあるから協力するわ	
-d1371	Emmy	dialogue	meet0		そう、薄情な人ね	
-d1372	Jerri	dialogue	meet0		エミー、ここを脱出したら必ず迎えに来るから	
-d1373	Emmy	dialogue	meet1		まだ希望を持ってもいいのかしら	
-d1374	Emmy	dialogue	talk0		私まだ生きているのね	
-d1375	Emmy	dialogue	talk1		あなたのお蔭ね	
-d1376	Emmy	dialogue	talk2		あなた、強いわ	
-d1377	Emmy	dialogue	talk3		諦めないでね	
-d1378	Emmy	dialogue	talk4		あなたに全て任せているけど大丈夫	
-d1379	Emmy	dialogue	talk5		これからもお願いするわ	
+d1333	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1334	Emmy	dialogue	meet0		震えが[0000]・[0000]・[0000]・[0000]	The shaking[0000].[0000].[0000].
+d1335	Emmy	dialogue	meet0		ええ、今止まったから	Yes, it's stopped now.
+d1336	Ness	dialogue	meet0		君も何かされたのか？	Did they do something to you, too?
+d1337	Emmy	dialogue	meet0		さぁ、記憶が殆どないから分からないわ	Who knows? I have hardly any\nmemories, so I couldn't say.
+d1338	Ness	dialogue	meet0		じゃあ、名前は？	Then what's your name?
+d1339	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]名前[0000]・[0000]・[0000]・[0000]	[0000].[0000].[0000].My name[0000].[0000].[0000].
+d1340	Ness	dialogue	meet0		思い出せないか？	You can't remember it?
+d1341	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうだ	[0000].[0000].[0000].Oh, right.
+d1342	Emmy	dialogue	meet0		名前はエミーで双子の姉がいた	My name's Emmy, and I had an elder twin sister.
+d1343	Ness	dialogue	meet0		君、能力者かどうかも忘れた？	Did you forget whether you have an ability, too?
+d1344	Emmy	dialogue	meet0		能力[0000]・[0000]・[0000]・[0000]\nあっ、確かに私はマップの能力者のはず[0000]・[0000]・[0000]・[0000]	Ability[0000].[0000].[0000]. Oh, that's right.\nI should have the Map ability[0000].[0000].[0000].
+d1345	Emmy	dialogue	meet0		後、名前だけど\nＴＨＸ、９０９、４とも言われてた	And about my name...\nThey called me THX...909...4, too.
+d1346	Emmy	dialogue	meet0		あっ[0000]・[0000]・[0000]・[0000]	Oh[0000].[0000].[0000].
+d1347	Ness	dialogue	meet0		どうしたの？	What's wrong?
+d1348	Emmy	dialogue	meet0		あなたの事だと思う事を思い出した	I just remembered something.\nI think it's about you.
+d1349	Ness	dialogue	meet0		本当？　聞かせてくれ！	Really? Tell me!
+d1350	Jerri	dialogue	meet0		エミー、大丈夫かい！	Emmy, are you all right, hon!?
+d1351	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]誰？	[0000].[0000].[0000].Who are you?
+d1352	Jerri	dialogue	meet0		私だよ、双子の姉のジェリーさ	It's me, Jerri! Your older twin sister, hon!
+d1353	Emmy	dialogue	meet0		姉さん[0000]・[0000]・[0000]・[0000]、\n姉さん、私の名前ってエミーなの？	Sis[0000].[0000].[0000]. Sis, is my name Emmy?
+d1354	Jerri	dialogue	meet0		どうしてしまったんだい？	What in the world happened to you?
+d1355	Emmy	dialogue	meet0		ごめんなさい、\n記憶が殆どないの	I'm sorry. I have almost no memories left.
+d1356	Jerri	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]ゆっくりでいい、\n何か思い出さないかい？	Oh, no[0000].[0000].[0000]. Take it slow, hon.\nCan't you remember anything?
+d1357	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうだ	[0000].[0000].[0000].Oh, right.
+d1358	Emmy	dialogue	meet0		名前はエミー、マップの能力者で、\n後、ＴＨＸ９０９、４とも言われてた	My name's Emmy, I have the Map ability,\nand they called me THX909...4, too.
+d1359	Jerri	dialogue	meet0		いいよ、他には？	That's it, hon. What else?
+d1360	Emmy	dialogue	meet0		あっ[0000]・[0000]・[0000]・[0000]\nそれと、あなたの事だと思う事を思い出した	Oh[0000].[0000].[0000]. And I remembered something.\nI think it's about you.
+d1361	Ness	dialogue	meet0		えっ、僕の事を！	What, about me!?
+d1362	Ness	dialogue	meet0		聞かせてくれ！	Tell me!
+d1363	Emmy	dialogue	meet0		あなたは組織にとってある条件を満たしている\n特別な人間だったみたい	Apparently, you were someone special. You\nmet a certain condition the organization had set.
+d1364	Ness	dialogue	meet0		ある条件？	A certain condition?
+d1365	Emmy	dialogue	meet0		それにここには、\nあなたと同じ子供が複数いるわ	And there are several children\nhere who are the same as you.
+d1366	Ness	dialogue	meet0		僕と同じ境遇の人がいるのか[0000]・[0000]・[0000]・[0000]\nそれをどこで知ったの？	So there are others in the same position as me[0000].[0000].[0000].\nWhere did you learn that?
+d1367	Emmy	dialogue	meet0		それは分からない	That, I don't know.
+d1368	Emmy	dialogue	meet0		あなたを見たから、\nあなたの事を思い出したんじゃないかな？	Maybe seeing you is what made\nme remember things about you?
+d1369	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ねぇ、ここから連れ出してくれない？\nあなたといると色々な事を思い出せそうだから	[0000].[0000].[0000].Say, won't you take me out of here? I feel like\nI could remember all sorts of things with you.
+d1370	Emmy	dialogue	meet0		ええ、私のためでもあるから協力するわ	Yes, I'll help you. It's for my own sake, too.
+d1371	Emmy	dialogue	meet0		そう、薄情な人ね	Oh, I see. How heartless of you.
+d1372	Jerri	dialogue	meet0		エミー、ここを脱出したら必ず迎えに来るから	Emmy, once we've busted out of here,\nI'll come back for you. That's a promise.
+d1373	Emmy	dialogue	meet1		まだ希望を持ってもいいのかしら	I wonder if it's all right to still have hope.
+d1374	Emmy	dialogue	talk0		私まだ生きているのね	So I'm still alive.
+d1375	Emmy	dialogue	talk1		あなたのお蔭ね	It's thanks to you, isn't it?
+d1376	Emmy	dialogue	talk2		あなた、強いわ	You're strong.
+d1377	Emmy	dialogue	talk3		諦めないでね	Don't give up, okay?
+d1378	Emmy	dialogue	talk4		あなたに全て任せているけど大丈夫	I'm leaving everything to you.\nAre you all right with that?
+d1379	Emmy	dialogue	talk5		これからもお願いするわ	I'll be counting on you from here on, too.

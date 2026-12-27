@@ -1,35 +1,35 @@
 id	speaker	box	scene	max	jp	en
-d0816	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0817	Paul	dialogue	meet0		僕はポール\nガンレッドの能力者だ	
-d0818	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	
-d0819	Paul	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]	
-d0820	Paul	dialogue	meet0		その武器とスーツ、実験の対象者ですね	
-d0821	Ness	dialogue	meet0		うん[0000]・[0000]・[0000]・[0000]どうやらそうらしい	
-d0822	Ness	dialogue	meet0		ポール[0000]・[0000]・[0000]・[0000]\n君は、このサバイバルゲームと称した\n実験が始まる事を知ってたんだね	
-d0823	Paul	dialogue	meet0		詳しい事は知りません	
-d0824	Paul	dialogue	meet0		ただこの実験はスーパーソルジャー計画から\n始まったという話を\n同じＥＯの人から聞きました	
-d0825	Ness	dialogue	meet0		スーパーソルジャー計画[0000]・[0000]・[0000]・[0000]	
-d0826	Paul	dialogue	meet0		そうです、人を遺伝子の部分から改造し、\n特殊能力を持たせ、\n新型の装備を兼ねそろえた戦士の創造です	
-d0827	Ness	dialogue	meet0		まるでマンガみたいな話だね。\nその話をしてくれた人は今どこに？	
-d0828	Paul	dialogue	meet0		その話を教えてくれた人は\nもういません	
-d0829	Paul	dialogue	meet0		僕がここへ連れてこられて間もない頃\n実験の途中で死にました	
-d0830	Ness	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]	
-d0831	Ness	dialogue	meet0		ここに沢山いる怪物達の事[0000]・[0000]・[0000]・[0000]\n何か知ってる？	
-d0832	Paul	dialogue	meet0		ミミックの事ですか	
-d0833	Ness	dialogue	meet0		ミミック[0000]・[0000]・[0000]・[0000]	
-d0834	Ness	dialogue	meet0		化け物の事はよくわからない。\nあいつらが何の実験に使われているのかも	
-d0835	Paul	dialogue	meet0		僕らＥＯの能力と\n何か関わりがあるんだと思います[0000]・[0000]・[0000]・[0000]	
-d0836	Ness	dialogue	meet0		君たちの[0000]・[0000]・[0000]・[0000]	
-d0837	Paul	dialogue	meet0		ネス、\nここを出るために戦ってるんでしょ？	
-d0838	Paul	dialogue	meet0		僕を連れて行って下さい。\nここでは死にたくない。\n最後の希望にかけたいんです	
-d0839	Paul	dialogue	meet0		ありがとう！	
-d0840	Ness	dialogue	meet0		すまないが今は連れていけない	
-d0841	Paul	dialogue	meet0		くそっ、畜生！	
-d0842	Paul	dialogue	meet1		ネス[0000]・[0000]・[0000]・[0000]僕が必要になったのか。\n今度は連れて行ってくれるかい？	
-d0843	Paul	dialogue	talk0		サポートは任せて下さい	
-d0844	Paul	dialogue	talk1		気を抜くと死にますよ\n注意して下さい	
-d0845	Paul	dialogue	talk2		これからもっと厳しくなる。\n気を付けて	
-d0846	Paul	dialogue	talk3		まだこんな戦いが続くのか[0000]・[0000]・[0000]・[0000]\n苦しいけど頑張りましょう	
-d0847	Paul	dialogue	talk4		あなたは凄い人だ	
-d0848	Paul	dialogue	talk7		これからもっと厳しくなる\n気を付けて	
-d0849	Paul	dialogue	talk8		まだこんな戦いが続くのか[0000]・[0000]・[0000]・[0000]\n苦しいけど頑張りましょう	
+d0816	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0817	Paul	dialogue	meet0		僕はポール\nガンレッドの能力者だ	I'm Paul. I have the Gun Red ability.
+d0818	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	I'm Ness[0000].[0000].[0000].
+d0819	Paul	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]	Ness[0000].[0000].[0000].
+d0820	Paul	dialogue	meet0		その武器とスーツ、実験の対象者ですね	That weapon and that suit.\nYou're the test subject, aren't you?
+d0821	Ness	dialogue	meet0		うん[0000]・[0000]・[0000]・[0000]どうやらそうらしい	Yeah[0000].[0000].[0000].it looks that way.
+d0822	Ness	dialogue	meet0		ポール[0000]・[0000]・[0000]・[0000]\n君は、このサバイバルゲームと称した\n実験が始まる事を知ってたんだね	Paul[0000].[0000].[0000].you knew this experiment they call a\nsurvival game was going to start, didn't you?
+d0823	Paul	dialogue	meet0		詳しい事は知りません	I don't know the details.
+d0824	Paul	dialogue	meet0		ただこの実験はスーパーソルジャー計画から\n始まったという話を\n同じＥＯの人から聞きました	But another EO told me this experiment\ngrew out of the Super Soldier Project.
+d0825	Ness	dialogue	meet0		スーパーソルジャー計画[0000]・[0000]・[0000]・[0000]	The Super Soldier Project[0000].[0000].[0000].
+d0826	Paul	dialogue	meet0		そうです、人を遺伝子の部分から改造し、\n特殊能力を持たせ、\n新型の装備を兼ねそろえた戦士の創造です	That's right. Creating warriors: people\naltered at the genetic level, given\nspecial abilities and new kinds of gear.
+d0827	Ness	dialogue	meet0		まるでマンガみたいな話だね。\nその話をしてくれた人は今どこに？	It sounds like something out of a comic book.\nWhere's the person who told you that now?
+d0828	Paul	dialogue	meet0		その話を教えてくれた人は\nもういません	The person who told me about it is gone.
+d0829	Paul	dialogue	meet0		僕がここへ連れてこられて間もない頃\n実験の途中で死にました	They died in the middle of an experiment,\nnot long after I was brought here.
+d0830	Ness	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]	I see[0000].[0000].[0000].
+d0831	Ness	dialogue	meet0		ここに沢山いる怪物達の事[0000]・[0000]・[0000]・[0000]\n何か知ってる？	All those monsters in here[0000].[0000].[0000].do\nyou know anything about them?
+d0832	Paul	dialogue	meet0		ミミックの事ですか	Do you mean the mimics?
+d0833	Ness	dialogue	meet0		ミミック[0000]・[0000]・[0000]・[0000]	Mimics[0000].[0000].[0000].
+d0834	Ness	dialogue	meet0		化け物の事はよくわからない。\nあいつらが何の実験に使われているのかも	I don't know much about the monsters.\nOr what experiment they're being used for.
+d0835	Paul	dialogue	meet0		僕らＥＯの能力と\n何か関わりがあるんだと思います[0000]・[0000]・[0000]・[0000]	I think they have some connection\nto the abilities we EOs have[0000].[0000].[0000].
+d0836	Ness	dialogue	meet0		君たちの[0000]・[0000]・[0000]・[0000]	To your abilities[0000].[0000].[0000].
+d0837	Paul	dialogue	meet0		ネス、\nここを出るために戦ってるんでしょ？	Ness, you're fighting to get out of here, right?
+d0838	Paul	dialogue	meet0		僕を連れて行って下さい。\nここでは死にたくない。\n最後の希望にかけたいんです	Please take me with you.\nI don't want to die here. This is my last hope.
+d0839	Paul	dialogue	meet0		ありがとう！	Thank you!
+d0840	Ness	dialogue	meet0		すまないが今は連れていけない	Sorry, but I can't take you with me now.
+d0841	Paul	dialogue	meet0		くそっ、畜生！	Damn it! Damn it all!
+d0842	Paul	dialogue	meet1		ネス[0000]・[0000]・[0000]・[0000]僕が必要になったのか。\n今度は連れて行ってくれるかい？	Ness[0000].[0000].[0000].so you need me now?\nWill you take me with you this time?
+d0843	Paul	dialogue	talk0		サポートは任せて下さい	Need support? Leave it to me.
+d0844	Paul	dialogue	talk1		気を抜くと死にますよ\n注意して下さい	If you let your guard down,\nyou'll die. Please be careful.
+d0845	Paul	dialogue	talk2		これからもっと厳しくなる。\n気を付けて	It's going to get even harder\nfrom here on. Be careful.
+d0846	Paul	dialogue	talk3		まだこんな戦いが続くのか[0000]・[0000]・[0000]・[0000]\n苦しいけど頑張りましょう	So we still have more battles like this ahead[0000].[0000].[0000].\nIt's tough, but let's do our best.
+d0847	Paul	dialogue	talk4		あなたは凄い人だ	You're an amazing person.
+d0848	Paul	dialogue	talk7		これからもっと厳しくなる\n気を付けて	It's going to get even harder\nfrom here on. Be careful.
+d0849	Paul	dialogue	talk8		まだこんな戦いが続くのか[0000]・[0000]・[0000]・[0000]\n苦しいけど頑張りましょう	So we still have more battles like this ahead[0000].[0000].[0000].\nIt's tough, but let's do our best.

@@ -1,28 +1,28 @@
 id	speaker	box	scene	max	jp	en
-d1472	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1473	Emma	dialogue	meet0		た、助けて下さい[0000]・[0000]・[0000]・[0000]	
-d1474	Emma	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ふぅ	
-d1475	Emma	dialogue	meet0		もういいみたいです。\n情けない所をお見せしました	
-d1476	Emma	dialogue	meet0		私はＴＨＸ７７９３\nエマ	
-d1477	Emma	dialogue	meet0		大丈夫かしらあの子[0000]・[0000]・[0000]・[0000]	
-d1478	Ness	dialogue	meet0		あの子？	
-d1479	Emma	dialogue	meet0		あ、すみません。\n私には妹がいるのです	
-d1480	Emma	dialogue	meet0		こんな状況ですから心配で[0000]・[0000]・[0000]・[0000]	
-d1481	Ness	dialogue	meet0		そうですね	
-d1482	Emma	dialogue	meet0		ドリー！\n心配したのよ、よく無事で[0000]・[0000]・[0000]・[0000]	
-d1483	Dolly	dialogue	meet0		こちらのネスに協力する事で\nここまで来られたのです	
-d1484	Emma	dialogue	meet0		ネス、ありがとうございます	
-d1485	Ness	dialogue	meet0		いえ、僕も助けてもらっていますから	
-d1486	Ness	dialogue	meet0		ソードレッドですか	
-d1487	Emma	dialogue	meet0		ネス、\nここから連れ出して頂けないですか？	
-d1488	Emma	dialogue	meet0		お願いします[0000]・[0000]・[0000]・[0000]	
-d1489	Dolly	dialogue	meet0		私からもお願いします	
-d1490	Emma	dialogue	meet0		分かりました。\n宜しくお願い致します	
-d1491	Emma	dialogue	meet0		残念です	
-d1492	Dolly	dialogue	meet0		姉さん、必ずまた会いましょう	
-d1493	Emma	dialogue	meet1		あなたの顔をもう一度見れてよかったです。\n今度こそ連れて行ってもらえるのかしら？	
-d1494	Emma	dialogue	talk0		強引な行動は慎んだ方がいいと思います	
-d1495	Emma	dialogue	talk1		次はもっと厳しくなります。\n準備は万全ですか？	
-d1496	Emma	dialogue	talk2		あなたの活躍は素晴らしいですね	
-d1497	Emma	dialogue	talk3		あなたは強いです	
-d1498	Emma	dialogue	talk4		油断だけには気を付けて下さい	
+d1472	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1473	Emma	dialogue	meet0		た、助けて下さい[0000]・[0000]・[0000]・[0000]	P-please help me[0000].[0000].[0000].
+d1474	Emma	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ふぅ	[0000].[0000].[0000].Phew.
+d1475	Emma	dialogue	meet0		もういいみたいです。\n情けない所をお見せしました	I think I'm all right now.\nI'm sorry you had to see me like that.
+d1476	Emma	dialogue	meet0		私はＴＨＸ７７９３\nエマ	I'm THX7793, Emma.
+d1477	Emma	dialogue	meet0		大丈夫かしらあの子[0000]・[0000]・[0000]・[0000]	I wonder if she's all right[0000].[0000].[0000].
+d1478	Ness	dialogue	meet0		あの子？	She?
+d1479	Emma	dialogue	meet0		あ、すみません。\n私には妹がいるのです	Oh, excuse me. I have a younger sister.
+d1480	Emma	dialogue	meet0		こんな状況ですから心配で[0000]・[0000]・[0000]・[0000]	Given the situation we're in,\nI'm worried about her[0000].[0000].[0000].
+d1481	Ness	dialogue	meet0		そうですね	Of course you are.
+d1482	Emma	dialogue	meet0		ドリー！\n心配したのよ、よく無事で[0000]・[0000]・[0000]・[0000]	Dolly! I was so worried about you!\nThank goodness you're safe[0000].[0000].[0000].
+d1483	Dolly	dialogue	meet0		こちらのネスに協力する事で\nここまで来られたのです	I was able to come this far by helping Ness here.
+d1484	Emma	dialogue	meet0		ネス、ありがとうございます	Thank you very much, Ness.
+d1485	Ness	dialogue	meet0		いえ、僕も助けてもらっていますから	Not at all. She's been helping me, too.
+d1486	Ness	dialogue	meet0		ソードレッドですか	Sword Red, is it?
+d1487	Emma	dialogue	meet0		ネス、\nここから連れ出して頂けないですか？	Ness, would you please take me out of here?
+d1488	Emma	dialogue	meet0		お願いします[0000]・[0000]・[0000]・[0000]	Please, I beg you[0000].[0000].[0000].
+d1489	Dolly	dialogue	meet0		私からもお願いします	Please. I ask you, too.
+d1490	Emma	dialogue	meet0		分かりました。\n宜しくお願い致します	All right. I'm counting on you.
+d1491	Emma	dialogue	meet0		残念です	That's a shame.
+d1492	Dolly	dialogue	meet0		姉さん、必ずまた会いましょう	Sis, let's make sure we meet again.
+d1493	Emma	dialogue	meet1		あなたの顔をもう一度見れてよかったです。\n今度こそ連れて行ってもらえるのかしら？	I'm glad I could see your face once more.\nWill you take me with you this time, I wonder?
+d1494	Emma	dialogue	talk0		強引な行動は慎んだ方がいいと思います	I think you ought to refrain\nfrom being so reckless.
+d1495	Emma	dialogue	talk1		次はもっと厳しくなります。\n準備は万全ですか？	It's going to get even harder from here.\nAre you fully prepared?
+d1496	Emma	dialogue	talk2		あなたの活躍は素晴らしいですね	You're doing a wonderful job.
+d1497	Emma	dialogue	talk3		あなたは強いです	You are strong.
+d1498	Emma	dialogue	talk4		油断だけには気を付けて下さい	Above all, please don't let your guard down.

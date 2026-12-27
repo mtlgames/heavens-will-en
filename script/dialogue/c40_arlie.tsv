@@ -1,31 +1,31 @@
 id	speaker	box	scene	max	jp	en
-d1275	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1276	Arlie	dialogue	meet0		私を殺しに来たの[0000]・[0000]・[0000]・[0000]？	
-d1277	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]\n僕は君たちの力を貸して欲しいんだ	
-d1278	Arlie	dialogue	meet0		私達の力[0000]・[0000]・[0000]・[0000]	
-d1279	Ness	dialogue	meet0		違うよ[0000]・[0000]・[0000]・[0000]	
-d1280	Arlie	dialogue	meet0		あなたの側にいる人	
-d1281	Arlie	dialogue	meet0		私のクローンでしょう？	
-d1282	Arlie	dialogue	meet0		もう私は用済みって事じゃないの	
-d1283	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]！	
-d1284	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	
-d1285	Ness	dialogue	meet0		無理やり化け物達を相手に\nここでサバイバルゲームをさせられているんだ	
-d1286	Ness	dialogue	meet0		ここを脱出したいんです[0000]・[0000]・[0000]・[0000]\nでも僕だけでは無理なんです	
-d1287	Arlie	dialogue	meet0		本当にここを脱出できると思うの？	
-d1288	Ness	dialogue	meet0		わかりません。\nでも僕は最後まであきらめるつもりはありません	
-d1289	Arlie	dialogue	meet0		信じてるのね	
-d1290	Arlie	dialogue	meet0		ＥＯのみんなは\nここを出る事をあきらめてるから\n私もそうなんだと思ってたの	
-d1291	Arlie	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]私をここから出して下さい。\nあなたの力になります	
-d1292	Arlie	dialogue	meet0		私はＴＨＸ３０００\nアーリー	
-d1293	Arlie/Kokoro	dialogue	meet0		マップの能力者です	
-d1294	Arlie	dialogue	meet0		ありがとう。\n喜んで力を貸します	
-d1295	Arlie	dialogue	meet0		[0000]・[0000]・[0000]・[0000]もう終わりね	
-d1296	Arlie	dialogue	meet1		[0000]・[0000]・[0000]・[0000]連れて行ってもらえるの？	
-d1297	Arlie	dialogue	meet1		[0000]・[0000]・[0000]・[0000]もう終わりね	
-d1298	Arlie	dialogue	talk0		あなたは凄いわ[0000]・[0000]・[0000]・[0000]	
-d1299	Arlie	dialogue	talk1		あきらめないでね。\n私もあきらめないから	
-d1300	Arlie	dialogue	talk2		最後まであきらめないでね[0000]・[0000]・[0000]・[0000]	
-d1301	Arlie	dialogue	talk3		諦めずに進みましょう	
-d1302	Arlie	dialogue	talk4		あなたとなら本当にここから出ていけそうね	
-d1303	Arlie	dialogue	talk5		あなたは凄いわ[0000]・[0000]・[0000]・[0000]	
-d1304	Arlie	dialogue	talk7		最後まであきらめないでね[0000]・[0000]・[0000]・[0000]	
+d1275	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1276	Arlie	dialogue	meet0		私を殺しに来たの[0000]・[0000]・[0000]・[0000]？	Have you come to kill me[0000].[0000].[0000].?
+d1277	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]\n僕は君たちの力を貸して欲しいんだ	No[0000].[0000].[0000].I want you all to lend me your power.
+d1278	Arlie	dialogue	meet0		私達の力[0000]・[0000]・[0000]・[0000]	Our power[0000].[0000].[0000].
+d1279	Ness	dialogue	meet0		違うよ[0000]・[0000]・[0000]・[0000]	No, I haven't[0000].[0000].[0000].
+d1280	Arlie	dialogue	meet0		あなたの側にいる人	The person at your side.
+d1281	Arlie	dialogue	meet0		私のクローンでしょう？	She's my clone, isn't she?
+d1282	Arlie	dialogue	meet0		もう私は用済みって事じゃないの	So doesn't that mean I'm of no more use?
+d1283	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]！	No[0000].[0000].[0000].!
+d1284	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	I'm Ness[0000].[0000].[0000].
+d1285	Ness	dialogue	meet0		無理やり化け物達を相手に\nここでサバイバルゲームをさせられているんだ	I'm being forced to play a survival\ngame here, against monsters.
+d1286	Ness	dialogue	meet0		ここを脱出したいんです[0000]・[0000]・[0000]・[0000]\nでも僕だけでは無理なんです	I want to escape from\nhere[0000].[0000].[0000].But I can't do it alone.
+d1287	Arlie	dialogue	meet0		本当にここを脱出できると思うの？	Do you really think you can escape from here?
+d1288	Ness	dialogue	meet0		わかりません。\nでも僕は最後まであきらめるつもりはありません	I don't know. But I'm going to\nsee this through. I won't give up.
+d1289	Arlie	dialogue	meet0		信じてるのね	You really believe it.
+d1290	Arlie	dialogue	meet0		ＥＯのみんなは\nここを出る事をあきらめてるから\n私もそうなんだと思ってたの	All the EOs have given up on getting\nout of here, so I thought I had, too.
+d1291	Arlie	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]私をここから出して下さい。\nあなたの力になります	Ness[0000].[0000].[0000].Please let me out of here.\nI'll lend you my power.
+d1292	Arlie	dialogue	meet0		私はＴＨＸ３０００\nアーリー	I'm THX3000, Arlie.
+d1293	Arlie/Kokoro	dialogue	meet0		マップの能力者です	I have the Map ability.
+d1294	Arlie	dialogue	meet0		ありがとう。\n喜んで力を貸します	Thank you. I'll gladly lend you my power.
+d1295	Arlie	dialogue	meet0		[0000]・[0000]・[0000]・[0000]もう終わりね	[0000].[0000].[0000].Then it's all over.
+d1296	Arlie	dialogue	meet1		[0000]・[0000]・[0000]・[0000]連れて行ってもらえるの？	[0000].[0000].[0000].You'll take me with you?
+d1297	Arlie	dialogue	meet1		[0000]・[0000]・[0000]・[0000]もう終わりね	[0000].[0000].[0000].Then it's all over.
+d1298	Arlie	dialogue	talk0		あなたは凄いわ[0000]・[0000]・[0000]・[0000]	You're amazing[0000].[0000].[0000].
+d1299	Arlie	dialogue	talk1		あきらめないでね。\n私もあきらめないから	Don't give up. I won't give up either.
+d1300	Arlie	dialogue	talk2		最後まであきらめないでね[0000]・[0000]・[0000]・[0000]	Keep going right to the end, okay[0000].[0000].[0000].?
+d1301	Arlie	dialogue	talk3		諦めずに進みましょう	Let's keep going. We can't give up.
+d1302	Arlie	dialogue	talk4		あなたとなら本当にここから出ていけそうね	With you, it feels like we\nreally could get out of here.
+d1303	Arlie	dialogue	talk5		あなたは凄いわ[0000]・[0000]・[0000]・[0000]	You're amazing[0000].[0000].[0000].
+d1304	Arlie	dialogue	talk7		最後まであきらめないでね[0000]・[0000]・[0000]・[0000]	Keep going right to the end, okay[0000].[0000].[0000].?

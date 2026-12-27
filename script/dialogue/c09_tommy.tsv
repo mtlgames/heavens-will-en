@@ -1,37 +1,37 @@
 id	speaker	box	scene	max	jp	en
-d0237	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0238	Tommy	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0239	Ness	dialogue	meet0		僕はネス\nこの施設の事で何か知っていたら教えて欲しい	
-d0240	Tommy	dialogue	meet0		僕は[0000]・[0000]・[0000]・[0000]ＴＨＸ６４６４\nトミー	
-d0241	Tommy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]すまない、\nここにいると苦しいんだ	
-d0242	Ness	dialogue	meet0		この施設の事を何か知っていないか？	
-d0243	Tommy	dialogue	meet0		この施設[0000]・[0000]・[0000]・[0000]わからない、\nわからないよ[0000]・[0000]・[0000]・[0000]	
-d0244	Ness	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]	
-d0245	Tommy	dialogue	meet0		ネス、君は[0000]・[0000]・[0000]・[0000]\n実験の対象者だね[0000]・[0000]・[0000]・[0000]	
-d0246	Ness	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]\nバタフライという奴にそうさせられている	
-d0247	Tommy	dialogue	meet0		僕が知っているのは君が着ている\nそのスーツの事くらいだけど	
-d0248	Ness	dialogue	meet0		スーツ[0000]・[0000]・[0000]・[0000]？	
-d0249	Tommy	dialogue	meet0		そのスーツは第二の皮膚とも言えるほど\n体に密着していて軽量なんだけど	
-d0250	Tommy	dialogue	meet0		普通の弾丸では\n貫けないほど頑丈なんだ	
-d0251	Ness	dialogue	meet0		弾丸を通さない[0000]・[0000]・[0000]・[0000]すごい[0000]・[0000]・[0000]・[0000]	
-d0252	Tommy	dialogue	meet0		それに、温度調節にも優れていて\nどんな厳しい環境下でも体温を維持して、\n生きられるように出来ているんだ	
-d0253	Ness	dialogue	meet0		どこでその情報を知ったの[0000]・[0000]・[0000]・[0000]？	
-d0254	Tommy	dialogue	meet0		偶然聞いただけなんだよ、\n僕の能力実験中に	
-d0255	Tommy	dialogue	meet0		僕はガンブルーの能力者だ	
-d0256	Tommy	dialogue	meet0		お願いだ[0000]・[0000]・[0000]・[0000]\n僕も連れて行ってもらえないか？	
-d0257	Tommy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ここにはいたくない	
-d0258	Tommy	dialogue	meet0		本当か！\nありがとう[0000]・[0000]・[0000]・[0000]	
-d0259	Ness	dialogue	meet0		すまない、今は無理だ	
-d0260	Tommy	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]。\n僕はここで死を待つしかないんだな	
-d0261	Tommy	dialogue	meet1		戻ってきてくれたのか！\n心細かったんだ[0000]・[0000]・[0000]・[0000]	
-d0262	Tommy	dialogue	meet1		頼む、お願いだ！\n連れて行ってくれ[0000]・[0000]・[0000]・[0000]	
-d0263	Tommy	dialogue	meet1		本当かい！\nありがとう、ありがとう！	
-d0264	Tommy	dialogue	meet1		そうか[0000]・[0000]・[0000]・[0000]。\n僕はここで死を待つしかないんだな	
-d0265	Tommy	dialogue	talk0		す、凄いねぇ	
-d0266	Tommy	dialogue	talk1		僕は足手まといじゃないかい？	
-d0267	Tommy	dialogue	talk2		君の足手まといにならないようにするよ	
-d0268	Tommy	dialogue	talk3		どう[0000]・[0000]・[0000]・[0000]\n僕は役にたってる	
-d0269	Tommy	dialogue	talk3		僕は役にたててるかい[0000]・[0000]・[0000]・[0000]	
-d0270	Tommy	dialogue	talk4		君には生きる力を感じる	
-d0271	Tommy	dialogue	talk8		どう[0000]・[0000]・[0000]・[0000]\n僕は役にたってる	
-d0272	Tommy	dialogue	talk8		僕は役にたててるかい[0000]・[0000]・[0000]・[0000]	
+d0237	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0238	Tommy	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0239	Ness	dialogue	meet0		僕はネス\nこの施設の事で何か知っていたら教えて欲しい	I'm Ness. If you know anything about\nthis facility, I'd like you to tell me.
+d0240	Tommy	dialogue	meet0		僕は[0000]・[0000]・[0000]・[0000]ＴＨＸ６４６４\nトミー	I'm[0000].[0000].[0000].THX6464, Tommy.
+d0241	Tommy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]すまない、\nここにいると苦しいんだ	[0000].[0000].[0000].I'm sorry. It hurts, being in here.
+d0242	Ness	dialogue	meet0		この施設の事を何か知っていないか？	Do you know anything about this facility?
+d0243	Tommy	dialogue	meet0		この施設[0000]・[0000]・[0000]・[0000]わからない、\nわからないよ[0000]・[0000]・[0000]・[0000]	This facility[0000].[0000].[0000]. I don't know. I just don't know[0000].[0000].[0000].
+d0244	Ness	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]	I see[0000].[0000].[0000].
+d0245	Tommy	dialogue	meet0		ネス、君は[0000]・[0000]・[0000]・[0000]\n実験の対象者だね[0000]・[0000]・[0000]・[0000]	Ness, you're[0000].[0000].[0000].the test subject, aren't you[0000].[0000].[0000].
+d0246	Ness	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]\nバタフライという奴にそうさせられている	Yeah[0000].[0000].[0000]. Some guy called\nButterfly forced me into it.
+d0247	Tommy	dialogue	meet0		僕が知っているのは君が着ている\nそのスーツの事くらいだけど	All I really know about is\nthat suit you're wearing...
+d0248	Ness	dialogue	meet0		スーツ[0000]・[0000]・[0000]・[0000]？	The suit[0000].[0000].[0000].?
+d0249	Tommy	dialogue	meet0		そのスーツは第二の皮膚とも言えるほど\n体に密着していて軽量なんだけど	It's light, and it fits your body so closely\nyou could call it a second skin, and yet...
+d0250	Tommy	dialogue	meet0		普通の弾丸では\n貫けないほど頑丈なんだ	it's so tough that ordinary bullets can't pierce it.
+d0251	Ness	dialogue	meet0		弾丸を通さない[0000]・[0000]・[0000]・[0000]すごい[0000]・[0000]・[0000]・[0000]	It stops bullets[0000].[0000].[0000]. Amazing[0000].[0000].[0000].
+d0252	Tommy	dialogue	meet0		それに、温度調節にも優れていて\nどんな厳しい環境下でも体温を維持して、\n生きられるように出来ているんだ	It's good at controlling temperature, too.\nIt keeps your body heat steady, so you\ncan live through any harsh environment.
+d0253	Ness	dialogue	meet0		どこでその情報を知ったの[0000]・[0000]・[0000]・[0000]？	Where did you learn that[0000].[0000].[0000].?
+d0254	Tommy	dialogue	meet0		偶然聞いただけなんだよ、\n僕の能力実験中に	I only heard it by chance, while\nthey were testing my ability.
+d0255	Tommy	dialogue	meet0		僕はガンブルーの能力者だ	I have the Gun Blue ability.
+d0256	Tommy	dialogue	meet0		お願いだ[0000]・[0000]・[0000]・[0000]\n僕も連れて行ってもらえないか？	Please[0000].[0000].[0000]. Couldn't you take me with you too?
+d0257	Tommy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ここにはいたくない	[0000].[0000].[0000].I don't want to be here.
+d0258	Tommy	dialogue	meet0		本当か！\nありがとう[0000]・[0000]・[0000]・[0000]	Really!? Thank you[0000].[0000].[0000].
+d0259	Ness	dialogue	meet0		すまない、今は無理だ	Sorry, but I can't take you with me. Not now.
+d0260	Tommy	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]。\n僕はここで死を待つしかないんだな	I see[0000].[0000].[0000]. So all I can do is wait here to die.
+d0261	Tommy	dialogue	meet1		戻ってきてくれたのか！\n心細かったんだ[0000]・[0000]・[0000]・[0000]	You came back for me! I felt so alone[0000].[0000].[0000].
+d0262	Tommy	dialogue	meet1		頼む、お願いだ！\n連れて行ってくれ[0000]・[0000]・[0000]・[0000]	Please, I'm begging you! Take me with you[0000].[0000].[0000].
+d0263	Tommy	dialogue	meet1		本当かい！\nありがとう、ありがとう！	Really!? Thank you, thank you!
+d0264	Tommy	dialogue	meet1		そうか[0000]・[0000]・[0000]・[0000]。\n僕はここで死を待つしかないんだな	I see[0000].[0000].[0000]. So all I can do is wait here to die.
+d0265	Tommy	dialogue	talk0		す、凄いねぇ	Y-You're incredible, aren't you?
+d0266	Tommy	dialogue	talk1		僕は足手まといじゃないかい？	I'm not slowing you down, am I?
+d0267	Tommy	dialogue	talk2		君の足手まといにならないようにするよ	I'll try not to slow you down.
+d0268	Tommy	dialogue	talk3		どう[0000]・[0000]・[0000]・[0000]\n僕は役にたってる	So[0000].[0000].[0000]. Am I being useful?
+d0269	Tommy	dialogue	talk3		僕は役にたててるかい[0000]・[0000]・[0000]・[0000]	Am I any use to you[0000].[0000].[0000].?
+d0270	Tommy	dialogue	talk4		君には生きる力を感じる	I can tell you've got the strength to survive.
+d0271	Tommy	dialogue	talk8		どう[0000]・[0000]・[0000]・[0000]\n僕は役にたってる	So[0000].[0000].[0000]. Am I being useful?
+d0272	Tommy	dialogue	talk8		僕は役にたててるかい[0000]・[0000]・[0000]・[0000]	Am I any use to you[0000].[0000].[0000].?

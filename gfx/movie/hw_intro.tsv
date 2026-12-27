@@ -1,0 +1,102 @@
+id	speaker	box	at	jp	en
+h001	Butterfly	movie		目覚めろ	Wake up.
+h002	Butterfly	movie		目覚めろ少年	Wake up, boy.
+h003	Ness	movie		はっ！	Hah!
+h004	Ness	movie		ここはどこだ	Where am I?
+h005	Ness	movie		ここはどこだ。おかしい何も思い出せない	Where am I? Something's wrong. I can't remember anything.
+h006	Ness	movie		俺は何故ここにいるんだ	Why am I here?
+h007	Ness	movie		思い出せない	I can't remember.
+h008	Ness	movie		かあさん	Mom...
+h009	Ness	movie		とうさん	Dad...
+h010	Ness	movie		お、俺の名前は・・・・・・	M-my name is......
+h011	Ness	movie		名前が思いだせない。自分の名前なのに	I can't remember my name. My own name!
+h012	Ness	movie		何で、何でだ。何で思いだせない	Why? Why can't I remember?
+h013	Ness	movie		くそう～、頭がいたい	Damn it... My head hurts.
+hc01	Narration	caption	2430	辺りをみわたすとそこは、生活感のない	I looked around. No one could ever have lived here.
+hc02	Narration	caption	2562	まったく日常から乖離した空間だった	It was a place cut off from everyday life.
+hc03	Narration	caption	2690	天井も壁も床も金属のようなもので覆われたその部屋は	Ceiling, walls and floor were all covered in what looked like metal,
+hc04	Narration	caption	2790	まるで生命を受け付けないと言わんばかりの雰囲気を\n漂わせている	and the room felt as if it would not suffer\nanything living.
+hc05	Narration	caption	3060	全体をともす明かりはなくどこからか入ってくる\nかすかな光がかろうじて部の屋全体を映し出していた	There was no lamp. A faint light, coming in from somewhere,\nbarely showed the whole room.
+hc06	Narration	caption	3350	よく見ると自分は見慣れない黒いスーツを着せられていた	Then I saw I'd been put in a black suit I didn't know.
+hc07	Narration	caption	3600	ゴムのような革の柔軟性があって硬質な素材\nまるでSFの主人公を思わせるようないでたち	A tough material, yet supple as rubber or leather.\nI looked like the hero of some science-fiction story.
+hc08	Narration	caption	3850	そばに銃と短剣のようなものが置いてあるが\nまるでオモチャのようにも思えた	Beside me lay what seemed to be a gun and a dagger,\nbut they could have been toys.
+h014	Butterfly	movie		目覚めたか少年	So you're awake, boy.
+h015	Butterfly	movie		私はお前の目覚めるのをずっと待ちわびていた	I have waited so long for you to wake.
+h016	Ness	movie		あんたは誰だ	Who are you?
+h017	Ness	movie		あんたが俺をここへ連れてきたのか	Are you the one who brought me here?
+h018	Butterfly	movie		残念ながら多くの質問には答えられない	Sadly, there is much I cannot answer.
+h019	Butterfly	movie		私はバタフライ、	I am Butterfly.
+h020	Butterfly	movie		これからお前にはサバイバルゲームをしてもらう	You are now going to play a survival game.
+h021	Ness	movie		サバイバルゲーム？・・・・・・・・・	A survival game?.........
+h022	Ness	movie		何だそれ。そんな事している暇はない。家に帰してくれ	What's that? I don't have time for games. Send me home.
+h023	Butterfly	movie		ゲームに勝つまで帰す事は出来ない	You cannot go home until you win the game.
+h024	Butterfly	movie		勝たなければ誰もここから生きて出すわけにはいかない	Unless you win, no one can be allowed to leave here alive.
+h025	Ness	movie		警察が捜しているぞ	The police will be searching for me!
+h026	Ness	movie		きっと両親だって心配しているはずだ	My parents must be worried sick too.
+h027	Ness	movie		今すぐ俺を解放しろ	Let me go right now!
+h028	Ness	movie		あんたみたいないかれた男の遊びに付き合っていられるか	I'm not playing along with the games of a lunatic like you!
+h029	Ness	movie		おおい。誰か・・・誰かいないのか	Hey! Anyone... Is anyone there?
+h030	Ness	movie		助けてくれ、助けてくれ	Help! Somebody help me!
+h031	Butterfly	movie		威勢がいいなその威勢でここから生きて出て行くがいい	What spirit. Use that spirit to get out of here alive.
+h032	Butterfly	movie		ここはお前が帰ろうとしている世界より	This place is far, far away
+h033	Butterfly	movie		遥かに離れた場所にある	from the world you want to go back to.
+h034	Butterfly	movie		誰もいないしここを探す事も出来ない	There is no one here, and no one can ever find it.
+h035	Ness	movie		そんな・・・何で俺が。俺は何かしたのか	No... Why me? Did I do something?
+h036	Butterfly	movie		それもお前がこのゲームに勝てば全て教えてやろう	Win this game, and I will tell you that and everything else.
+h037	Butterfly	movie		ご褒美が沢山あった方が嬉しいだろう。	The more prizes, the happier you'll be, no?
+h038	Butterfly	movie		そのために記憶も消しておいてやったのさ	That is why I was kind enough to erase your memory, too.
+h039	Butterfly	movie		長く話をしている暇はない	We have no time for a long talk.
+h040	Butterfly	movie		今からお前が生き残る術を教えてやる	I will now teach you how to survive.
+h041	Butterfly	movie		お前の足元にある銃と短剣は	The gun and the dagger at your feet
+h042	Butterfly	movie		お前が生きるために必要な武器だ	are the weapons you need to stay alive.
+h043	Butterfly	movie		銃は弾丸を必要としない、いわゆるレーザーのようなものだ	The gun needs no bullets. Think of it as a kind of laser.
+h044	Butterfly	movie		短剣は使用時刃が自動的に伸びて長剣として使う事が出来る	In use, the dagger's blade extends by itself, so it serves as a long sword.
+h045	Butterfly	movie		右手の腕のくるぶしにあるリングのようなものは	The thing like a ring on your right wrist
+h046	Butterfly	movie		ショックウエーブだ	is the Shock Wave.
+h047	Butterfly	movie		手を床にたたきつける事で周辺に	Slam your hand on the floor,
+h048	Butterfly	movie		強い磁気の嵐を起こす事が可能だ	and it raises a fierce magnetic storm all around you.
+h049	Butterfly	movie		左手のリングはお前の生存可能な時間を示す時計だ	The ring on your left is a clock. It shows how long you can survive.
+h050	Butterfly	movie		このゲームには制限時間がある	This game has a time limit.
+h051	Butterfly	movie		時間を過ぎれば	Once the time is up,
+h052	Butterfly	movie		たとえお前が五体満足の状態でも命を落とす事になる	you will lose your life, even without a scratch on you.
+h053	Ness	movie		武器とか時間とか俺はここで誰かと戦うのか	Weapons, time limits... Am I supposed to fight someone here?
+h054	Ness	movie		制限時間つきの	With a time limit?
+h055	Butterfly	movie		そうだ。命を懸けたゲームだ	Yes. It is a game with your life at stake.
+h056	Ness	movie		ふざけるな。冗談じゃない	Don't mess with me! This is no joke!
+h057	Ness	movie		いやだ戦うなんて・・・絶対にいやだ	No, I won't fight... Not ever!
+h058	Butterfly	movie		ゲームを放棄する事は出来ない	You cannot quit the game.
+h059	Butterfly	movie		心配するなお前がさびしくないように	Don't worry. So that you won't be lonely,
+h060	Butterfly	movie		ここには大勢話し相手を用意しておいた	I have put plenty of people here for you to talk to.
+h061	Butterfly	movie		彼らは君の力になってくれるだろう	They will lend you their strength.
+h062	Butterfly	movie		しかし邪魔なら見捨てる事も出来る	But if they get in your way, you may abandon them.
+h063	Ness	movie		人・・・人がいるのか	People... There are people here?
+h064	Butterfly	movie		さぁ覚悟を決めろ。死と向き合うのだ	Now, prepare yourself. Look death in the face,
+h065	Butterfly	movie		生まれ変わるために	so that you may be reborn.
+h066	Butterfly	movie		お前の横にある扉の先に入ってみるがいい	Go on, step through the door beside you.
+h067	Butterfly	movie		後の選択は話し相手と決めろ	Make the choices that follow with those you talk to.
+h068	Butterfly	movie		今お前がいる場所は10の階層で	You are at the very bottom
+h069	Butterfly	movie		区切られた構造物の中の最下層だ	of a structure divided into ten floors.
+h070	Butterfly	movie		各階にいられる時間はその階に踏み込んだ時に	Your time on each floor is set when you step onto it.
+h071	Butterfly	movie		センサーがお前のバイタルサインをキャッチして	Sensors will pick up your vital signs,
+h072	Butterfly	movie		左手の時計に階に生存出来る生存時間を表示する	and the clock on your left hand will show how long you can survive there.
+h073	Butterfly	movie		お前はその時間内にその階を脱出しなければならない	You must escape the floor within that time.
+h074	Butterfly	movie		時間内に階を脱出できなければ	If you do not escape in time,
+h075	Butterfly	movie		お前の頭の中に仕掛けられた爆弾が爆発し	the bomb planted in your head will explode,
+h076	Butterfly	movie		命を落とす事となる	and you will lose your life.
+h077	Ness	movie		頭の中に爆弾・・・・・・	A bomb in my head......
+h078	Butterfly	movie		もしお前がゲーム中に命を落とす事があれば、	And if you should die during the game,
+h079	Butterfly	movie		階全体に青酸ガスがまかれ、	cyanide gas will flood the whole floor,
+h080	Butterfly	movie		お前の話し相手達も全員死ぬ事となる	and everyone you talked to will die as well.
+h081	Butterfly	movie		全ての障害を乗り越えて	Overcome every obstacle
+h082	Butterfly	movie		最後に私のところまで辿りつければ	and reach me at the end,
+h083	Butterfly	movie		お前をここから解放してやる	and I will set you free.
+h084	Butterfly	movie		失われた記憶も全て返してやる	I will return all your lost memories, too.
+h085	Butterfly	movie		お前が私のところに辿りつけなければな・・・	But if you cannot reach me...
+h086	Butterfly	movie		辿り着けなかった時、	If you should fail to reach me,
+h087	Butterfly	movie		私はこの施設を完全に破壊し	I will destroy this facility completely
+h088	Butterfly	movie		永遠に誰の目にも触れる事もなく葬りさるだろう	and bury it forever, where no eye will ever see it.
+h089	Butterfly	movie		さぁゲームを始めよう	Now, let the game begin.
+h090	Butterfly	movie		お前は自分の名前すら覚えていないだろうから	Since you can't even remember your own name,
+h091	Butterfly	movie		私からのプレゼントに名前をつけてやろう	I will give you one, as a present from me.
+h092	Butterfly	movie		お前はネームレス。ネスだ	You are Nameless. You are Ness.
+h093	Butterfly	movie		では幸運を祈る	Good luck to you.

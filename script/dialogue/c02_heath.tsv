@@ -1,23 +1,23 @@
 id	speaker	box	scene	max	jp	en
-d0054	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0055	Heath	dialogue	meet0		お前は誰だ[0000]・[0000]・[0000]・[0000]？	
-d0056	Ness	dialogue	meet0		僕は[0000]・[0000]・[0000]・[0000]\n本当の名前は分からないんだ	
-d0057	Ness	dialogue	meet0		だからネームレス。\nネスと呼んでくれればいいよ	
-d0058	Ness/Pael	dialogue	meet0		君は？	
-d0059	Heath	dialogue	meet0		オレはＴＨＸ２０７７\nヒースだ	
-d0060	Heath	dialogue	meet0		頼む、ここから出してくれ[0000]・[0000]・[0000]・[0000]	
-d0061	Heath	dialogue	meet0		ここにいると気分が悪くなる[0000]・[0000]・[0000]・[0000]\n狂いそうだ	
-d0062	Ness	dialogue	meet0		君も何かの能力者なの[0000]・[0000]・[0000]・[0000]？	
-d0063	Heath	dialogue	meet0		オレの能力はマップ	
-d0064	Heath	dialogue	meet0		遠隔視能力だ。\n地図の役割を果たすと思ってくれ	
-d0065	Heath	dialogue	meet0		オレがいればこの建物の案内役になるぜ	
-d0066	Heath	dialogue	meet0		宜しくな。\nサポートは任せろ	
-d0067	Ness	dialogue	meet0		一緒に行くことは無理だ	
-d0068	Heath	dialogue	meet0		後悔するぜ	
-d0069	Ness	dialogue	meet0		すまない	
-d0070	Heath	dialogue	meet1		やはり来たか、\n思っていた通りだ	
-d0071	Heath	dialogue	talk0		道は遠いぜ。\n気を付けろよ	
-d0072	Heath	dialogue	talk1		お前に期待してるぜ	
-d0073	Heath	dialogue	talk2		生き延びたいな	
-d0074	Heath	dialogue	talk3		絶対生きてここを出るんだ	
-d0075	Heath	dialogue	talk4		やるしかないぜ	
+d0054	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0055	Heath	dialogue	meet0		お前は誰だ[0000]・[0000]・[0000]・[0000]？	Who're you[0000].[0000].[0000].?
+d0056	Ness	dialogue	meet0		僕は[0000]・[0000]・[0000]・[0000]\n本当の名前は分からないんだ	I'm[0000].[0000].[0000]. I don't know my real name.
+d0057	Ness	dialogue	meet0		だからネームレス。\nネスと呼んでくれればいいよ	So I'm Nameless. You can just call me Ness.
+d0058	Ness/Pael	dialogue	meet0		君は？	And you are?
+d0059	Heath	dialogue	meet0		オレはＴＨＸ２０７７\nヒースだ	Name's Heath. THX2077.
+d0060	Heath	dialogue	meet0		頼む、ここから出してくれ[0000]・[0000]・[0000]・[0000]	Please, get me out of here[0000].[0000].[0000].
+d0061	Heath	dialogue	meet0		ここにいると気分が悪くなる[0000]・[0000]・[0000]・[0000]\n狂いそうだ	Being in here makes me sick[0000].[0000].[0000].\nI'm gonna lose my mind.
+d0062	Ness	dialogue	meet0		君も何かの能力者なの[0000]・[0000]・[0000]・[0000]？	Do you have some kind of ability too[0000].[0000].[0000].?
+d0063	Heath	dialogue	meet0		オレの能力はマップ	My ability's Map.
+d0064	Heath	dialogue	meet0		遠隔視能力だ。\n地図の役割を果たすと思ってくれ	It's remote viewing. Just think of me as your map.
+d0065	Heath	dialogue	meet0		オレがいればこの建物の案内役になるぜ	Bring me along, and I'll be your guide to this place.
+d0066	Heath	dialogue	meet0		宜しくな。\nサポートは任せろ	Thanks. I'll back you up. Leave it to me.
+d0067	Ness	dialogue	meet0		一緒に行くことは無理だ	I can't take you with me.
+d0068	Heath	dialogue	meet0		後悔するぜ	You're gonna regret this.
+d0069	Ness	dialogue	meet0		すまない	I'm sorry.
+d0070	Heath	dialogue	meet1		やはり来たか、\n思っていた通りだ	So you came after all. Just like I figured.
+d0071	Heath	dialogue	talk0		道は遠いぜ。\n気を付けろよ	We've got a long way to go. Watch yourself.
+d0072	Heath	dialogue	talk1		お前に期待してるぜ	I'm counting on you.
+d0073	Heath	dialogue	talk2		生き延びたいな	Sure wanna make it through this alive.
+d0074	Heath	dialogue	talk3		絶対生きてここを出るんだ	We're getting out of here alive, no matter what.
+d0075	Heath	dialogue	talk4		やるしかないぜ	No way around it. Let's do this.

@@ -1,26 +1,26 @@
 id	speaker	box	scene	max	jp	en
-d0372	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0373	Matthew	dialogue	meet0		俺か[0000]・[0000]・[0000]・[0000]	
-d0374	Matthew	dialogue	meet0		俺の名はＴＨＸ０００２\nマシュー	
-d0375	Matthew/Jimmy	dialogue	meet0		ガンレッドの能力者だ	
-d0376	Matthew	dialogue	meet0		お前、実験の対象者だな[0000]・[0000]・[0000]・[0000]	
-d0377	Matthew	dialogue	meet0		バタフライのサバイバルゲームが\nはじまったのか[0000]・[0000]・[0000]・[0000]	
-d0378	Ness	dialogue	meet0		僕は記憶がない、何でもいい	
-d0379	Ness	dialogue	meet0		この不気味な建物の事、バタフライの事、\n化け物達の事何でもいいから教えてください	
-d0380	Matthew	dialogue	meet0		俺が知っているのは[0000]・[0000]・[0000]・[0000]\nこの施設をＯＲＩＺＯＮという\n兵器メーカーが造ったって事だ	
-d0381	Ness	dialogue	meet0		バタフライはＯＲＩＺＯＮの関係者？	
-d0382	Matthew	dialogue	meet0		俺はさっき言った事以上の事は分からないが\nＯＲＩＺＯＮはやばい企業だって事だ	
-d0383	Ness	dialogue	meet0		ＯＲＩＺＯＮ[0000]・[0000]・[0000]・[0000]	
-d0384	Ness	dialogue	meet0		そんな危険な企業が何故僕を[0000]・[0000]・[0000]・[0000]	
-d0385	Matthew	dialogue	meet0		なぁ、俺はここから出てＯＲＩＺＯＮの\n連中に仕返しをしたい！	
-d0386	Matthew	dialogue	meet0		頼む、連れて行ってくれ！	
-d0387	Matthew	dialogue	meet0		宜しく頼むぜ相棒！	
-d0388	Ness	dialogue	meet0		すみませんが連れて行くことは無理です	
-d0389	Matthew	dialogue	meet0		ちっ[0000]・[0000]・[0000]・[0000]そうかよ	
-d0390	Matthew	dialogue	meet1		帰ってきてくれたか[0000]・[0000]・[0000]・[0000]\n今度は連れて行ってくれんだよな？	
-d0391	Matthew	dialogue	meet1		ちっ[0000]・[0000]・[0000]・[0000]そうかよ	
-d0392	Matthew	dialogue	talk0		へぇ、やるねぇ	
-d0393	Matthew	dialogue	talk1		流石は相棒。\n便りにしてるぜ	
-d0394	Matthew	dialogue	talk2		この調子で頼むぜ	
-d0395	Matthew	dialogue	talk3		次の階は楽勝だといいなぁ	
-d0396	Matthew	dialogue	talk4		守ってくれて感謝するよ	
+d0372	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0373	Matthew	dialogue	meet0		俺か[0000]・[0000]・[0000]・[0000]	Me, huh[0000].[0000].[0000].
+d0374	Matthew	dialogue	meet0		俺の名はＴＨＸ０００２\nマシュー	The name's THX0002, Matthew.
+d0375	Matthew/Jimmy	dialogue	meet0		ガンレッドの能力者だ	I have the Gun Red ability.
+d0376	Matthew	dialogue	meet0		お前、実験の対象者だな[0000]・[0000]・[0000]・[0000]	So you're the test subject[0000].[0000].[0000].
+d0377	Matthew	dialogue	meet0		バタフライのサバイバルゲームが\nはじまったのか[0000]・[0000]・[0000]・[0000]	Butterfly's survival game has started, huh[0000].[0000].[0000].
+d0378	Ness	dialogue	meet0		僕は記憶がない、何でもいい	I can't remember anything.\nTell me whatever you know.
+d0379	Ness	dialogue	meet0		この不気味な建物の事、バタフライの事、\n化け物達の事何でもいいから教えてください	This creepy building, Butterfly, those monsters,\nanything at all. Please, tell me about them.
+d0380	Matthew	dialogue	meet0		俺が知っているのは[0000]・[0000]・[0000]・[0000]\nこの施設をＯＲＩＺＯＮという\n兵器メーカーが造ったって事だ	What I know is[0000].[0000].[0000].this facility was built\nby a weapons maker called ORIZON.
+d0381	Ness	dialogue	meet0		バタフライはＯＲＩＺＯＮの関係者？	Is Butterfly connected to ORIZON?
+d0382	Matthew	dialogue	meet0		俺はさっき言った事以上の事は分からないが\nＯＲＩＺＯＮはやばい企業だって事だ	I don't know any more than what I just told you,\nexcept that ORIZON's one nasty company.
+d0383	Ness	dialogue	meet0		ＯＲＩＺＯＮ[0000]・[0000]・[0000]・[0000]	ORIZON[0000].[0000].[0000].
+d0384	Ness	dialogue	meet0		そんな危険な企業が何故僕を[0000]・[0000]・[0000]・[0000]	Why would such a dangerous company want me[0000].[0000].[0000].
+d0385	Matthew	dialogue	meet0		なぁ、俺はここから出てＯＲＩＺＯＮの\n連中に仕返しをしたい！	Listen, I wanna get out of here and\npay those ORIZON bastards back!
+d0386	Matthew	dialogue	meet0		頼む、連れて行ってくれ！	C'mon, take me with you!
+d0387	Matthew	dialogue	meet0		宜しく頼むぜ相棒！	I'm counting on you, partner!
+d0388	Ness	dialogue	meet0		すみませんが連れて行くことは無理です	Sorry, but I can't take you with me.
+d0389	Matthew	dialogue	meet0		ちっ[0000]・[0000]・[0000]・[0000]そうかよ	Tch[0000].[0000].[0000]. Fine, be that way.
+d0390	Matthew	dialogue	meet1		帰ってきてくれたか[0000]・[0000]・[0000]・[0000]\n今度は連れて行ってくれんだよな？	So you came back[0000].[0000].[0000]. This time\nyou're taking me with you, right?
+d0391	Matthew	dialogue	meet1		ちっ[0000]・[0000]・[0000]・[0000]そうかよ	Tch[0000].[0000].[0000]. Fine, be that way.
+d0392	Matthew	dialogue	talk0		へぇ、やるねぇ	Heh, not bad.
+d0393	Matthew	dialogue	talk1		流石は相棒。\n便りにしてるぜ	That's my partner! I knew I could count on you!
+d0394	Matthew	dialogue	talk2		この調子で頼むぜ	Keep it up just like that.
+d0395	Matthew	dialogue	talk3		次の階は楽勝だといいなぁ	Hope the next floor's a cakewalk.
+d0396	Matthew	dialogue	talk4		守ってくれて感謝するよ	Thanks for watching my back.

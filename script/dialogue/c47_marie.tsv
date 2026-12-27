@@ -1,21 +1,21 @@
 id	speaker	box	scene	max	jp	en
-d1499	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d1500	Marie	dialogue	meet0		ああっ、くそっ[0000]・[0000]・[0000]・[0000]	
-d1501	Marie	dialogue	meet0		！\n[0000]・[0000]・[0000]・[0000]いよいよ私を殺しに来たの？	
-d1502	Ness	dialogue	meet0		違う、僕はネス	
-d1503	Ness	dialogue	meet0		バタフライという奴に誘拐されてここで\nサバイバルゲームをやらされているんだ	
-d1504	Marie	dialogue	meet0		そうか、ごめん疑ったりして	
-d1505	Marie	dialogue	meet0		私はＴＨＸ５０４０\nマリー	
-d1506	Marie	dialogue	meet0		ガンブルーの能力者よ	
-d1507	Ness	dialogue	meet0		分かってもらえればいいよ	
-d1508	Marie	dialogue	meet0		ねぇ、ネス。\n防護バリアー解除出来る？	
-d1509	Marie	dialogue	meet0		やった。\nじゃあさ、ここから連れ出してくれない？	
-d1510	Marie	dialogue	meet0		了解、任せなよ	
-d1511	Marie	dialogue	meet0		何だよ。\n意気地がないなぁ	
-d1512	Marie	dialogue	meet1		なぁんだ[0000]・[0000]・[0000]・[0000]、\nやっぱり一緒に行くのかい	
-d1513	Marie	dialogue	talk0		この調子でファイトだね	
-d1514	Marie	dialogue	talk1		次はもっと手強くなる。\nわくわくするよ	
-d1515	Marie	dialogue	talk2		私、ネスの強さに惚れたよ	
-d1516	Marie	dialogue	talk3		男なら即決即断でいかなきゃ	
-d1517	Marie	dialogue	talk4		ネス、男を見せてよ	
-d1518	Marie	dialogue	talk6		次はもっと手強くなる\nわくわくするよ	
+d1499	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d1500	Marie	dialogue	meet0		ああっ、くそっ[0000]・[0000]・[0000]・[0000]	Aah, damn it[0000].[0000].[0000].
+d1501	Marie	dialogue	meet0		！\n[0000]・[0000]・[0000]・[0000]いよいよ私を殺しに来たの？	!\n[0000].[0000].[0000].So you've finally come to kill me?
+d1502	Ness	dialogue	meet0		違う、僕はネス	No. I'm Ness.
+d1503	Ness	dialogue	meet0		バタフライという奴に誘拐されてここで\nサバイバルゲームをやらされているんだ	Some guy called Butterfly kidnapped me,\nand he's forcing me to play a survival game here.
+d1504	Marie	dialogue	meet0		そうか、ごめん疑ったりして	Oh, I get it. Sorry I doubted you.
+d1505	Marie	dialogue	meet0		私はＴＨＸ５０４０\nマリー	I'm THX5040, Marie.
+d1506	Marie	dialogue	meet0		ガンブルーの能力者よ	My ability is Gun Blue.
+d1507	Ness	dialogue	meet0		分かってもらえればいいよ	It's fine, as long as you understand.
+d1508	Marie	dialogue	meet0		ねぇ、ネス。\n防護バリアー解除出来る？	Hey, Ness. Can you lower the protective barrier?
+d1509	Marie	dialogue	meet0		やった。\nじゃあさ、ここから連れ出してくれない？	Yes! Then how about getting me out of here?
+d1510	Marie	dialogue	meet0		了解、任せなよ	Roger that! Leave it to me!
+d1511	Marie	dialogue	meet0		何だよ。\n意気地がないなぁ	What the heck? You've got no guts.
+d1512	Marie	dialogue	meet1		なぁんだ[0000]・[0000]・[0000]・[0000]、\nやっぱり一緒に行くのかい	Well, well[0000].[0000].[0000]. So you're taking me along after all?
+d1513	Marie	dialogue	talk0		この調子でファイトだね	Keep it up and fight on!
+d1514	Marie	dialogue	talk1		次はもっと手強くなる。\nわくわくするよ	They'll be even tougher next time. I'm so pumped!
+d1515	Marie	dialogue	talk2		私、ネスの強さに惚れたよ	Ness, I love how strong you are!
+d1516	Marie	dialogue	talk3		男なら即決即断でいかなきゃ	A real man's gotta decide fast and act fast!
+d1517	Marie	dialogue	talk4		ネス、男を見せてよ	Ness, show me what kind of man you are!
+d1518	Marie	dialogue	talk6		次はもっと手強くなる\nわくわくするよ	They'll be even tougher next time. I'm so pumped!

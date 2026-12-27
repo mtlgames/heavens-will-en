@@ -1,37 +1,37 @@
 id	speaker	box	scene	max	jp	en
-d0102	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0103	Tara	dialogue	meet0		誰か助けて[0000]・[0000]・[0000]・[0000]	
-d0104	Tara	dialogue	meet0		あっ、お願いここから出して	
-d0105	Ness	dialogue	meet0		僕はネス。\n君は？	
-d0106	Tara	dialogue	meet0		私はＴＨＸ１０００\nタラよ	
-d0107	Tara	dialogue	meet0		ここから出してくんない[0000]・[0000]・[0000]・[0000]？	
-d0108	Tara	dialogue	meet0		私、もうここにいたくないの	
-d0109	Tara	dialogue	meet0		えっ[0000]・[0000]・[0000]・[0000]？	
-d0110	Ness	dialogue	meet0		んっ、どうしたの？	
-d0111	Tara	dialogue	meet0		私と同じ顔[0000]・[0000]・[0000]・[0000]	
-d0112	Tara	dialogue	meet0		そっかクローンね	
-d0113	Ness	dialogue	meet0		えっ、クローン[0000]・[0000]・[0000]・[0000]？\n僕はてっきり姉妹だと思っていた	
-d0114	Tara	dialogue	meet0		ここではそういう事もあるのよ	
-d0115	Ness/Jimmy	dialogue	meet0		そうか	
-d0116	Ness	dialogue	meet0		ここがどこか知っているかい？	
-d0117	Tara	dialogue	meet0		私が知ってるのは[0000]・[0000]・[0000]・[0000]	
-d0118	Tara	dialogue	meet0		ここがハイパーシリンダーっていう\n円柱塔型の地下実験施設だって事だけ	
-d0119	Ness	dialogue	meet0		地下の実験施設か[0000]・[0000]・[0000]・[0000]	
-d0120	Ness	dialogue	meet0		じゃあ今僕がやっているゲームも\n何かの実験ってことか	
-d0121	Tara	dialogue	meet0		多分ね	
-d0122	Tara	dialogue	meet0		ねぇ[0000]・[0000]・[0000]・[0000]私の事、助けてくれる？	
-d0123	Ness	dialogue	meet0		君の能力は何？	
-d0124	Tara	dialogue	meet0		私の力はソードブルー	
-d0125	Tara	dialogue	meet0		あなたの剣に特殊磁力の力を付けられる、\nお願い[0000]・[0000]・[0000]・[0000]	
-d0126	Ness	dialogue	meet0		分かった。\n一緒に行こう	
-d0127	Tara/Hugh/Eliza/Rose/Erica/Gina/Robin	dialogue	meet0		ありがとう	
-d0128	Ness	dialogue	meet0		悪いけど、それはできない	
-d0129	Tara	dialogue	meet0		そんな、\nダメなの？	
-d0130	Tara	dialogue	meet1		やった。\n戻ってきてくれたんだ	
-d0131	Ness	dialogue	meet1		分かった。\n宜しく	
-d0132	Tara	dialogue	meet1		こちらこそ	
-d0133	Tara	dialogue	talk0		負けないでね	
-d0134	Tara	dialogue	talk1		さっすが、やるね	
-d0135	Tara	dialogue	talk2		調子いーねー	
-d0136	Tara	dialogue	talk3		つっよいねー、君	
-d0137	Tara	dialogue	talk4		ありがと。\n私を守ってくれて	
+d0102	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0103	Tara	dialogue	meet0		誰か助けて[0000]・[0000]・[0000]・[0000]	Somebody, help me[0000].[0000].[0000].
+d0104	Tara	dialogue	meet0		あっ、お願いここから出して	Oh! Please, get me out of here.
+d0105	Ness	dialogue	meet0		僕はネス。\n君は？	I'm Ness. And you?
+d0106	Tara	dialogue	meet0		私はＴＨＸ１０００\nタラよ	I'm THX1000, Tara.
+d0107	Tara	dialogue	meet0		ここから出してくんない[0000]・[0000]・[0000]・[0000]？	C'mon, won't ya let me out of here[0000].[0000].[0000].?
+d0108	Tara	dialogue	meet0		私、もうここにいたくないの	I don't wanna be in here anymore.
+d0109	Tara	dialogue	meet0		えっ[0000]・[0000]・[0000]・[0000]？	Huh[0000].[0000].[0000].?
+d0110	Ness	dialogue	meet0		んっ、どうしたの？	Hm? What's wrong?
+d0111	Tara	dialogue	meet0		私と同じ顔[0000]・[0000]・[0000]・[0000]	The same face as mine[0000].[0000].[0000].
+d0112	Tara	dialogue	meet0		そっかクローンね	Oh, right, a clone.
+d0113	Ness	dialogue	meet0		えっ、クローン[0000]・[0000]・[0000]・[0000]？\n僕はてっきり姉妹だと思っていた	What, a clone[0000].[0000].[0000].? I was sure you two were sisters.
+d0114	Tara	dialogue	meet0		ここではそういう事もあるのよ	That kinda thing happens here.
+d0115	Ness/Jimmy	dialogue	meet0		そうか	I see.
+d0116	Ness	dialogue	meet0		ここがどこか知っているかい？	Do you know where we are?
+d0117	Tara	dialogue	meet0		私が知ってるのは[0000]・[0000]・[0000]・[0000]	All I know is[0000].[0000].[0000].
+d0118	Tara	dialogue	meet0		ここがハイパーシリンダーっていう\n円柱塔型の地下実験施設だって事だけ	It's an underground test facility, a round\ntower called the Hyper Cylinder. That's it.
+d0119	Ness	dialogue	meet0		地下の実験施設か[0000]・[0000]・[0000]・[0000]	An underground test facility[0000].[0000].[0000].
+d0120	Ness	dialogue	meet0		じゃあ今僕がやっているゲームも\n何かの実験ってことか	So the game I'm playing now is\nsome kind of experiment too.
+d0121	Tara	dialogue	meet0		多分ね	Yeah, probably.
+d0122	Tara	dialogue	meet0		ねぇ[0000]・[0000]・[0000]・[0000]私の事、助けてくれる？	Hey[0000].[0000].[0000]. Will you help me?
+d0123	Ness	dialogue	meet0		君の能力は何？	What's your ability?
+d0124	Tara	dialogue	meet0		私の力はソードブルー	My power's Sword Blue.
+d0125	Tara	dialogue	meet0		あなたの剣に特殊磁力の力を付けられる、\nお願い[0000]・[0000]・[0000]・[0000]	I can give your sword a special\nmagnetic power. Please[0000].[0000].[0000].
+d0126	Ness	dialogue	meet0		分かった。\n一緒に行こう	All right. Let's go together.
+d0127	Tara/Hugh/Eliza/Rose/Erica/Gina/Robin	dialogue	meet0		ありがとう	Thank you.
+d0128	Ness	dialogue	meet0		悪いけど、それはできない	Sorry, but I can't do that.
+d0129	Tara	dialogue	meet0		そんな、\nダメなの？	Aw, no. You can't?
+d0130	Tara	dialogue	meet1		やった。\n戻ってきてくれたんだ	Yay! You came back for me!
+d0131	Ness	dialogue	meet1		分かった。\n宜しく	All right. Glad to have you.
+d0132	Tara	dialogue	meet1		こちらこそ	Same here.
+d0133	Tara	dialogue	talk0		負けないでね	Don't lose, 'kay?
+d0134	Tara	dialogue	talk1		さっすが、やるね	Wow, you're good, all right!
+d0135	Tara	dialogue	talk2		調子いーねー	Lookin' gooood!
+d0136	Tara	dialogue	talk3		つっよいねー、君	You're sooo strong, you know that?
+d0137	Tara	dialogue	talk4		ありがと。\n私を守ってくれて	Thanks for protectin' me.

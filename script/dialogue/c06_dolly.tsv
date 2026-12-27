@@ -1,38 +1,38 @@
 id	speaker	box	scene	max	jp	en
-d0158	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0159	Dolly	dialogue	meet0		私の名前はＴＨＸ０１２０\nドリー	
-d0160	Dolly	dialogue	meet0		能力はガンレッドです	
-d0161	Ness	dialogue	meet0		ガンレッド？	
-d0162	Dolly	dialogue	meet0		はい、その通りです	
-d0163	Dolly	dialogue	meet0		私の力はあなたの銃に\n高熱型のパワーを与えられます	
-d0164	Dolly	dialogue	meet0		あなたのお名前は？	
-d0165	Ness	dialogue	meet0		僕はネス	
-d0166	Dolly	dialogue	meet0		ネス、\n私の姉を知りませんか？	
-d0167	Ness	dialogue	meet0		いや、知らない	
-d0168	Dolly	dialogue	meet0		そうですか[0000]・[0000]・[0000]・[0000]	
-d0169	Dolly	dialogue	meet0		お願いです[0000]・[0000]・[0000]・[0000]助けて下さい	
-d0170	Dolly	dialogue	meet0		ここにいるだけで怖くてたまらない[0000]・[0000]・[0000]・[0000]	
-d0171	Dolly	dialogue	meet0		私の能力はガンレッド[0000]・[0000]・[0000]・[0000]\nあなたの銃に高熱型のパワーを与えられるわ	
-d0172	Emma	dialogue	meet0		ドリー？　ドリーじゃない！	
-d0173	Dolly	dialogue	meet0		えっ、姉さん！？	
-d0174	Ness	dialogue	meet0		彼女が君の妹？	
-d0175	Emma/Emmy/Jim/Ness	dialogue	meet0		ええ	
-d0176	Dolly	dialogue	meet0		姉さん、そちらの方は？	
-d0177	Emma	dialogue	meet0		この人はネス[0000]・[0000]・[0000]・[0000]\nサバイバルゲームの対象者よ	
-d0178	Emma	dialogue	meet0		彼（バタフライ）の\nサバイバルゲームが始まったのよ	
-d0179	Emma	dialogue	meet0		それで私も戦いに協力してきたの\nあなたを探したくて	
-d0180	Dolly	dialogue	meet0		そうだったの[0000]・[0000]・[0000]・[0000]	
-d0181	Emma	dialogue	meet0		ネス、お願いします！\nどうかドリーもここから連れ出してあげて！	
-d0182	Ness	dialogue	meet0		うん、分かったよ	
-d0183	Dolly	dialogue	meet0		願い致します	
-d0184	Ness	dialogue	meet0		すまない、\n今はまだ連れて行くことはできない	
-d0185	Dolly	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]	
-d0186	Emma	dialogue	meet0		えっ、妹を置いて行くなんて[0000]・[0000]・[0000]・[0000]\nそんな	
-d0187	Dolly	dialogue	meet1		私の力が必要となったの[0000]・[0000]・[0000]・[0000]	
-d0188	Dolly	dialogue	meet1		わかりました。\n願い致します	
-d0189	Dolly	dialogue	meet1		そうですか[0000]・[0000]・[0000]・[0000]	
-d0190	Dolly	dialogue	talk0		お見事ですね	
-d0191	Dolly	dialogue	talk1		少しはお役に立てた？	
-d0192	Dolly	dialogue	talk2		このペースを保って行きましょう	
-d0193	Dolly	dialogue	talk3		素晴らしい力ね	
-d0194	Dolly	dialogue	talk4		あなたの元でなら\n力を発揮するかいがあります	
+d0158	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0159	Dolly	dialogue	meet0		私の名前はＴＨＸ０１２０\nドリー	My name is THX0120, Dolly.
+d0160	Dolly	dialogue	meet0		能力はガンレッドです	I have the Gun Red ability.
+d0161	Ness	dialogue	meet0		ガンレッド？	Gun Red?
+d0162	Dolly	dialogue	meet0		はい、その通りです	Yes, that's correct.
+d0163	Dolly	dialogue	meet0		私の力はあなたの銃に\n高熱型のパワーを与えられます	I can use my power to give\nyour shots intense heat.
+d0164	Dolly	dialogue	meet0		あなたのお名前は？	May I ask your name?
+d0165	Ness	dialogue	meet0		僕はネス	I'm Ness.
+d0166	Dolly	dialogue	meet0		ネス、\n私の姉を知りませんか？	Ness, do you happen to know my elder sister?
+d0167	Ness	dialogue	meet0		いや、知らない	No, I don't.
+d0168	Dolly	dialogue	meet0		そうですか[0000]・[0000]・[0000]・[0000]	I see[0000].[0000].[0000].
+d0169	Dolly	dialogue	meet0		お願いです[0000]・[0000]・[0000]・[0000]助けて下さい	I beg you[0000].[0000].[0000]. Please help me.
+d0170	Dolly	dialogue	meet0		ここにいるだけで怖くてたまらない[0000]・[0000]・[0000]・[0000]	Just being in here frightens\nme more than I can bear[0000].[0000].[0000].
+d0171	Dolly	dialogue	meet0		私の能力はガンレッド[0000]・[0000]・[0000]・[0000]\nあなたの銃に高熱型のパワーを与えられるわ	My ability is Gun Red[0000].[0000].[0000].\nI can give your shots intense heat.
+d0172	Emma	dialogue	meet0		ドリー？　ドリーじゃない！	Dolly? Dolly, it's you!
+d0173	Dolly	dialogue	meet0		えっ、姉さん！？	What? Sis!?
+d0174	Ness	dialogue	meet0		彼女が君の妹？	She's your little sister?
+d0175	Emma/Emmy/Jim/Ness	dialogue	meet0		ええ	Yes.
+d0176	Dolly	dialogue	meet0		姉さん、そちらの方は？	Sis, may I ask who's with you?
+d0177	Emma	dialogue	meet0		この人はネス[0000]・[0000]・[0000]・[0000]\nサバイバルゲームの対象者よ	This is Ness[0000].[0000].[0000].\nHe's the subject of the survival game.
+d0178	Emma	dialogue	meet0		彼（バタフライ）の\nサバイバルゲームが始まったのよ	Butterfly's survival game has begun.
+d0179	Emma	dialogue	meet0		それで私も戦いに協力してきたの\nあなたを探したくて	So I've been helping him fight.\nI wanted to find you.
+d0180	Dolly	dialogue	meet0		そうだったの[0000]・[0000]・[0000]・[0000]	So that's what happened[0000].[0000].[0000].
+d0181	Emma	dialogue	meet0		ネス、お願いします！\nどうかドリーもここから連れ出してあげて！	Ness, I beg you! Please, take Dolly out of here too!
+d0182	Ness	dialogue	meet0		うん、分かったよ	Yeah, all right.
+d0183	Dolly	dialogue	meet0		願い致します	Thank you. I'm in your hands.
+d0184	Ness	dialogue	meet0		すまない、\n今はまだ連れて行くことはできない	Sorry, but I can't take you with me. Not now.
+d0185	Dolly	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]	I see[0000].[0000].[0000].
+d0186	Emma	dialogue	meet0		えっ、妹を置いて行くなんて[0000]・[0000]・[0000]・[0000]\nそんな	What? You'd leave my little\nsister behind[0000].[0000].[0000]. How could you?
+d0187	Dolly	dialogue	meet1		私の力が必要となったの[0000]・[0000]・[0000]・[0000]	So you need my power now[0000].[0000].[0000].
+d0188	Dolly	dialogue	meet1		わかりました。\n願い致します	I understand. I'm in your hands.
+d0189	Dolly	dialogue	meet1		そうですか[0000]・[0000]・[0000]・[0000]	I see[0000].[0000].[0000].
+d0190	Dolly	dialogue	talk0		お見事ですね	That was splendid.
+d0191	Dolly	dialogue	talk1		少しはお役に立てた？	Was I of some help to you?
+d0192	Dolly	dialogue	talk2		このペースを保って行きましょう	Let's keep up this pace.
+d0193	Dolly	dialogue	talk3		素晴らしい力ね	What wonderful power you have.
+d0194	Dolly	dialogue	talk4		あなたの元でなら\n力を発揮するかいがあります	With you, using my power feels truly worthwhile.

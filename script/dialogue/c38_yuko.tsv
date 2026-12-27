@@ -1,27 +1,27 @@
 id	speaker	box	scene	max	jp	en
-d1216	Yuko	dialogue	meet0		はっ[0000]・[0000]・[0000]・[0000]あなた、誰？	
-d1217	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	
-d1218	Yuko	dialogue	meet0		何しに来たの[0000]・[0000]・[0000]・[0000]	
-d1219	Ness	dialogue	meet0		僕はここを生きて脱出するよう\nサバイバルゲームをさせられているんだ	
-d1220	Ness	dialogue	meet0		そのために君たちＥＯの力を借りたい	
-d1221	Yuko	dialogue	meet0		ここから出られるの？	
-d1222	Ness	dialogue	meet0		外には敵がいっぱいいる。\n無事出られるかはわからない	
-d1223	Yuko	dialogue	meet0		生きるか、死ぬか[0000]・[0000]・[0000]・[0000]ね	
-d1224	Yuko	dialogue	meet0		わかったわ。\nあなたにかけてみる	
-d1225	Yuko	dialogue	meet0		私はＴＨＸ８９４９\nユウコ	
-d1226	Yuko	dialogue	meet0		ボディースーツの能力者です	
-d1227	Yuko	dialogue	meet0		あなたが無事生きてここから出られるように\n私の能力であなたのボディースーツを強化して、\nあなたの体を護ってあげる	
-d1228	Yuko	dialogue	meet0		ええ、いいわ	
-d1229	Ness	dialogue	meet0		すまない。\n君を出してあげる事は出来ない	
-d1230	Yuko	dialogue	meet0		ひどい[0000]・[0000]・[0000]・[0000]置いていくなんて	
-d1231	Yuko	dialogue	meet1		戻ってくれたのね。\nお願い、連れて行って[0000]・[0000]・[0000]・[0000]	
-d1232	Ness	dialogue	meet1		すまない。\n君を連れて行く事は出来ない	
-d1233	Yuko	dialogue	meet1		ひどい[0000]・[0000]・[0000]・[0000]置いていくなんて	
-d1234	Yuko	dialogue	talk0		やるじゃない[0000]・[0000]・[0000]・[0000]期待してるわ	
-d1235	Yuko	dialogue	talk1		あなたの強さ[0000]・[0000]・[0000]・[0000]予想以上ね	
-d1236	Yuko	dialogue	talk2		油断しちゃダメよ[0000]・[0000]・[0000]・[0000]気をひきしめて	
-d1237	Yuko	dialogue	talk3		次はどんな事があるかしら？	
-d1238	Yuko	dialogue	talk4		私、頑張りますね	
-d1239	Yuko	dialogue	talk5		やるじゃない[0000]・[0000]・[0000]・[0000]期待してるわ	
-d1240	Yuko	dialogue	talk6		あなたの強さ[0000]・[0000]・[0000]・[0000]予想以上ね	
-d1241	Yuko	dialogue	talk7		油断しちゃダメよ[0000]・[0000]・[0000]・[0000]気をひきしめて	
+d1216	Yuko	dialogue	meet0		はっ[0000]・[0000]・[0000]・[0000]あなた、誰？	Ah[0000].[0000].[0000].Who are you?
+d1217	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	I'm Ness[0000].[0000].[0000].
+d1218	Yuko	dialogue	meet0		何しに来たの[0000]・[0000]・[0000]・[0000]	What did you come here for[0000].[0000].[0000].?
+d1219	Ness	dialogue	meet0		僕はここを生きて脱出するよう\nサバイバルゲームをさせられているんだ	I'm being forced to play a survival game.\nI have to get out of here alive.
+d1220	Ness	dialogue	meet0		そのために君たちＥＯの力を借りたい	That's why I need EOs like\nyou to lend me your power.
+d1221	Yuko	dialogue	meet0		ここから出られるの？	We can get out of here?
+d1222	Ness	dialogue	meet0		外には敵がいっぱいいる。\n無事出られるかはわからない	It's full of enemies out there.\nI don't know if we'll make it out safely.
+d1223	Yuko	dialogue	meet0		生きるか、死ぬか[0000]・[0000]・[0000]・[0000]ね	Live or die[0000].[0000].[0000].is that it?
+d1224	Yuko	dialogue	meet0		わかったわ。\nあなたにかけてみる	All right. I'll take a chance on you.
+d1225	Yuko	dialogue	meet0		私はＴＨＸ８９４９\nユウコ	I'm THX8949, Yuko.
+d1226	Yuko	dialogue	meet0		ボディースーツの能力者です	I have the bodysuit ability.
+d1227	Yuko	dialogue	meet0		あなたが無事生きてここから出られるように\n私の能力であなたのボディースーツを強化して、\nあなたの体を護ってあげる	I'll use my ability to strengthen your bodysuit\nand protect you so you can make it out alive.
+d1228	Yuko	dialogue	meet0		ええ、いいわ	Yes, that's fine.
+d1229	Ness	dialogue	meet0		すまない。\n君を出してあげる事は出来ない	Sorry. I can't let you out.
+d1230	Yuko	dialogue	meet0		ひどい[0000]・[0000]・[0000]・[0000]置いていくなんて	That's cruel[0000].[0000].[0000].Leaving me behind.
+d1231	Yuko	dialogue	meet1		戻ってくれたのね。\nお願い、連れて行って[0000]・[0000]・[0000]・[0000]	You came back. Please, take me with you[0000].[0000].[0000].
+d1232	Ness	dialogue	meet1		すまない。\n君を連れて行く事は出来ない	Sorry, but I can't take you with me.
+d1233	Yuko	dialogue	meet1		ひどい[0000]・[0000]・[0000]・[0000]置いていくなんて	That's cruel[0000].[0000].[0000].Leaving me behind.
+d1234	Yuko	dialogue	talk0		やるじゃない[0000]・[0000]・[0000]・[0000]期待してるわ	Not bad at all[0000].[0000].[0000].I'm expecting great things.
+d1235	Yuko	dialogue	talk1		あなたの強さ[0000]・[0000]・[0000]・[0000]予想以上ね	Your strength[0000].[0000].[0000].It's more than I imagined.
+d1236	Yuko	dialogue	talk2		油断しちゃダメよ[0000]・[0000]・[0000]・[0000]気をひきしめて	You mustn't let your guard down[0000].[0000].[0000].Stay focused.
+d1237	Yuko	dialogue	talk3		次はどんな事があるかしら？	I wonder what's in store for us next?
+d1238	Yuko	dialogue	talk4		私、頑張りますね	I'll do my best, too.
+d1239	Yuko	dialogue	talk5		やるじゃない[0000]・[0000]・[0000]・[0000]期待してるわ	Not bad at all[0000].[0000].[0000].I'm expecting great things.
+d1240	Yuko	dialogue	talk6		あなたの強さ[0000]・[0000]・[0000]・[0000]予想以上ね	Your strength[0000].[0000].[0000].It's more than I imagined.
+d1241	Yuko	dialogue	talk7		油断しちゃダメよ[0000]・[0000]・[0000]・[0000]気をひきしめて	You mustn't let your guard down[0000].[0000].[0000].Stay focused.

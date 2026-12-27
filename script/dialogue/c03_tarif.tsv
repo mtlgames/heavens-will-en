@@ -1,27 +1,27 @@
 id	speaker	box	scene	max	jp	en
-d0076	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
-d0077	Tarif	dialogue	meet0		ううっ、くっ[0000]・[0000]・[0000]・[0000]	
-d0078	Tarif	dialogue	meet0		ぼ、僕はＴＨＸ００２８\nタリフ[0000]・[0000]・[0000]・[0000]	
-d0079	Ness	dialogue	meet0		僕はネス。\n何かこの施設について知っていたら教えて欲しい	
-d0080	Tarif	dialogue	meet0		ミミックを知ってるかい？	
-d0081	Ness	dialogue	meet0		ここに来るまでにいた\nあの気持ち悪い奴らかい？	
-d0082	Tarif	dialogue	meet0		ああ、そいつらだ、\n奴らは軍事用に造られた殺人兵器なんだ	
-d0083	Ness	dialogue	meet0		兵器[0000]・[0000]・[0000]・[0000]\n弱点とかはないの？	
-d0084	Tarif	dialogue	meet0		すまない、\nそこまでは分からない	
-d0085	Ness	dialogue	meet0		君もここから脱出したいのかい？	
-d0086	Tarif	dialogue	meet0		ああ、連れて行ってもらえるなら力を貸すよ	
-d0087	Tarif	dialogue	meet0		僕の能力はレーダー、探知能力だ	
-d0088	Ness	dialogue	meet0		探知能力か	
-d0089	Tarif	dialogue	meet0		きっと君の助けにはなれるよ	
-d0090	Tarif	dialogue	meet0		ただ、僕は自分の身を守る事が出来ない。\n君に守ってもらう事になるがそれでもいいかい？	
-d0091	Tarif	dialogue	meet0		勿論だ	
-d0092	Ness	dialogue	meet0		すまないが、今は無理だ	
-d0093	Tarif	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]ちくしょう	
-d0094	Tarif	dialogue	meet1		君の気が変わってくれて嬉しいよ。\n連れて行ってもらえるかい？	
-d0095	Tarif	dialogue	meet1		勿論だ。\n宜しく頼むよ	
-d0096	Tarif	dialogue	meet1		そんな[0000]・[0000]・[0000]・[0000]ちくしょう	
-d0097	Tarif	dialogue	talk0		この調子で行こう	
-d0098	Tarif	dialogue	talk1		油断をせずに行こう	
-d0099	Tarif	dialogue	talk2		凄いな、\n君の実力は	
-d0100	Tarif	dialogue	talk3		頑張れよ。\n月並みな言葉ですまない	
-d0101	Tarif	dialogue	talk4		一歩一歩、確実に進もう	
+d0076	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
+d0077	Tarif	dialogue	meet0		ううっ、くっ[0000]・[0000]・[0000]・[0000]	Urgh, ngh[0000].[0000].[0000].
+d0078	Tarif	dialogue	meet0		ぼ、僕はＴＨＸ００２８\nタリフ[0000]・[0000]・[0000]・[0000]	I-I'm THX0028, Tarif[0000].[0000].[0000].
+d0079	Ness	dialogue	meet0		僕はネス。\n何かこの施設について知っていたら教えて欲しい	I'm Ness. If you know anything about\nthis facility, I'd like you to tell me.
+d0080	Tarif	dialogue	meet0		ミミックを知ってるかい？	Do you know about the mimics?
+d0081	Ness	dialogue	meet0		ここに来るまでにいた\nあの気持ち悪い奴らかい？	You mean those disgusting\nthings I ran into on the way here?
+d0082	Tarif	dialogue	meet0		ああ、そいつらだ、\n奴らは軍事用に造られた殺人兵器なんだ	Yes, those are the ones.\nThey're weapons built to kill, for military use.
+d0083	Ness	dialogue	meet0		兵器[0000]・[0000]・[0000]・[0000]\n弱点とかはないの？	Weapons[0000].[0000].[0000]. Don't they have\na weak point or something?
+d0084	Tarif	dialogue	meet0		すまない、\nそこまでは分からない	I'm sorry, I don't know that much.
+d0085	Ness	dialogue	meet0		君もここから脱出したいのかい？	Do you want to escape from here too?
+d0086	Tarif	dialogue	meet0		ああ、連れて行ってもらえるなら力を貸すよ	Yes. If you'll take me with you,\nI'll lend you my power.
+d0087	Tarif	dialogue	meet0		僕の能力はレーダー、探知能力だ	My ability is Radar, the power of detection.
+d0088	Ness	dialogue	meet0		探知能力か	Detection, huh?
+d0089	Tarif	dialogue	meet0		きっと君の助けにはなれるよ	I'm sure I can be of help to you.
+d0090	Tarif	dialogue	meet0		ただ、僕は自分の身を守る事が出来ない。\n君に守ってもらう事になるがそれでもいいかい？	Only, I can't defend myself. You'd have to\nprotect me. Is that still all right with you?
+d0091	Tarif	dialogue	meet0		勿論だ	Of course.
+d0092	Ness	dialogue	meet0		すまないが、今は無理だ	Sorry, but I can't take you with me. Not now.
+d0093	Tarif	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]ちくしょう	No[0000].[0000].[0000]. Damn it.
+d0094	Tarif	dialogue	meet1		君の気が変わってくれて嬉しいよ。\n連れて行ってもらえるかい？	I'm glad you changed your mind.\nWill you take me with you?
+d0095	Tarif	dialogue	meet1		勿論だ。\n宜しく頼むよ	Of course. I'm counting on you.
+d0096	Tarif	dialogue	meet1		そんな[0000]・[0000]・[0000]・[0000]ちくしょう	No[0000].[0000].[0000]. Damn it.
+d0097	Tarif	dialogue	talk0		この調子で行こう	Let's keep going just like this.
+d0098	Tarif	dialogue	talk1		油断をせずに行こう	Let's keep going, but stay on our guard.
+d0099	Tarif	dialogue	talk2		凄いな、\n君の実力は	Your skill really is incredible.
+d0100	Tarif	dialogue	talk3		頑張れよ。\n月並みな言葉ですまない	Hang in there. I'm sorry I can't\nthink of anything less trite.
+d0101	Tarif	dialogue	talk4		一歩一歩、確実に進もう	Let's take it one step at a time\nand make each one count.
