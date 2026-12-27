@@ -3,8 +3,8 @@
 Unofficial English fan translation of **Heaven's Will** (PSP, Taito / Global A Entertainment, 2006): the source text and
 tools that build the patch.
 
-**Work in progress:** there is no patch to download yet. This repository holds no game data you can play; you need your
-own dump of the Japanese game.
+The translation is complete and no release has been published yet. This repository holds no game data you can play; you
+need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -13,10 +13,13 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus and system messages | Not started |
-| Title screen and graphics with text | Not started |
-| Movies | Not started |
+| Dialogue / story | English |
+| Menus, prompts and system messages | English |
+| Title screen and graphics with text | English |
+| Movies (boxes and captions) and staff credits | English |
+| Voices | Japanese, as on the disc |
+
+Tested in PPSSPP, not on a real PSP. Made with AI assistance.
 
 ## What's here
 
@@ -45,6 +48,7 @@ pip install pillow keystone-engine capstone pyeboot pytest
 #   (484,212,736 bytes, SHA-1 3f795b4cbedf1e376a1083299e389d534897ea5c; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/heavens-will_en.iso
 python -X utf8 tools/check.py                          # tests
+python -X utf8 tools/release.py --version 1.0          # every gate, then release/HeavensWill_EN_v1.0.zip
 ```
 
 ## Support

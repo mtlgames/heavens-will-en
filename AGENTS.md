@@ -17,7 +17,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Boxes:    `python -X utf8 tools/check_boxes.py` (every English line against its box in pixels; `--game`: marker build, all lines read back from the screen); one line's text: `build.py --qa d0001=text`
 - Tour:     `python -X utf8 tools/tour.py scenes|view|movies` (three runs at once, about 10 minutes; one NAME: only that), then `sheets` (English beside the original in work/qa/tour); `jp`: the original's shots, once
 - QA gate:  `python -X utf8 tools/check_qa.py` (phase 8); new sheets first need `skill.py qa_gate.py init|todo` and `skill.py vqa.py codex` (docs/visual-qa-brief.md)
-- Release:  `python -X utf8 tools/release.py --version X.Y` (not built yet, phase 9; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y [--force]` -> release/*.zip (runs every gate; never publish without the user)
+- Playtest: `python -X utf8 tools/debug/playstep.py SESSION --state S|--boot|PRESS...` (turn by turn with the analog stick; docs/playtester-brief.md)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
