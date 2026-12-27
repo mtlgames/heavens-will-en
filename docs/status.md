@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check, not started (0 setup, 1 recon, 2 debug tool, 3 identity build, 4 extract, 5 engine
-  and 6 translate are done). `build/heavens-will_en.iso` has all the English: script, prompts, pictures and movies.
+- **Phase:** 8. QA in the emulator, not started (0 setup, 1 recon, 2 debug tool, 3 identity build, 4 extract, 5 engine,
+  6 translate and 7 insert are done). `build/heavens-will_en.iso` has all the English: script, prompts, pictures and
+  movies.
 - **Done:**
   - Setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build, extract, English text engine and width
     gate (`docs/re/text.md`, `docs/boxes.tsv`).
@@ -16,9 +17,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - The harness's review of phase 6 (2 Important, 5 Minor findings) is worked through: all fixed.
   - Movies: 256 boxes, 21 captions, the staff credits and the logo redrawn (`tools/movietext.py`, `tools/credits.py`);
     results are kept in `work/mov/en` and made again when text or painter changes (about 5 minutes for all).
-- **Next (phase 7):** `romdiff`-style check that the image changes only in `data.dat`, `EBOOT.BIN` and the three PNGs;
-  work through the 20 open Minors in `docs/polish.md` once (a fix needs `storypass.py` again, a movie line also a new
-  render); then one command for the phase's check. Phase 6's check needs `build.py` run after any text change.
+  - Phase 7: `tools/check_insert.py` builds, runs every check and audits the image (it differs from the dump only in
+    `data.dat`, `EBOOT.BIN` and the three PNGs). `docs/polish.md` has no open line (D21).
+- **Next (phase 8):** write the QA routes and contact sheets for `work/qa/manifest.tsv` (`references/emulator-qa.md`).
 - **For phase 8:**
   - All seven English movies start and play in the emulator (`warp.py movie_op ...`, one shot each, up to 40 s in). Not
     checked in the game yet: their later parts, how each one ends, and the sound (its packets are unchanged).

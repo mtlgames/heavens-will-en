@@ -12,10 +12,10 @@ d0507	Rob	dialogue	meet0		俺はここへ無理やり連れてこられたんだ
 d0508	Ness	dialogue	meet0		僕もです、気がつくとここに	Same here. I came to, and this is where I was.
 d0509	Rob	dialogue	meet0		あいつ等はいかれている	Those guys are out of their minds.
 d0510	Ness	dialogue	meet0		彼らを知っているんですか？	Do you know them?
-d0511	Rob	dialogue	meet0		この施設を造ったのは、\n軍事関係の間では有名な兵器メーカーだと\n誰かが言っていた	Somebody told me the outfit that built this place is\na weapons maker, a famous one in military circles.
+d0511	Rob	dialogue	meet0		この施設を造ったのは、\n軍事関係の間では有名な兵器メーカーだと\n誰かが言っていた	Someone told me a big-name\nweapons maker built this place.\nEveryone in the military knows them.
 d0512	Rob	dialogue	meet0		まぁ、一般人はそんな事知らないがね	Well, not that regular folks know about it.
 d0513	Rob	dialogue	meet0		俺もそうだ[0000]・[0000]・[0000]・[0000]\n俺はここへ来て初めて聞いたんだ	Same with me[0000].[0000].[0000]. First I ever\nheard of it was after I got here.
-d0514	Ness	dialogue	meet0		この実験の目的はなんだと思いますか[0000]・[0000]・[0000]・[0000]	What do you think this experiment is for[0000].[0000].[0000].
+d0514	Ness	dialogue	meet0		この実験の目的はなんだと思いますか[0000]・[0000]・[0000]・[0000]	What do you think this experiment is for[0000].[0000].[0000].?
 d0515	Rob	dialogue	meet0		さぁ、おおかた\n自分達の作った兵器の具合を見てるんだろうぜ	Beats me. They're probably seeing\nhow well their weapons work.
 d0516	Ness	dialogue	meet0		兵器の具合[0000]・[0000]・[0000]・[0000]	How well their weapons work[0000].[0000].[0000].
 d0517	Rob	dialogue	meet0		お前の着ているスーツ、武器[0000]・[0000]・[0000]・[0000]\nいろいろだ	That suit you've got on, your\nweapons[0000].[0000].[0000].all kinds of stuff.

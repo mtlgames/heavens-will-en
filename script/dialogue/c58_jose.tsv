@@ -6,7 +6,7 @@ d1802	Jose	dialogue	meet0		ノア、よくここまで来られたな	Noah. You 
 d1803	Noah	dialogue	meet0		ああ、ここにいるネスに連れて来てもらった	Yeah. Ness here brought me with him.
 d1804	Jose	dialogue	meet0		ネス、弟に会えた礼を言います	Ness, you have my thanks for\nletting me see my brother.
 d1805	Ness	dialogue	meet0		いえ、ここであなたに会ったのは\n偶然ですから	Not at all. It was only by\nchance that I met you here.
-d1806	Jose	dialogue	meet0		では、他にどんな目的が？	Then what other purpose do you have?
+d1806	Jose	dialogue	meet0		では、他にどんな目的が？	Then what brings you here?
 d1807	Ness	dialogue	meet0		今僕はバタフライという奴に\nサバイバルゲームをやらされているんだ	Right now, some guy called Butterfly\nis forcing me to play a survival game.
 d1808	Jose	dialogue	meet0		サバイバルゲーム[0000]・[0000]・[0000]・[0000]	A survival game[0000].[0000].[0000].
 d1809	Ness	dialogue	meet0		やらなければ僕も君達も殺すと言われている	I've been told that if I don't play,\nhe'll kill me and all of you, too.
@@ -22,7 +22,7 @@ d1818	Ness	dialogue	meet0		弟ですか？	A brother?
 d1819	Jose	dialogue	meet0		私は死を覚悟していたけれども、\n君と会って弟に会いたくなりました	I was prepared for death, but meeting\nyou has made me want to see my brother.
 d1820	Jose	dialogue	meet0		ネス、私は死を覚悟していたけれども\n弟や君と会って生きる希望が持てました	Ness, I was prepared to die. But seeing you and\nmy brother has given me hope that I might live.
 d1821	Jose	dialogue	meet0		私をここから出してくれないか？	Won't you let me out of here?
-d1822	Jose	dialogue	meet0		お互い生き残れるといいですね	I hope we both survive.
+d1822	Jose	dialogue	meet0		お互い生き残れるといいですね	I hope we all survive.
 d1823	Jose	dialogue	meet0		分かりました[0000]・[0000]・[0000]・[0000]。\n私はここで死を待ちます	I understand[0000].[0000].[0000]. I'll wait here for death.
 d1824	Noah	dialogue	meet0		ふざけるな！\n兄さんを置いて行くなんて！	Don't give me that! How can\nyou leave my brother behind!?
 d1825	Jose	dialogue	meet1		今度は連れて行ってくれますか？	Will you take me with you this time?

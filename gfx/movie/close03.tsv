@@ -69,7 +69,7 @@ c067	Ness	movie		メンゲレなんかじゃない	I'm not Dr. Mengele!
 c068	Ness	movie		それにこんな酷い事をしたあんたを俺は許せない	And I'll never forgive you for what you've done!
 c069	Ness	movie		犠牲になった彼らの恨みを晴らしてやる	I'll avenge the ones you sacrificed!
 c070	Butterfly	movie		ふふふ・・・	Heh heh heh...
-c071	Butterfly	movie		あなたは姿だけではなく心までも変わってしまった	Not only your form, but even your heart has changed.
+c071	Butterfly	movie		あなたは姿だけではなく心までも変わってしまった	Your appearance has changed, and so has your heart.
 c072	Ness	movie		何・・・	What...?
 c073	Butterfly	movie		あなたはこの実験で見事に私を倒した	You defeated me in this experiment. An impressive feat.
 c074	Butterfly	movie		しかし微妙な変化が生じた	But a subtle change took place.
@@ -83,8 +83,8 @@ c081	Butterfly	movie		実験は完了しました	The experiment is complete.
 c082	Butterfly	movie		あなたの本当の記憶は首の後ろにあるスーツのボタンを押せば	Press the button on your suit, at the back of your neck,
 c083	Butterfly	movie		取り戻す事が出来ます・・・	and you can regain your true memories...
 c084	Ness	movie		記憶が取り戻せるのか	I can get my memories back?
-c085	Butterfly	movie		記憶抑制の解除ボタンは	The button that releases your memories
-c086	Butterfly	movie		私の死と連動して使用可能となるように作られてあります	was made so that it can only be used once I am dead.
+c085	Butterfly	movie		記憶抑制の解除ボタンは	The button that lifts your memory suppression
+c086	Butterfly	movie		私の死と連動して使用可能となるように作られてあります	will only work once I am dead.
 c087	Butterfly	movie		ふふふ・・・最後に面白いものが見れて楽しかった	Heh heh heh... What a delightful surprise to end on.
 c088	Butterfly	movie		ドクターメンゲレ・・・	Dr. Mengele...
 c089	Butterfly	movie		とても人間らしくみ・え・・ま・・・す	You look... so very... human...

@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Unpack:   `python -X utf8 "$(python tools/skill.py)/scripts/iso9660.py" x "rom/Heavens Will.iso" work/iso`, then `python -X utf8 tools/datfile.py x work/dat`
 - Build:    `python -X utf8 tools/build.py`    -> build/heavens-will_en.iso (checks the dump against `rom.sha1` first; `--identity`: no edits, must equal the dump)
 - Check:    `python -X utf8 tools/check.py`    (tests; the pre-commit hook runs this)
+- Insert:   `python -X utf8 tools/check_insert.py` (phase 7: fresh build, all checks, image differs only where intended)
 - Text:     `python -X utf8 tools/extract.py` (rewrites script/, keeps English); `--check`: roundtrip and coverage
 - Graphics: `python -X utf8 tools/stills.py` (pictures); movies: `tools/moviescan.py hw_intro close01 close02 close03` once, then `tools/movietext.py fit|make|sheet` (docs/re/graphics.md)
 - Story:    `python -X utf8 tools/storypass.py [--check]` (chapter reviews); `tools/check_translated.py` (phase 6)
