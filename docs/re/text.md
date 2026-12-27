@@ -43,9 +43,14 @@ The two kana-run hits in data files (`cmn/ss_game_save.pak`, `map100/map02_02.gi
 - A script is a list of 12-byte commands, 0x1EB0C0-0x1FFD30: opcode, then arguments (`debug.md`).
 - **Opcode 9 says line N** of the pointer table; every line is said by some script. So the script list gives each line
   its partner character and scene, in reading order.
-- Guesses: opcode 1 waits for a button and 10 sets a flag. Opcode 3 is the take-this-EO choice and 4 its branch
-  targets (seen in game). Both sides of a conversation are opcode 9 lines; its second argument is the speaker's
-  character number, 0 for Ness, the player. 20 lines are said by more than one speaker.
+- **Flow** (read from the step function 0x88A1F4C and its handlers): 4 `N` jumps to command N of the script. 3 is the
+  take-this-EO choice: yes runs the next command, no the one after it (both are jumps). 7 `N A B` jumps to N when
+  character A or B is in the party (61 = nobody), 8 `N A B` when neither is. 6 ends. Every jump goes forward.
+- Both sides of a conversation are opcode 9 lines; its second argument is the speaker's character number, 0 for Ness,
+  the player. The 730 records say 2,502 lines: 1,895 different ones, 20 of them by more than one speaker.
+- Scene 0 of flag 0 is the first visit, 1 the visit after a refusal; only first visits look at the party.
+  `tools/conversations.py` walks the scripts and labels what plays when; the story pass reads its chapters from it.
+- Guesses: opcode 1 changes the portrait, 0 shows and 2 hides one, 10 waits for or closes a balloon.
 - Other command handlers read the line index at 0xA1864 (draws with the dialogue font, strips the digits) and
   0x9EAF4.
 

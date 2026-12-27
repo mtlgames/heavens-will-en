@@ -8,12 +8,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build, extract, English text engine and width
     gate (`docs/re/text.md`, `docs/boxes.tsv`).
   - Script: all 1,895 dialogue lines and the system strings, reviewed per batch and per chapter (story pass, codex).
-    Fixes go through `batches.py fix FILE --since none`; a changed chapter needs `storypass.py` again.
-  - Pictures: every `text` row of `docs/re/graphics.tsv` redrawn (`tools/stills.py`, `gfx/labels.tsv`).
+    The chapters show all 2,502 uses of the lines as the game plays them, with yes/no and party branches labelled
+    (`tools/conversations.py`). Fixes go through `batches.py fix FILE --since none`; a changed chapter needs
+    `storypass.py` again. A shared line must suit every use: look its id up in `work/qa/story/chapters` first.
+  - Pictures: every `text` row of `docs/re/graphics.tsv` redrawn (`tools/stills.py`, `gfx/labels.tsv`), checked label
+    by label in every copy.
+  - The harness's review of phase 6 (2 Important, 5 Minor findings) is worked through: all fixed.
   - Movies: 256 boxes, 21 captions, the staff credits and the logo redrawn (`tools/movietext.py`, `tools/credits.py`);
     results are kept in `work/mov/en` and made again when text or painter changes (about 5 minutes for all).
 - **Next (phase 7):** `romdiff`-style check that the image changes only in `data.dat`, `EBOOT.BIN` and the three PNGs;
-  work through the open Minors in `docs/polish.md` once (a fix needs `storypass.py` again, a movie line also a new
+  work through the 20 open Minors in `docs/polish.md` once (a fix needs `storypass.py` again, a movie line also a new
   render); then one command for the phase's check. Phase 6's check needs `build.py` run after any text change.
 - **For phase 8:**
   - All seven English movies start and play in the emulator (`warp.py movie_op ...`, one shot each, up to 40 s in). Not

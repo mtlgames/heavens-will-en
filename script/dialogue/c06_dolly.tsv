@@ -28,7 +28,7 @@ d0183	Dolly	dialogue	meet0		願い致します	Thank you. I'm in your hands.
 d0184	Ness	dialogue	meet0		すまない、\n今はまだ連れて行くことはできない	Sorry, but I can't take you with me. Not now.
 d0185	Dolly	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]	I see[0000].[0000].[0000].
 d0186	Emma	dialogue	meet0		えっ、妹を置いて行くなんて[0000]・[0000]・[0000]・[0000]\nそんな	What? You'd leave my little\nsister behind[0000].[0000].[0000]. How could you?
-d0187	Dolly	dialogue	meet1		私の力が必要となったの[0000]・[0000]・[0000]・[0000]	So you need my power now[0000].[0000].[0000].
+d0187	Dolly	dialogue	meet1		私の力が必要となったの[0000]・[0000]・[0000]・[0000]	Do you need my power now[0000].[0000].[0000].?
 d0188	Dolly	dialogue	meet1		わかりました。\n願い致します	I understand. I'm in your hands.
 d0189	Dolly	dialogue	meet1		そうですか[0000]・[0000]・[0000]・[0000]	I see[0000].[0000].[0000].
 d0190	Dolly	dialogue	talk0		お見事ですね	That was splendid.

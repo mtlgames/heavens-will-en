@@ -19,3 +19,6 @@
 - `graphics.md`: scrolling credits: average the frames along the scroll into one strip; it reads cleanly and gives the mask to repaint (`tools/credits.py`).
 - `translation.md`: every story-pass round finds new Minors in text the last one approved: apply one round, then only Critical and Important.
 - `translation.md`: `batches.py fix` refuses the whole file for one bad row: read its exit code before the re-review.
+- `translation.md`: a deduplicated script hides the story: reused lines vanish from the chapters and yes/no answers read as one exchange. Build the chapters from the script records, each use under a label saying when it plays (`tools/conversations.py`): the first pass on them found a "Yes!" answering a refusal that two earlier passes had approved.
+- `translation.md`: `qa_gate.py verdict --polish` appends without a lock: record parallel reviews one after the other, or Minors overwrite each other.
+- `graphics.md`: "the image differs from the original" passes a half-redrawn sheet: compare each label's area with the original and with the current redraw, and allow no change outside them.

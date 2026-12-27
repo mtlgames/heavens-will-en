@@ -23,6 +23,10 @@ def test_slow_ellipsis():
     assert not batches.problems(SLOW_LINE, batches.ready("You're…", SLOW_LINE), [])
     assert "slow ellipsis missing" in batches.problems(SLOW_LINE, "You're...", [])[0]
     assert "slow ellipsis added" in batches.problems(LINE, batches.ready("Scared…", LINE), [])[0]
+    assert "slow ellipsis added" in batches.problems(SLOW_LINE, batches.ready("You're…you…", SLOW_LINE), [])[0]
+    two = dict(SLOW_LINE, jp=SLOW_LINE["jp"] + "\\n僕の" + SLOW_LINE["jp"])
+    assert "slow ellipsis missing" in batches.problems(two, batches.ready("You're…me", two), [])[0]
+    assert not batches.problems(two, batches.ready("You're…me…", two), [])
 
 
 def test_limits():

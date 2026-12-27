@@ -11,7 +11,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?
 - `[0000]` is a short pause before the next character: `[0000]・[0000]・[0000]・` is a slowly typed ellipsis,
-  written `[0000].[0000].[0000].` in English (no other digits may appear outside `[0000]`).
+  written `[0000].[0000].[0000].` in English, as many times as in the Japanese. Other digits are plain text: `THX7021`.
 - In batch and fix files write that ellipsis as `…`; `batches.py` turns it into the codes and wraps the text.
 - Character voices and fixed phrasings: `docs/style-reference.md`.
 

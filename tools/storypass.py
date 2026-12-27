@@ -43,8 +43,12 @@ def review(chapter):
     parts.append(f"===== THE CHAPTER: {chapter} =====\n{(CHAPTERS / f'{chapter}.txt').read_text(encoding='utf-8')}")
     report = REPORTS / f"{chapter}.md"
     done = run("tools/skill.py", "review_agent.py", AGENT, "--out", report, input="\n\n".join(parts))
-    if done.returncode:
-        return f"{chapter}: the review failed\n{done.stdout[-500:]}{done.stderr[-500:]}"
+    return f"{chapter}: the review failed\n{done.stdout[-500:]}{done.stderr[-500:]}" if done.returncode else ""
+
+
+def record(chapter):
+    """The verdict file and the Minors of a finished review. One at a time: each appends to docs/polish.md."""
+    report = REPORTS / f"{chapter}.md"
     verdict = gate("verdict", report, VERDICTS / f"{chapter}.tsv", "--polish", "docs/polish.md")
     return f"{chapter}: {verdict.stdout.strip()} {verdict.stderr.strip()}"
 
@@ -58,10 +62,12 @@ def main(argv):
     todo = {line.split("\t")[0] for line in gate("todo", MANIFEST, VERDICTS, "--size", "1").stdout.splitlines()}
     names = [p.stem for p in sorted(CHAPTERS.glob("*.txt")) if p.stem in todo and (not argv or str(int(p.stem[:2])) in argv)]
     print("to review:", " ".join(names) or "none")
-    with ThreadPoolExecutor(6) as pool:
-        for line in pool.map(review, names):
-            print(line, flush=True)
-    return 0
+    with ThreadPoolExecutor(4) as pool:                     # the skill's limit (references/translation.md)
+        failed = 0
+        for name, failure in zip(names, pool.map(review, names)):
+            print(failure or record(name), flush=True)
+            failed |= bool(failure)
+    return int(failed)
 
 
 if __name__ == "__main__":

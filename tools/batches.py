@@ -33,10 +33,12 @@ import re
 import sys
 import itertools
 from collections import Counter
+from functools import cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import conversations  # noqa: E402
 import engfont  # noqa: E402
 import english  # noqa: E402
 import labelfont  # noqa: E402
@@ -194,18 +196,46 @@ def ready(en, entry):
 
 
 def story(synopsis):
-    """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
+    """[(chapter, [labels (str) and entries in story order])]: each `## heading` of the synopsis with a `scripts:
+    GLOB ..` line (globs from the repo root, in story order). A file of dialogue stands for its character's
+    conversations as the game plays them (tools/conversations.py): every use of a line, with its speaker there."""
     out, heading, loaded = [], None, {p.relative_to(ROOT).as_posix(): es for p, _, es in docs()}
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             heading = line[3:].strip()  # "Who is who" has no scripts line: no empty chapter to review
         elif heading and line.lower().startswith("scripts:"):
             out.append((heading, []))
-            for g in line.split(":", 1)[1].split():  # globs relative to the repo here: script/ and gfx/
+            for g in line.split(":", 1)[1].split():
                 for path in sorted(ROOT.glob(g)):
-                    out[-1][1].extend(e for e in loaded[path.relative_to(ROOT).as_posix()] if e.get("box") != "unused")
+                    if path.parent.name == "dialogue":
+                        out[-1][1].extend(dialogue(int(path.name[1:3]), loaded))
+                    else:
+                        out[-1][1].extend(e for e in loaded[path.relative_to(ROOT).as_posix()] if e.get("box") != "unused")
     return out
+
+
+def dialogue(character, loaded):
+    """Labels and entries of one character's conversations."""
+    lines = {e["id"]: e for path, es in loaded.items() if path.startswith("script/dialogue/") for e in es}
+    for scene in conversations.scenes(gametext_source()):
+        if scene.character == character:
+            yield f"# {scene.title}"
+            for part in scene.parts:
+                yield f"-- {part}" if isinstance(part, str) else dict(lines[f"d{part.line:04d}"], speaker=part.speaker)
+
+
+@cache
+def gametext_source():
+    import extract  # needs the dump; only the story chapters do
+    return extract.executable()
+
+
+def left_out(parts):
+    """Uses of a line that no chapter shows: the chapters must hold every line the scripts say, as often as they do."""
+    said = Counter((f"d{p.line:04d}", p.speaker) for s in conversations.scenes(gametext_source()) for p in s.parts
+                   if not isinstance(p, str))
+    shown = Counter((p["id"], p["speaker"]) for p in parts if not isinstance(p, str) and p.get("box") == "dialogue")
+    return [f"{i} said by {who}: {shown[i, who]} of {n} uses" for (i, who), n in said.items() if shown[i, who] != n]
 
 
 PICTURES = ("label", "movie", "caption", "credit")          # text drawn by tools/stills.py, movietext.py, credits.py
@@ -218,10 +248,10 @@ def encodable(char, box=""):
 
 
 def local_problems(entry, en):
-    """This game's own rules: the slow ellipsis stays slow (D14)."""
-    slow, had = SLOW_EN in en, bool(SLOW_JP.search(entry["jp"]))
-    return [f"slow ellipsis {'missing' if had else 'added'} (write {SLOW} where the Japanese has {SLOW}, else ...)"] \
-        if entry.get("box") == "dialogue" and slow != had else []
+    """This game's own rules: as many slow ellipses as the Japanese has (D14)."""
+    slow, had = en.count(SLOW_EN), len(SLOW_JP.findall(entry["jp"]))
+    return [f"slow ellipsis {'missing' if had > slow else 'added'}: {slow}, the Japanese has {had} (write {SLOW} where "
+            f"the Japanese has {SLOW}, else ...)"] if entry.get("box") == "dialogue" and slow != had else []
 # ---- end of ADAPTER ----
 
 
@@ -545,16 +575,22 @@ def pairs(names, out, lang2=None):
 
 
 def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
+    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order, with the labels that say
+    when a line plays (story() maps them)."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
-    for n, (name, entries) in enumerate(story(synopsis), 1):
+    placed, written, told = set(), set(), story(synopsis)
+    for n, (name, parts) in enumerate(told, 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
+        entries = [p for p in parts if not isinstance(p, str) and p.get("jp")]
+        rows = [f"{p}\n" if isinstance(p, str) else f">> {entry_key(p)} | {p.get('speaker', '')} | {p['jp']}\n   {p.get('en', '')}\n"
+                for p in parts if isinstance(p, str) or p.get("jp")]
+        path.write_text("".join(rows) + f"## END - {len(entries)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
+    if short := left_out([p for _, parts in told for p in parts]):
+        print(f"{len(short)} dialogue lines not shown as often as the game says them: {short[:8]}")
+        return 1
     lost = [k for k, e in index().items() if e.get("jp") and k not in placed and e.get("box") != "unused"]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")

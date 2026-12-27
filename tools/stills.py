@@ -157,13 +157,21 @@ def arcs(pic, rect):
 
 
 def placeholder(pic, rect):
-    """Two portraits are one drawing under two notes (仮 ロビン 真剣, 仮 ユウコ 真剣): what one note hides the other shows."""
+    """Two portraits are one drawing under two notes (仮 ロビン 真剣, 仮 ユウコ 真剣): what one note hides the other shows.
+    Only the note's own strokes change: the two pictures' palettes differ everywhere else."""
     both = [np.array(picture(original(key))) for key in ("150_0", "164_0")]
-    a = np.minimum(*both)
-    note = np.zeros(a.shape[:2], np.uint8)
-    for x, y, w, h in ((40, 93, 34, 32), (40, 145, 60, 34), (40, 125, 35, 20), (99, 123, 25, 24)):   # words both share, crossings
-        note[y:y + h, x:x + w] = white_ink(a[y:y + h, x:x + w, :3], 150)
-    a[..., :3] = cv2.inpaint(a[..., :3].copy(), note, 3, cv2.INPAINT_TELEA)
+    shown = np.minimum(*both)
+    note = np.zeros(shown.shape[:2], np.uint8)
+    for x, y, w, h, low in ((40, 93, 34, 32, 150), (40, 147, 54, 32, 150), (92, 150, 8, 29, 150),   # words both share
+                            (40, 125, 35, 20, 150), (101, 123, 23, 24, 150),                        # crossings
+                            (74, 126, 3, 12, 90), (74, 126, 6, 5, 90), (83, 127, 11, 5, 90), (78, 144, 4, 3, 90)):
+        note[y:y + h, x:x + w] |= white_ink(shown[y:y + h, x:x + w, :3], low)
+    shown[..., :3] = cv2.inpaint(shown[..., :3].copy(), note, 3, cv2.INPAINT_TELEA)
+    x, y, w, h = rect
+    a = np.array(pic)
+    strokes = np.zeros(a.shape[:2], bool)
+    strokes[y:y + h, x:x + w] = cv2.dilate(white_ink(a[y:y + h, x:x + w, :3], 110), np.ones((3, 3), np.uint8)) > 0
+    a[strokes] = shown[strokes]
     return Image.fromarray(a)
 
 
@@ -176,6 +184,27 @@ def black(pic, rect):
         t = (i + 1) / (h + 1)
         a[y + i, x:x + w] = top * (1 - t) + bottom * t
     return Image.fromarray(a.round().astype(np.uint8))
+
+
+def list_cells(key):
+    """(name, rect of its cell) for a picture with the list of 60 names."""
+    x, dx, y, dy, (w, h), _, _ = LISTS[key]
+    return [(name, (x + n % 6 * dx - w // 2, y + n // 6 * dy, w, h)) for n, name in enumerate(NAMES)]
+
+
+def regions(key):
+    """[(label id or `name WHO`, rect)]: every area redraw() changes in a picture."""
+    out = [(row["id"], row["rect"]) for row in labels() if key in row["images"]]
+    if key in LISTS:
+        out += [(f"name {name}", rect) for name, rect in list_cells(key)]
+    number = card(key)
+    return out + ([(f"name {NAMES[number - 1]}", CARD)] if number else [])
+
+
+def card(key):
+    """The character number of a status card's key, else 0."""
+    number = key.split("_")[0]
+    return int(number) if key.endswith("_0") and number.isdigit() and 1 <= int(number) <= 60 else 0
 
 
 def redraw(key, pic):
@@ -196,17 +225,15 @@ def redraw(key, pic):
             pic = write(pic, rect, row["en"], style, "center" in more)
     if key in LISTS:
         done = True
-        x, dx, y, dy, (w, h), name, points = LISTS[key]
-        for n, text in enumerate(NAMES):
-            left, top = x + n % 6 * dx - w // 2, y + n // 6 * dy
+        *_, name, points = LISTS[key]
+        for text, (left, top, w, h) in list_cells(key):
             pic = flat(pic, (left, top, w, h))
             pic = lay(pic, ink(pic.size, text, name, points, (left + w // 2, top + 12), "ms"))
-    number = key.split("_")[0]
-    if key.endswith("_0") and number.isdigit() and 1 <= int(number) <= 60:
+    if number := card(key):
         done = True
         x, y, w, h = CARD
         pic = flat(pic, CARD)
-        pic = lay(pic, ink(pic.size, NAMES[int(number) - 1], "sans", 14, (x + w // 2, y + 13), "ms"))
+        pic = lay(pic, ink(pic.size, NAMES[number - 1], "sans", 14, (x + w // 2, y + 12), "ms"))     # room for the J's tail
     return pic if done else None
 
 

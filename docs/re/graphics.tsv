@@ -1,39 +1,39 @@
-ids	verdict	what
-000_0	text	adventure.pak: L/R button help, ✕ button labels (move, talk to EO, leave floor)
-000_40500	font	small glyph set
-000_44680	font	dialogue font
-000_64800,000_6F200,000_6F500	none	message window art and arrows
-1-60	text	c_status001-060.gim: each character's name in katakana (ability line is already English)
-61-121,123-149,151-163,165-232	none	character standing pictures (ch*.gim)
-122_0	text	ch23_2.gim: placeholder caption painted over the art (仮 トシ 真剣)
-150_0	text	ch32_2.gim: placeholder caption (仮 ロビン 真剣)
-164_0	text	ch38_2.gim: placeholder caption (仮 ユウコ 真剣)
-254_0	font	cmn/font.gim, system font
-256	none	effect.pak, English only
-257_0	text	ss_ending.pak: retry/area select/start mission/title prompts, memory stick messages, save prompt, corrupted save, はい
-258_0	text	gallery.pak: (電磁気系) (高熱系); the rest of the sheet is English
-258	none	gallery.pak enemy textures
-259_0	none	mission_area_select.pak menu, English only
-259_40500	text	mission_area_select.pak status screen: ステータス レベル 攻撃 補正値 アイテムレベル ロック解除キー
-259_80A00	text	same prompts as 257_0 (also in ss_title.pak and ss_game_base.pak)
-259_C0F00	text	leave-the-floor prompt and the katakana name list (also in ss_game_base.pak)
-259_101400,259_111900	none	faces; option screen (English)
-260_0	none	Now Loading
-261_0	text	ss_title.pak title logo: ヘブンズ ウィル under HEAVEN'S WILL
-271_0	text	net_sprt.gim: おや / こ (ad-hoc host and guest marks)
-763_D1400	text	ss_game_base.pak mission results: katakana name list (headings are English)
-763	none	ss_game_base.pak menus and textures, English only
-291,322-762	none	enemy and map textures, map view shapes
-disc/ICON0.PNG	text	XMB icon: kana under the logo
-disc/PIC1.PNG	text	XMB background: kana under the logo
-disc/PIC0.PNG	text	XMB synopsis, six lines of Japanese
-cmn/ss_game_save.pak@40000	text	save data icon (PNG): kana under the logo
-movie/taito	none	Taito logo
-movie/GAE_psp	none	Global A logo
-movie/op	text	title logo with kana at the end
-movie/hw_intro	text	8 min story intro: dialogue and narration typed into boxes and captions
-movie/close01	text	ending movie, typed text boxes
-movie/close02	text	ending movie, typed text boxes
-movie/close03	text	ending movie, typed text boxes
-movie/end	text	company credit captions
-movie/finalend	text	staff credits
+ids	verdict	labels	what
+000_0	text	g0001-g0005	adventure.pak: L/R button help, ✕ button labels (move, talk to EO, leave floor)
+000_40500	font	-	small glyph set
+000_44680	font	-	dialogue font
+000_64800,000_6F200,000_6F500	none	-	message window art and arrows
+1-60	text	names	c_status001-060.gim: each character's name in katakana (ability line is already English)
+61-121,123-149,151-163,165-232	none	-	character standing pictures (ch*.gim)
+122_0	text	g0030	ch23_2.gim: placeholder caption painted over the art (仮 トシ 真剣)
+150_0	text	g0031	ch32_2.gim: placeholder caption (仮 ロビン 真剣)
+164_0	text	g0032	ch38_2.gim: placeholder caption (仮 ユウコ 真剣)
+254_0	font	-	cmn/font.gim, system font
+256	none	-	effect.pak, English only
+257_0	text	g0006-g0017	ss_ending.pak: retry/area select/start mission/title prompts, memory stick messages, save prompt, corrupted save, はい
+258_0	text	g0018-g0019	gallery.pak: (電磁気系) (高熱系); the rest of the sheet is English
+258	none	-	gallery.pak enemy textures
+259_0	none	-	mission_area_select.pak menu, English only
+259_40500	text	g0020-g0025	mission_area_select.pak status screen: ステータス レベル 攻撃 補正値 アイテムレベル ロック解除キー
+259_80A00	text	g0006-g0015,g0017	same prompts as 257_0 (also in ss_title.pak and ss_game_base.pak)
+259_C0F00	text	g0026,names	leave-the-floor prompt and the katakana name list (also in ss_game_base.pak)
+259_101400,259_111900	none	-	faces; option screen (English)
+260_0	none	-	Now Loading
+261_0	text	g0027	ss_title.pak title logo: ヘブンズ ウィル under HEAVEN'S WILL
+271_0	text	g0028-g0029	net_sprt.gim: おや / こ (ad-hoc host and guest marks)
+763_D1400	text	names	ss_game_base.pak mission results: katakana name list (headings are English)
+763	none	-	ss_game_base.pak menus and textures, English only
+291,322-762	none	-	enemy and map textures, map view shapes
+disc/ICON0.PNG	text	g0035	XMB icon: kana under the logo
+disc/PIC1.PNG	text	g0034	XMB background: kana under the logo
+disc/PIC0.PNG	text	g0033	XMB synopsis, six lines of Japanese
+cmn/ss_game_save.pak@40000	text	g0036	save data icon (PNG): kana under the logo
+movie/taito	none	-	Taito logo
+movie/GAE_psp	none	-	Global A logo
+movie/op	text	movie	title logo with kana at the end
+movie/hw_intro	text	movie	8 min story intro: dialogue and narration typed into boxes and captions
+movie/close01	text	movie	ending movie, typed text boxes
+movie/close02	text	movie	ending movie, typed text boxes
+movie/close03	text	movie	ending movie, typed text boxes
+movie/end	text	movie	company credit captions
+movie/finalend	text	movie	staff credits

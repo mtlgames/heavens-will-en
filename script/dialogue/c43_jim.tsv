@@ -1,6 +1,6 @@
 id	speaker	box	scene	max	jp	en
 d1380	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
-d1381	Jim	dialogue	meet0		あいたたっ、気分が悪い[0000]・[0000]・[0000]・[0000]	Ow, ow, ow[0000].[0000].[0000]. I feel unwell[0000].[0000].[0000].
+d1381	Jim	dialogue	meet0		あいたたっ、気分が悪い[0000]・[0000]・[0000]・[0000]	Ow, ow, ow! I feel unwell[0000].[0000].[0000].
 d1382	Jim	dialogue	meet0		これは恐れ入ります。\n私などに気を遣って頂いたようで、大丈夫です	You are most kind. It seems I have made you\nworry over the likes of me. I am quite all right.
 d1383	Ness	dialogue	meet0		そうですか	I see.
 d1384	Kokoro	dialogue	meet0		ジム、何時も通り丁寧な口調だな	Jim, you're as polite as ever.

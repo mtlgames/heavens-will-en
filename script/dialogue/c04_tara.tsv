@@ -10,7 +10,7 @@ d0109	Tara	dialogue	meet0		えっ[0000]・[0000]・[0000]・[0000]？	Huh[0000].
 d0110	Ness	dialogue	meet0		んっ、どうしたの？	Hm? What's wrong?
 d0111	Tara	dialogue	meet0		私と同じ顔[0000]・[0000]・[0000]・[0000]	The same face as mine[0000].[0000].[0000].
 d0112	Tara	dialogue	meet0		そっかクローンね	Oh, right, a clone.
-d0113	Ness	dialogue	meet0		えっ、クローン[0000]・[0000]・[0000]・[0000]？\n僕はてっきり姉妹だと思っていた	What, a clone[0000].[0000].[0000].? I was sure you two were sisters.
+d0113	Ness	dialogue	meet0		えっ、クローン[0000]・[0000]・[0000]・[0000]？\n僕はてっきり姉妹だと思っていた	What, a clone[0000].[0000].[0000].? I was sure you were sisters.
 d0114	Tara	dialogue	meet0		ここではそういう事もあるのよ	That kinda thing happens here.
 d0115	Ness/Jimmy	dialogue	meet0		そうか	I see.
 d0116	Ness	dialogue	meet0		ここがどこか知っているかい？	Do you know where we are?
@@ -25,13 +25,13 @@ d0124	Tara	dialogue	meet0		私の力はソードブルー	My power's Sword Blue.
 d0125	Tara	dialogue	meet0		あなたの剣に特殊磁力の力を付けられる、\nお願い[0000]・[0000]・[0000]・[0000]	I can give your sword a special\nmagnetic power. Please[0000].[0000].[0000].
 d0126	Ness	dialogue	meet0		分かった。\n一緒に行こう	All right. Let's go together.
 d0127	Tara/Hugh/Eliza/Rose/Erica/Gina/Robin	dialogue	meet0		ありがとう	Thank you.
-d0128	Ness	dialogue	meet0		悪いけど、それはできない	Sorry, but I can't do that.
+d0128	Ness	dialogue	meet0		悪いけど、それはできない	Sorry, but I can't take you with me.
 d0129	Tara	dialogue	meet0		そんな、\nダメなの？	Aw, no. You can't?
 d0130	Tara	dialogue	meet1		やった。\n戻ってきてくれたんだ	Yay! You came back for me!
 d0131	Ness	dialogue	meet1		分かった。\n宜しく	All right. Glad to have you.
 d0132	Tara	dialogue	meet1		こちらこそ	Same here.
 d0133	Tara	dialogue	talk0		負けないでね	Don't lose, 'kay?
-d0134	Tara	dialogue	talk1		さっすが、やるね	Whoa, you're gooood!
+d0134	Tara	dialogue	talk1		さっすが、やるね	Now that's more like it! Nice one!
 d0135	Tara	dialogue	talk2		調子いーねー	Lookin' gooood!
 d0136	Tara	dialogue	talk3		つっよいねー、君	You're sooo strong, you know that?
 d0137	Tara	dialogue	talk4		ありがと。\n私を守ってくれて	Thanks for protectin' me.

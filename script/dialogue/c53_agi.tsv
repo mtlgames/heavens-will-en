@@ -1,6 +1,6 @@
 id	speaker	box	scene	max	jp	en
 d1657	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
-d1658	Agi	dialogue	meet0		頭痛が酷いのだが[0000]・[0000]・[0000]・[0000]\nどうにかならないか？	I've got this terrible headache[0000].[0000].[0000].\nCan't you do something about it?
+d1658	Agi	dialogue	meet0		頭痛が酷いのだが[0000]・[0000]・[0000]・[0000]\nどうにかならないか？	I've got this terrible headache[0000].[0000].[0000].\nIs there anything you can do?
 d1659	Ness	dialogue	meet0		僕にはどうする事も出来ないです	There's nothing I can do for you.
 d1660	Agi	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]名前は？	I see[0000].[0000].[0000]. What's your name?
 d1661	Ness	dialogue	meet0		ネス	Ness.

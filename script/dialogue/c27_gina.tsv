@@ -35,9 +35,9 @@ d0882	Gina	dialogue	meet0		ネス、私をここから出して。\nこんな事
 d0883	Gina	dialogue	meet0		ショックウェーブレッドの能力者よ。\nお願い、私をここから出して	I have the Shock Wave Red ability.\nPlease, let me out of here.
 d0884	Ness	dialogue	meet0		僕に力を貸してくれないか？	Will you lend me your power?
 d0885	Ness	dialogue	meet0		ごめん、君を連れていけない	Sorry, but I can't take you with me.
-d0886	Gina	dialogue	meet0		[0000]・[0000]・[0000]・[0000]仕方ないわ。\nでも残酷ね	[0000].[0000].[0000].It can't be helped. But it's cruel of you.
+d0886	Gina	dialogue	meet0		[0000]・[0000]・[0000]・[0000]仕方ないわ。\nでも残酷ね	[0000].[0000].[0000].I suppose it can't be helped.\nIt's still cruel, though.
 d0887	Gina	dialogue	meet1		私を連れて行ってもらえるの？	Will you take me with you?
-d0888	Gina	dialogue	meet1		[0000]・[0000]・[0000]・[0000]仕方ないわ。\nでも残酷ね	[0000].[0000].[0000].It can't be helped. But it's cruel of you.
+d0888	Gina	dialogue	meet1		[0000]・[0000]・[0000]・[0000]仕方ないわ。\nでも残酷ね	[0000].[0000].[0000].I suppose it can't be helped.\nIt's still cruel, though.
 d0889	Gina	dialogue	talk0		無理させてごめんね	Sorry for pushing you so hard.
 d0890	Gina	dialogue	talk1		怪我してない[0000]・[0000]・[0000]・[0000]\n見てあげようか？	You're not hurt, are you[0000].[0000].[0000].?\nWant me to take a look?
 d0891	Gina	dialogue	talk2		最後まであきらめないで頑張りましょう	Let's keep going right to the end. No giving up.

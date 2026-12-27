@@ -14,7 +14,7 @@ d0983	Garrett	dialogue	meet0		あなたここを脱出しなきゃいけない�
 d0984	Garrett	dialogue	meet0		ねぇ[0000]・[0000]・[0000]・[0000]	Say[0000].[0000].[0000].
 d0985	Garrett	dialogue	meet0		あなたの隣の人。\n私のクローンね	That person next to you... That's my clone, isn't it?
 d0986	Ness	dialogue	meet0		クローン[0000]・[0000]・[0000]・[0000]	A clone[0000].[0000].[0000].
-d0987	Garrett	dialogue	meet0		気味が悪いわね。\nもう一人の自分をみるなんて	How creepy. Imagine having\nto look at another me.
+d0987	Garrett	dialogue	meet0		気味が悪いわね。\nもう一人の自分をみるなんて	How creepy. There's another me,\nlooking right back at me.
 d0988	Garrett	dialogue	meet0		こんな事して何をしたいのかしら、\nここの連中[0000]・[0000]・[0000]・[0000]	What are these people trying to do, anyway[0000].[0000].[0000].?
 d0989	Garrett	dialogue	meet0		ねぇ、あなたここを出るつもりでしょう？	Say, you're planning to get out of here, aren't you?
 d0990	Garrett	dialogue	meet0		私はＴＨＸ７０００\nギャレット	I'm THX7000, Garrett.
@@ -26,6 +26,6 @@ d0995	Garrett	dialogue	meet1		私の事が忘れられなかったのね。\nい
 d0996	Ness	dialogue	meet1		ごめん[0000]・[0000]・[0000]・[0000]連れていけない	Sorry[0000].[0000].[0000].but I can't take you with me.
 d0997	Garrett	dialogue	talk0		凄いじゃない	Well, aren't you amazing.
 d0998	Garrett	dialogue	talk1		これからも頼むわ	Keep it up for me, won't you?
-d0999	Garrett	dialogue	talk2		もうひと踏ん張りよ	Just one more push.
+d0999	Garrett	dialogue	talk2		もうひと踏ん張りよ	Come on, one more push for me!
 d1000	Garrett	dialogue	talk3		諦めちゃだめよ	Now, now, no giving up.
 d1001	Garrett	dialogue	talk4		あなた凄く強いじゃないの	My, you're awfully strong, aren't you?

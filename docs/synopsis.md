@@ -33,11 +33,16 @@ Read from the script and the story movies (transcripts: `gfx/movie/*.tsv`). `scr
 - Some EOs have clones in the building: "the same face as mine" is a clone, not a sister, unless the line says so.
 
 ## How the lines are used
-- `meet0` is the first meeting, `meet1` a second visit after a refusal. Both end in a yes/no choice: after Ness's
-  request comes the EO's answer to **yes**, then Ness's refusal, then the EO's answer to **no**. Some files list only
-  the answers: a glad short line answers yes, a hurt or angry one answers no.
-- `talk0`-`talk9` are single remarks after a floor is cleared, not a conversation.
-- Lines with another speaker's name play only when that EO (a sibling or clone) is already in the party.
+- The chapter files show each EO's conversations as the game plays them (`tools/conversations.py`): the first visit
+  (`meet0` in `script/`), the return visit after a refusal (`meet1`), then ten remarks (`talk0`-`talk9`). Each remark is
+  heard alone after a floor is cleared: they are not a conversation.
+- `# ` starts a conversation. A `-- ` label says when the lines under it play, until the next label: `always`, or
+  `only if` the player answers YES or NO to the choice, or an EO (a sibling or clone) is or is not in the party. Lines
+  under labels that exclude each other are alternatives: they never play one after the other.
+- Some EOs call Ness by name before he gives it (Daryl d0232, Erica d0736 and d0750, Noah d0915), as in the Japanese.
+  Kept (D20): not a continuity break of the translation.
+- Many lines are shared: the same id in several conversations is one text, so it must suit every use of it, and a
+  change to it changes them all. Name the speaker and the conversation when a shared line fails in one place.
 
 ## Siblings (all twins unless noted)
 Emma (elder) and Dolly; Sally (elder) and Erica; Hugh (elder) and Barry; Thomas (elder) and Mike; Jose (elder) and Noah;

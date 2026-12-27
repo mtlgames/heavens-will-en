@@ -37,6 +37,10 @@ Watch the release patch size: re-encoded video is new data in the xdelta.
 each picture (`tools/stills.py --index`). `python -X utf8 tools/stills.py [KEY..]` writes comparisons to `work/gfx/cmp`.
 The 60 names on the status cards and both name lists come from `gametext.CAST`.
 
+The `labels` column of `graphics.tsv` names what each `text` row holds: ids of `gfx/labels.tsv`, `names`, or `movie`.
+`tools/check_translated.py` compares each of these areas, in every copy in the built image, with the original and the
+current redraw, and fails on any pixel changed outside them.
+
 ## Not containing text
 Character pictures, enemy and map textures, map view shapes, effects, loading screen, and every English-only menu.
 `.x2` files are models; the `BM6` byte hits in enemy paks are not images.

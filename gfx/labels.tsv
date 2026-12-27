@@ -28,10 +28,10 @@ g0026		label	259_C0F00	144 161 238 34	prompt center	この階を脱出して\n�
 g0027		label	261_0	93 88 300 56	arcs	ヘブンズ ウィル	-
 g0028		label	271_0	1 1 63 62	mark center	おや	HOST
 g0029		label	271_0	66 1 61 62	mark center	こ	GUEST
-g0030		label	122_0	24 116 56 84	paint	仮 トシ 真剣	-
-g0031		label	150_0	20 92 88 86	placeholder	仮 ロビン 真剣	-
-g0032		label	164_0	20 92 88 86	placeholder	仮 ユウコ 真剣	-
-g0033		label	disc/PIC0.PNG	24 28 268 128	synopsis	突然暗闇の中で主人公は目を覚ます。見たことのない暗い部屋。彼は記憶を完全に失っていた。\nその中で唯一確かな事は生き抜くための闘争心と自分の身に危険が迫っている事。\n生きてその場所から脱出するために武器を手に仲間を護りつつ襲いくるモンスターを倒してゆくＳＦアクションホラー。	A young man wakes suddenly in the dark, in a\nroom he has never seen, all his memories gone.\nHe is sure of only two things: his will to fight and\nlive, and the danger closing in on him.\nTo get out alive, he must take up his weapons,\nprotect his companions and bring down the\nmonsters that attack. A sci-fi action horror.
+g0030		label	122_0	20 116 60 84	paint	仮 トシ 真剣	-
+g0031		label	150_0	40 93 86 86	placeholder	仮 ロビン 真剣	-
+g0032		label	164_0	40 93 86 86	placeholder	仮 ユウコ 真剣	-
+g0033		label	disc/PIC0.PNG	24 28 269 128	synopsis	突然暗闇の中で主人公は目を覚ます。見たことのない暗い部屋。彼は記憶を完全に失っていた。\nその中で唯一確かな事は生き抜くための闘争心と自分の身に危険が迫っている事。\n生きてその場所から脱出するために武器を手に仲間を護りつつ襲いくるモンスターを倒してゆくＳＦアクションホラー。	A young man wakes suddenly in the dark, in a\nroom he has never seen, all his memories gone.\nHe is sure of only two things: his will to fight and\nlive, and the danger closing in on him.\nTo get out alive, he must take up his weapons,\nprotect his companions and bring down the\nmonsters that attack. A sci-fi action horror.
 g0034		label	disc/PIC1.PNG	243 58 186 36	black	ヘブンズ ウィル	-
 g0035		label	disc/ICON0.PNG	20 42 106 17	black	ヘブンズ ウィル	-
 g0036		label	cmn/ss_game_save.pak@40000	20 42 106 17	black	ヘブンズ ウィル	-

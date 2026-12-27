@@ -104,6 +104,7 @@ class Box:
         self.inside = slice(y + SKIN, y + h - SKIN), slice(x + SKIN, x + w - SKIN)
         self.empty = None
         self.typed = {}                         # frame -> how much of the line is typed, 0..1
+        self.early = 0                          # before this frame the line shows even where the Japanese does not
         self.previous, self.over = None, False
         fitted = set_box(row["en"], w, h)
         if not fitted:
@@ -125,7 +126,8 @@ class Box:
         self.empty = cv2.GaussianBlur(self.empty, (0, 0), 1.2).astype(np.float32).clip(40)
 
     def pace(self, reached):
-        """How much of the line is typed at each frame: with the Japanese, but whole READ frames before the box goes."""
+        """How much of the line is typed at each frame it is on screen: with the Japanese, but whole READ frames before
+        the box goes. If the Japanese starts too late for that, the line is there from the box's first frame."""
         frames, farthest, far = sorted(reached), 0, {}
         for f in frames:
             if reached[f] <= farthest + 40 or f < self.last - 6:       # else a flash when the next box opens
@@ -134,8 +136,10 @@ class Box:
         started = next((f for f in frames if far[f]), None)
         if started is None:
             return {}
-        whole = next(f for f in frames if far[f] == farthest)
-        whole = min(whole, max(self.last - READ, started + (whole - started) // 2))
+        if self.last - READ < started:
+            self.early = self.last + 1          # not `started`: noise in an empty box can pass for its first letter
+            return dict.fromkeys(frames, 1)
+        whole = min(next(f for f in frames if far[f] == farthest), self.last - READ)
         end = max(v for f, v in far.items() if f <= whole)
         return {f: min(v / end, 1) for f, v in far.items() if v}
 
@@ -374,7 +378,7 @@ class Painter:
         light, ink = box.ink(np.where(seen[..., None], area, box.empty.astype(np.uint8)))
         strong = np.percentile(ink[ink > 0.3], 90) if (ink > 0.3).sum() > 8 else 0.0
         strength = min(strong / 0.8, 1)
-        if strength > 0.85:
+        if strength > 0.85 or f < box.early:
             strength = 1
         near = cv2.dilate((ink > 0.10).astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
         clean = np.where((near & seen)[..., None], box.empty * light[..., None], area.astype(np.float32))
@@ -382,6 +386,12 @@ class Painter:
         letters = np.where(seen, letters, 0)[..., None] * strength
         area[:] = (clean * (1 - letters) + INK * light[..., None] * letters).round().clip(0, 255).astype(np.uint8)
         return True
+
+
+def hold(box):
+    """[frames a box is on screen, frames its whole English line is], up to the end of its track."""
+    shown = [f for f in box.typed if f <= box.last]
+    return [len(shown), sum(box.typed[f] == 1 for f in shown)]
 
 
 def key(name):
@@ -414,11 +424,14 @@ def make(name, jobs=6):
     made_from = key(name)                       # now, not at the end: the text may change while this runs
     if stamp.exists() and out.exists() and stamp.read_text() == made_from:
         return f"{name}: up to date"
-    new, worst = movie.rebuild(old, painter(name).edit, jobs)
+    artist = painter(name)
+    new, worst = movie.rebuild(old, artist.edit, jobs)
     bad = movie.problems(old, new)
     if bad:
         raise ValueError(f"{name}: {bad}")
     OUT.mkdir(parents=True, exist_ok=True)
+    if name in STORY:                           # tests/test_movies.py checks how long each line can be read
+        (OUT / f"{name}.json").write_text(json.dumps({b.row["id"]: hold(b) for b in artist.boxes}), encoding="utf-8")
     out.write_bytes(new)
     stamp.write_text(made_from)
     return f"{name}: written, worst crf {worst}"

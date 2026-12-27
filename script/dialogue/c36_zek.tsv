@@ -1,7 +1,7 @@
 id	speaker	box	scene	max	jp	en
 d1158	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
 d1159	Zek	dialogue	meet0		君[0000]・[0000]・[0000]・[0000]誰[0000]・[0000]・[0000]・[0000]？\n僕を殺しにきたのか[0000]・[0000]・[0000]・[0000]	Who[0000].[0000].[0000].are you[0000].[0000].[0000].? Did you come to kill me[0000].[0000].[0000].?
-d1160	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]違うよ、\n僕は君たちの力を貸してほしいだけなんだ	No[0000].[0000].[0000].I didn't. I'm Ness.\nI just want you all to lend me your power.
+d1160	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]違うよ、\n僕は君たちの力を貸してほしいだけなんだ	No[0000].[0000].[0000].I didn't. I just want you all\nto lend me your power.
 d1161	Zek	dialogue	meet0		そうか、僕はＴＨＸ１７２０\nゼク	I see. I'm THX1720, Zek.
 d1162	Zek	dialogue	meet0		ネスはここで何を？	What are you doing here, Ness?
 d1163	Ness	dialogue	meet0		僕は気づくと\nここに連れてこられていたんだ	When I came to, I'd already been brought here.
@@ -9,7 +9,7 @@ d1164	Ness	dialogue	meet0		そしてバタフライという男に戦う事を\n
 d1165	Ness	dialogue	meet0		僕の命と君たちの命のために[0000]・[0000]・[0000]・[0000]	For my life, and for all of yours[0000].[0000].[0000].
 d1166	Zek	dialogue	meet0		僕らもみんな殺すつもりなのか[0000]・[0000]・[0000]・[0000]	So he means to kill all of us, too[0000].[0000].[0000].
 d1167	Ness	dialogue	meet0		うん、間違いない	Yeah, no doubt about it.
-d1168	Ness	dialogue	meet0		部屋の外に放たれている化け物は\n間違いなく僕らをみな殺しにするつもりだよ	Those monsters they let loose outside are out\nto slaughter us all. There's no doubt about it.
+d1168	Ness	dialogue	meet0		部屋の外に放たれている化け物は\n間違いなく僕らをみな殺しにするつもりだよ	Those monsters they let loose outside\nare definitely out to slaughter us all.
 d1169	Zek	dialogue	meet0		何てことだ	How awful.
 d1170	Zek	dialogue	meet0		僕らをこんな目にあわせておいて\nみんな殺してしまうなんて	They put us through all this, and now\nthey're just going to kill everyone.
 d1171	Zek	dialogue	meet0		ネス、君に力を貸したい。\n僕をここから出してくれ	Ness, I want to lend you my power.\nPlease let me out of here.
