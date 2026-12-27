@@ -34,7 +34,10 @@ marked guess.
 
 ## String viewer
 `warp.py view IDS` overwrites script record 0 with one `say` command per wanted line (the command copied from the
-game's own scripts, so the speaker is kept), runs it in mission 1 and shoots each box.
+game's own scripts, so the speaker is kept), runs it in mission 1 and shoots each box. It sets the balloon's typed
+count instead of waiting for the typing. An English line is then read back: `boxread.py` draws it again from the glyph
+sheet and wants every solid pixel white in the shot. `view all` takes about 3 minutes and fails on any miss.
+`torture.py` does the same for the font's worst cases, and lets one line type by itself.
 
 ## Saves
 The game's own saves are used (`save_done`, `load_list` save and then list them). There is no save editor: every

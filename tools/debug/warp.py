@@ -19,6 +19,7 @@ A scene is a row of scenes.tsv: name, steps, proof. Steps (space separated), run
     sub:N                mission sub-state (3 pause menu, 4 results)
     script:N             run record N of the script list (0x1FFD30) as a conversation
     until:ADDR=V         tap circle until the byte at ADDR is V (at most 150 taps)
+    prompt:N             the next EO choice shows prompt N (0-3) of the pointer table
     poke:ADDR:HEX        write bytes
     file:A:B             data.dat entry A loads entry B's bytes
 Proof (space separated, all must hold): mode=N, sub=N, ADDR=V (a byte), nonblank is always checked.
@@ -32,13 +33,19 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent))
+import boxread  # noqa: E402
 from game import MODE, ROOT, Game, psp  # noqa: E402
 
 SCENES = Path(__file__).resolve().parent / "scenes.tsv"
 ROM = ROOT / "build/heavens-will_en.iso"
 MISSION, TIMER, SUB, SCRIPT_INDEX = 0x8A78DC4, 0x8A78DBC, 0x8A78DC8, 0x8A81188
+PROMPTS = 0x89D62E8                     # four pointers to the EO choice's prompts
+BALLOON = 0x8A81190                     # byte: the balloon that talks, 0 upper, 1 lower
+BALLOONS, SLOT_SIZE = 0x8A81234, 0x205  # per balloon: byte open, byte done, the text, at +0x202 bytes typed so far
+TYPED = BALLOONS + 0x202
 SCRIPT_LIST, DELTA = 0x1FFD30, 0x8803FAC
 ELF = ROOT / "work/iso/PSP_GAME/SYSDIR/BOOT.BIN"
+LINES, CHUNK = 1895, 160                # dialogue lines; the viewer runs more than CHUNK of them in parallel parts
 
 
 def scenes():
@@ -85,6 +92,8 @@ def run_step(g, step):
                 return
             g.tap("circle", 30)
         raise RuntimeError(f"{step}: never happened")
+    elif name == "prompt":
+        g.poke(PROMPTS, g.mem(PROMPTS + 4 * int(args[0]), 4))
     elif name == "poke":
         g.poke(int(args[0], 16), bytes.fromhex(args[1]))
     elif name == "file":
@@ -132,26 +141,25 @@ def parse_ids(text, count):
     return ids
 
 
-def view(ids_text, rom, out):
-    """Overwrite the first script with one `say` per wanted id, run it during mission 1 and shoot every box."""
+def view(ids, rom, out):
+    """Overwrite the first script with one `say` per wanted id, run it during mission 1 and shoot every box. An
+    English line is also read back from its shot (boxread.py). Returns how many were not drawn as they should be."""
     elf = ELF.read_bytes()
     table = 0x1E9318
-    count = 1895
     records = [struct.unpack_from("<I", elf, SCRIPT_LIST + i * 20)[0] - DELTA for i in range(730)]
     say = {}
     for at in range(min(records), SCRIPT_LIST, 12):
         if elf[at] == 9:
             say.setdefault(struct.unpack_from("<h", elf, at + 2)[0], elf[at:at + 12])
-    assert len(say) == count, len(say)
-    ids = parse_ids(ids_text, count)
+    assert len(say) == LINES, len(say)
     first = min(records)                        # script 0: two portrait commands, the lines, an end command
     end = next(at for at in range(first, SCRIPT_LIST, 12) if elf[at] == 6)
     script = elf[first:first + 24] + b"".join(say[i] for i in ids) + elf[end:end + 12]
     assert first + len(script) <= SCRIPT_LIST
     shots = out / "view"
     shots.mkdir(parents=True, exist_ok=True)
-    g = Game(rom, out / "runs" / "view")
-    log = (shots / "view.log").open("w", encoding="utf-8")
+    g = Game(rom, out / "runs" / f"view{ids[0]:04d}")
+    log, bad = (shots / f"view{ids[0]:04d}.log").open("w", encoding="utf-8"), 0
     try:
         for step in scenes()["mission"][0]:
             run_step(g, step)
@@ -165,14 +173,27 @@ def view(ids_text, rom, out):
                 g.tap("circle", 20)
             if g.u32(SCRIPT_INDEX) != want:
                 raise RuntimeError(f"id {i}: the script is at command {g.u32(SCRIPT_INDEX)}, not {want}")
-            ptr = g.u32(table + DELTA + i * 4)
-            text = g.mem(ptr, 160).split(b"\0")[0].decode("cp932", "replace")
-            g.step(60 + 5 * len(text))          # typed out, the slow 0000 pauses included
-            g.shot(f"id{i:04d}.png")
-            Path(g.out, f"id{i:04d}.png").replace(shots / f"id{i:04d}.png")
-            log.write(f"{i}\t{text!r}\n")
+            raw = g.mem(g.u32(table + DELTA + i * 4), 256).split(b"\0")[0]
+            for _ in range(30):                 # until a balloon has opened and holds this line
+                g.step(6)
+                slot = g.u8(BALLOON)
+                if g.mem(BALLOONS + SLOT_SIZE * slot, len(raw) + 3)[2:] == raw + b"\0":
+                    break
+            else:
+                raise RuntimeError(f"id {i}: no balloon holds it")
+            g.poke(TYPED + SLOT_SIZE * slot, [len(raw)])
+            g.step(12)
+            shot = shots / f"id{i:04d}.png"
+            g.shot(shot.name)
+            Path(g.out, shot.name).replace(shot)
+            english = all(b < 0x80 for b in raw)
+            if english:
+                got = boxread.share(shot, raw, boxread.BALLOONS[slot])
+                bad += got < 0.99
+            log.write(f"{i}\t{slot}\t{f'{got:.3f}' if english else 'jp'}\t{raw.decode('cp932', 'replace')!r}\n")
             g.tap("circle", 10)
-        print(f"view: {len(ids)} lines in {shots}")
+        print(f"view: {len(ids)} lines in {shots}, {bad} not drawn as the glyph sheet says")
+        return bad
     finally:
         log.close()
         g.close()
@@ -193,8 +214,23 @@ def main():
         print("\n".join(table))
         return
     if a.what[0] == "view":
-        view(a.what[1], rom, out)
-        return
+        ids = parse_ids(a.what[1], LINES)
+        if len(ids) <= CHUNK:
+            sys.exit(1 if view(ids, rom, out) else 0)
+        parts = [ids[i:i + CHUNK] for i in range(0, len(ids), CHUNK)]
+
+        def part(chunk):
+            cmd = [sys.executable, "-X", "utf8", __file__, "view", ",".join(map(str, chunk)), "--rom", str(rom),
+                   "--out", str(out)]
+            r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", timeout=900)
+            return r.returncode, (r.stdout + r.stderr).strip().splitlines()[-1]
+
+        with ThreadPoolExecutor(a.jobs) as pool:
+            results = list(pool.map(part, parts))
+        print("\n".join(line for code, line in results if code))
+        failed = sum(bool(code) for code, _ in results)
+        print(f"view: {len(ids)} lines, {failed} of {len(parts)} parts failed")
+        sys.exit(1 if failed else 0)
     if a.what == ["regen"]:
         # one process per scene: a hung or crashed emulator fails only its own row
         def one(name):

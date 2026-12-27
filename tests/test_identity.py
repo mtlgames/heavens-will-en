@@ -41,7 +41,7 @@ def test_repacked_data_dat_is_byte_identical():
 def test_the_build_with_no_edits_is_the_dump():
     out = build.IDENTITY_OUT.with_name("test.iso")
     try:
-        build.build(out, {})
+        build.build(out)
         assert filecmp.cmp(out, build.ISO, shallow=False)
     finally:
         out.unlink(missing_ok=True)

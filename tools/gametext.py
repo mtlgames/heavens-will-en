@@ -7,8 +7,10 @@ Offsets are file offsets in BOOT.BIN (docs/re/text.md). Script text is one line 
 """
 import re
 import struct
+from pathlib import Path
 
-DELTA = 0x8803FAC                       # RAM address - file offset
+SCRIPT = Path(__file__).resolve().parents[1] / "script"
+DELTA= 0x8803FAC                       # RAM address - file offset
 
 # dialogue: a table of RAM pointers, one per line, into a block of NUL-terminated, 4-aligned strings
 LINES = 1895
@@ -163,6 +165,23 @@ def encode(text, commands=False):
         at = m.end()
     out += plain(text[at:])
     return bytes(out)
+
+
+def read_tsv(path):
+    lines = path.read_text(encoding="utf-8").split("\n")
+    head = lines[0].split("\t")
+    rows = []
+    for line in filter(None, lines[1:]):
+        cells = line.split("\t")
+        if len(cells) != len(head):
+            raise ValueError(f"{path.name}: {len(cells)} columns, expected {len(head)}: {line!r}")
+        rows.append(dict(zip(head, cells)))
+    return rows
+
+
+def read_script(folder=SCRIPT):
+    """{file name relative to script/: [row]}."""
+    return {p.relative_to(folder).as_posix(): read_tsv(p) for p in sorted(folder.rglob("*.tsv"))}
 
 
 def string(elf, at):

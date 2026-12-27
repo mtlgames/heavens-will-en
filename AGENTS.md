@@ -11,6 +11,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Recon:    `python -X utf8 tools/check_recon.py` (phase 1; needs `gim.py scan work/dat --out work/gim`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/heavens-will_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on NEW GAME / LOAD GAME)
 - Warp:     `python -X utf8 tools/debug/warp.py list|SCENE...|regen|view IDS` (docs/re/debug.md); never ask the user to play to a scene
+- Boxes:    `python -X utf8 tools/check_boxes.py` (every English line against its box in pixels; `--game`: marker build, all lines read back from the screen); one line's text: `build.py --qa d0001=text`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (not built yet, phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
@@ -24,7 +25,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester, graphics) shipped by the plugin as `translate-retro-game:<type>` (Claude Code), `.codex/agents/` (Codex) or `.opencode/agents/` (opencode), never general-purpose.
 - The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
-- ASCII digits inside dialogue strings are inline commands, not text (`docs/re/text.md`): an English number needs full-width or remapped digits.
+- English text is one byte per character from `tools/engfont.py`; write plain text (digits too) in `script/`, `\n` where a line breaks, `[0000]` before each dot of a slow ellipsis. At most 3 lines of 346 px and 250 bytes (`docs/boxes.tsv`).
 - BOOT.BIN on the disc is the plain executable; the game boots the encrypted EBOOT.BIN, so patches go there, re-signed.
 
 ## Status

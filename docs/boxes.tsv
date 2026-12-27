@@ -1,0 +1,7 @@
+# group	wrap	line_max	shot	note
+# Every box the game draws text in, measured with the marker build and tools/debug/torture.py (2026-12-27).
+# px rows: the width is in pixels, checked by tools/check_boxes.py from english.LIMITS, which must match the notes.
+dialogue	px	346	work/qa/shots/box_dialogue.png	3 lines of 346 px. Three screens show each line: the upper balloon (text from x 80, inner edge 441), the lower one (x 63, edge 424; both leave 361 px, less the page cursor after the last letter) and the log opened with triangle (x 84, wider). The balloon is 2 lines tall, 3 when the text has 3
+prompt	px	264	work/qa/shots/box_prompt.png	2 lines of 264 px: the panel is x 100-380, the text starts at 108 (moved 8 px right), YES / NO stand below
+save_title	none	38	work/qa/shots/box_save.png	the PSP's own save screen, from x 175; 40 letters end at x 432 of 480. Proportional system font, so capitals are wider
+save_detail	stored	38	work/qa/shots/box_save.png	the PSP's own save screen, 3 lines; the numbers are filled in by the game

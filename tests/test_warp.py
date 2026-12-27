@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools/debug"))
 import warp  # noqa: E402
 
-WORDS = {"boot", "wait", "stick", "mode", "mission", "timer", "sub", "script", "until", "poke", "file"}
+WORDS = {"boot", "wait", "stick", "mode", "mission", "timer", "sub", "script", "until", "prompt", "poke", "file"}
 
 
 def test_scene_list():

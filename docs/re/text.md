@@ -10,16 +10,30 @@ The two kana-run hits in data files (`cmn/ss_game_save.pak`, `map100/map02_02.gi
   at 0x1EB0B4 points to 0x1E9314.
 - Every string is referenced, so strings can move.
 - **Limits in the original:** 1 to 3 lines per box (1,151 / 700 / 44 strings), longest line 23 full-width characters
-  without the digit commands. The box's real width is not measured yet (phase 5).
+  without the digit commands. The English limits are in `docs/boxes.tsv`.
 
-## Inline commands (verified from the disassembly, not yet watched in game)
+## English text (verified: `tests/test_engine.py`, `tools/check_boxes.py --game`)
+- One byte per character (`tools/engfont.py`): ASCII, except the digits, which are 0x10-0x19 because 0x30-0x39 start an
+  inline command. Punctuation and accents use the free codes under 0x20. `script/` holds plain text; the build encodes.
+- The byte is the cell number: 128 cells of 16 px, drawn from Noto Sans (`gfx/font/`, `tools/makefont.py`) into rows
+  28-31 of the dialogue font image, which were empty, and over the whole small font image.
+- `asm/dialogue_loop.s` and `asm/prompt_loop.s` replace the character loops of the two draw functions, in place. Each
+  byte advances by its own width (128-byte tables in the new block). Untranslated Shift-JIS lines still draw as before;
+  the prompt loop draws English only, so a prompt with no English shows its marker.
+- Lines break only at `\n`: the script must hold the breaks. The Japanese wrap at 21 characters does not apply.
+- **250 bytes a string at most** (pause commands included): the game counts typed bytes in one byte and copies to
+  256-byte stack buffers (0x88A4124, 0x88A564C). A longer string would never finish typing.
+- Typing adds two bytes a frame, so English types two letters at a time, as fast as the Japanese in bytes. A pause at
+  an odd place still works (torture line d0000).
+
+## Inline commands (verified from the disassembly; the pause was watched in game)
 - Four ASCII digits are an index into an 8-byte command table at 0x1EB0B8 (`u16 type, u16 arg, u16 value, u16 0`).
   The drawing code (0xA1898) strips the digits; type 0 records style the following characters (position, arg, value
-  go to the draw call).
-- The only index the dialogue uses is `0000`: type 1, argument 10 (guess: a 10-frame pause, read by the typing code at
-  0x88A5938 / 0x88A4294). It appears as `0000・0000・0000・0000・`, a slowly typed ellipsis.
-- So an English line writes its slow ellipsis as `0000` before each dot, and must not use ASCII digits as text
-  (they would be read as a command).
+  go to the draw call). The table has one entry, so no text has a style; the English draw loop dropped them.
+- The only index the dialogue uses is `0000`: type 1, argument 10: the typing code (0x88A3E64) waits 10 steps before
+  the next character. It appears as `0000・0000・0000・0000・`, a slowly typed ellipsis.
+- So an English line writes its slow ellipsis in `script/` as `[0000]` before each dot. Digits are safe to write: the
+  encoder gives them their own codes.
 
 ## Scripts (verified: the test above; command meanings beyond 9 are guesses)
 - Script list: 730 records of 20 bytes from 0x1FFD30: `u32 script pointer, u16 0, u16 flag, u16 character number,
@@ -37,13 +51,17 @@ The two kana-run hits in data files (`cmn/ss_game_save.pak`, `map100/map02_02.gi
 
 ## Drawing
 - 0x88A5FBC draws a string: a0 = text, a1 = charset string, a2 = -1 or a line number, then position and colour. The
-  position of a character in the charset string is its cell in the font image (guess from the call and the matching
-  order; confirm by swapping two charset characters and booting).
+  position of a character in the charset string is its cell in the font image (verified: the replaced loop keeps
+  that rule and the Japanese lines still draw right).
 - Charset strings: dialogue 0x20364C (878 characters, used by code at 0xA0340 and 0xA19EC); a small set 0xAFB7C
   (`？３ＥＯいえか...`, code 0xA0754); system font 0xB0944.
 - Font images: dialogue = the GIM at 0x44680 in `adventure.pak`, 32 cells of 16 px per row, about 28 of 32 rows used;
-  small set = the GIM at 0x40500 there; system = `data/cmn/font.gim`. All are full-width cells, so English needs a
-  variable-width patch or half-width cells (phase 5).
+  small set = the GIM at 0x40500 there; system = `data/cmn/font.gim`. All are full-width cells.
+- Where dialogue is drawn: 0x88A4124 the two balloons, upper text at (80, 96), lower at (63, 194), lines 18 px apart;
+  the balloon is 46 px tall, 64 when the text typed so far holds two `\n`. 0x88A564C the conversation log (triangle
+  during a talk, L/R to page), text at (84, 199). 0x88A5C7C the four prompts, lines 32 px apart.
+- One balloon is 0x205 bytes from 0x8A81234: open, done, the text, +0x202 bytes typed. 0x8A81190 = the one talking.
+- 0x8834D8C draws a sprite; a frame takes at most 1,200. Two full balloons are about 300.
 
 ## Other strings in the executable
 - Four in-game prompts in the dialogue font, 0x1D228C-0x1D231C (`このＥＯを戦闘に連れて行きますか？` and three
@@ -64,13 +82,17 @@ The two kana-run hits in data files (`cmn/ss_game_save.pak`, `map100/map02_02.gi
   no other string holds kana or is made only of the three charsets' glyphs, except the listed non-text
   (`gametext.NOT_TEXT`). No kana runs built as instruction immediates (one scan of `li` values, 2026-12-27).
 - Outside the executable nothing is text: no prose in `data.dat` (checked), no Japanese in the other disc files.
-- **Punctuation table** 0x1D2250-0x1D2270 (`（「。、）」？！` and the full-width space, one string each), used by the
-  drawing code at 0xA1DC4-0xA1EE0 and 0xA2150-0xA21A8. Guess: pauses or line-break rules while typing. Phase 5 has to
-  read it before choosing the English punctuation codes.
+- **Punctuation table** 0x1D2250-0x1D2270 (`（「。、）」？！` and the full-width space, one string each): line-break
+  rules of the two draw loops (`、` and `。` may hang past the last column; read from the disassembly). The English
+  loops don't use it.
 
 ## Space
 - The dialogue block is 69,552 bytes and Japanese fills it. English will not fit in place; the pointer table lets
   strings move anywhere in the loaded segment.
-- No zero run in `.data` is a safe home (the long ones sit inside tables at 0xDBF79-0x1D0855; unverified whether they
-  are used). Plan: grow the executable's one segment past its memory size (0x27E700) and put the new text there, then
-  re-sign. Phase 5 proves it boots.
+- **The executable's one segment is grown** past its memory size (0x27E700): the `.bss` becomes zeros in the file and a
+  new block follows at RAM 0x8A82700 with the width tables and every English string (`tools/engine.py`; verified: the
+  marker build's 289 KB block boots and every line shows).
+- The game's heap is a fixed 19,000 KB (`0x89D6118`), so about 3 MB stay free after it; the build refuses a block over
+  2 MB.
+- The old dialogue block is wiped as its lines get English. The save strings are loaded by `lui` + `addiu` pairs, which
+  the build repoints; they are ASCII, drawn by the PSP's own save screen.

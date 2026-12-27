@@ -70,21 +70,8 @@ def system_rows(elf):
              "jp": gametext.decode(gametext.string(elf, at)), "en": ""} for at, box in sorted(boxes.items())]
 
 
-def read_tsv(path):
-    lines = path.read_text(encoding="utf-8").split("\n")
-    head = lines[0].split("\t")
-    rows = []
-    for line in filter(None, lines[1:]):
-        cells = line.split("\t")
-        if len(cells) != len(head):
-            raise ValueError(f"{path.name}: {len(cells)} columns, expected {len(head)}: {line!r}")
-        rows.append(dict(zip(head, cells)))
-    return rows
-
-
 def read_script():
-    """{file name relative to script/: [row]}."""
-    return {p.relative_to(SCRIPT).as_posix(): read_tsv(p) for p in sorted(SCRIPT.rglob("*.tsv"))}
+    return gametext.read_script(SCRIPT)
 
 
 def extracted(elf):

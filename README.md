@@ -25,6 +25,7 @@ helps most.
 | `script/` | Every text block: original Japanese and English (added once the text is extracted). |
 | `glossary.md` | Binding names, terms and style rules. |
 | `tools/` | Python build chain: extract, insert, lint, release. |
+| `asm/`, `gfx/font/` | The English text code and glyphs (Noto Sans, SIL OFL 1.1). |
 | `tests/` | pytest suite (disc-dependent tests skip when the disc is absent). |
 | `docs/re/` | Reverse-engineering notes. |
 | `docs/decisions.md`, `docs/status.md`, `docs/status.json` | Rulings with their reasons; current progress and open bugs; each phase's check and whether it passed. |
@@ -39,6 +40,7 @@ Needs Python 3.12+ and your own dump of the Japanese game.
 ```sh
 git clone https://github.com/mtlgames/heavens-will-en
 cd heavens-will-en
+pip install pillow keystone-engine capstone pyeboot pytest
 # copy your dump to: rom/Heavens Will.iso
 #   (484,212,736 bytes, SHA-1 3f795b4cbedf1e376a1083299e389d534897ea5c; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/heavens-will_en.iso

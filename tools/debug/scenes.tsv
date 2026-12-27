@@ -37,8 +37,9 @@ pause_return_title	boot mission:1 mode:4 wait:420 sub:3 wait:100 down:40 down:40
 game_over	boot mission:1 mode:4 wait:420 timer:60 wait:300	mode=5 8a78dbc=0
 mission_results	boot mission:1 mode:4 wait:420 sub:4 wait:300	sub=4
 encounter	boot mission:1 mode:4 wait:420 script:0 wait:200	mode=5 8a8115d=1
+conversation_log	boot mission:1 mode:4 wait:420 script:0 wait:300 circle:300 triangle:120	mode=5 8a81652=1
 eo_prompt	boot mission:1 mode:4 wait:420 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
-eo_prompt_full	boot mission:1 mode:4 wait:420 poke:89d62e8:5c629d08 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
-eo_prompt_give_up	boot mission:1 mode:4 wait:420 poke:89d62e8:a0629d08 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
-eo_prompt_confirm	boot mission:1 mode:4 wait:420 poke:89d62e8:c8629d08 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
+eo_prompt_full	boot mission:1 mode:4 wait:420 prompt:1 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
+eo_prompt_give_up	boot mission:1 mode:4 wait:420 prompt:2 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
+eo_prompt_confirm	boot mission:1 mode:4 wait:420 prompt:3 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
 eo_joined_tutorial	boot mission:1 mode:4 wait:420 script:0 until:8a81154=1 wait:60 left:40 circle:90 until:8a8115d=0 wait:200	mode=5 8a8115d=0
