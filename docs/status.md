@@ -2,9 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, not started (0 setup, 1 recon, 2 debug tool, 3 identity build, 4 extract, 5 engine,
-  6 translate and 7 insert are done). `build/heavens-will_en.iso` has all the English: script, prompts, pictures and
-  movies.
+- **Phase:** 9. Release, not started (0 setup, 1 recon, 2 debug tool, 3 identity build, 4 extract, 5 engine,
+  6 translate, 7 insert and 8 QA are done). `build/heavens-will_en.iso` has all the English: script, prompts, pictures
+  and movies.
 - **Done:**
   - Setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build, extract, English text engine and width
     gate (`docs/re/text.md`, `docs/boxes.tsv`).
@@ -24,12 +24,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     executable, looks for other readers of replaced strings, checks the fonts and each container's untouched bytes;
     `engine.patch` refuses a branch into a replaced loop; a cached movie carries a digest; `jp_left.py` and
     `check_boxes.py` run inside `check_insert.py`.
-- **Next (phase 8):** write the QA routes and contact sheets for `work/qa/manifest.tsv` (`references/emulator-qa.md`).
-- **For phase 8:**
-  - All seven English movies start and play in the emulator (`warp.py movie_op ...`, one shot each, up to 40 s in). Not
-    checked in the game yet: their later parts, how each one ends, and the sound (its packets are unchanged).
-  - Graphics rows with no scene yet: the leave-the-floor prompt (needs an unlocked exit), the screen that draws the 60
-    `c_status` cards, and four tutorial popups beyond the one in `eo_joined_tutorial`.
+  - Phase 8: the final build was toured whole and laid beside the original (`tools/tour.py`): all 1,895 lines in their
+    balloons, 76 scenes with every menu, message box, hint, name and swap card, the stress cases, and all seven story
+    and credit movies played to their end where the game plays them, up to the save after each ending. codex passed
+    every sheet (`docs/visual-qa-brief.md`); `tools/check_qa.py` is the gate. Fixed on the way: cut and doubled memory
+    stick messages, button hints that sat too high, an off-centre heading, movie boxes that ate the border of the next
+    one, ellipses with no space after them (D24).
+- **Next (phase 9):** `tools/release.py` from the skill's `assets/release.py`, README, the 4 page shots, the agent
+  playtest. A change to the text, a picture or a movie needs `tools/build.py`, the three parts of `tools/tour.py`, then
+  verdicts for the changed sheets (AGENTS.md, Tour and QA gate).
+- **Not checked by the tour:** the sound of the movies was not listened to (its packets are the original's, byte for
+  byte), and `net_sprt.gim`'s two marks were never seen in the game (`docs/re/graphics_shown.tsv`).
 - **Not tested on a real PSP:** the grown executable and the re-encoded movies run in PPSSPP only.
 - **Open bugs:** none.
 - **Waiting on the user:**

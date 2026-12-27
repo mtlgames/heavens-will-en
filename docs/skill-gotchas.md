@@ -29,3 +29,5 @@
 - `emulator-qa.md`: to QA a movie in the emulator, match a thumbnail of each shot against the decoded movie: it gives the frame on the screen, so a text is shot just before it closes and drift or a skip shows as a number.
 - `graphics.md`: a message can be put together from pieces of a sheet (fixed top part + a shared bottom part): list the sprites the code draws (`tools/sprites.py`) before redrawing, or lines come out cut or doubled.
 - `emulator-qa.md`: `textcover.py` needs no text hook when the string viewer proves each line by reading it back from the shot: write its `TEXT <address>` lines from the viewer.
+- `emulator-qa.md`: one visual-QA pass flagged 1 of some 80 sheets with the same spacing flaw: after each finding, search the whole script or picture set for it.
+- `emulator-qa.md`: a preview script that calls a "make if stale" helper starts a long encode unseen; check for leftover processes before starting the real one.
