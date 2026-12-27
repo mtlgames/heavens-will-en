@@ -39,7 +39,8 @@ Not a bug, `ok`:
 - rows named `movie_...` are shot in the middle of a movie: the English there is still being typed and can stop after any
   letter (the same line is judged whole on a `movies/` sheet);
 - kana under the HEAVEN'S WILL logo are removed in English on purpose; notes painted on a portrait too;
-- "Toby" is called "Beat" in his own introduction, as in the original; the mark "™" is wanted;
+- "Toby" on the cards, the status screen and the results stands where the original's lists read ビート and its card トビー
+  (D18); only his own introduction calls him "Beat", as in the original; the mark "™" is wanted;
 - text the original already has in English, with its own spelling and style ("MISSION SELECT", "CLEAR RANK",
   "information", "SAVE / LOAD", "Now Loading"), and the PSP's own save and load screens (Back, Enter, Save completed,
   NEW DATA), except the save's title and details, which are ours;
