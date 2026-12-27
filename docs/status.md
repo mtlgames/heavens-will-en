@@ -2,9 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, not started (0 setup, 1 recon, 2 debug tool, 3 identity build, 4 extract, 5 engine,
-  6 translate, 7 insert and 8 QA are done). `build/heavens-will_en.iso` has all the English: script, prompts, pictures
-  and movies.
+- **Phase:** 9. Release, done (all phases 0-9 pass). `release/HeavensWill_EN_v1.0.zip` (patch + README) is built and
+  verified, not published. `build/heavens-will_en.iso` is the patched image it makes.
 - **Done:**
   - Setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build, extract, English text engine and width
     gate (`docs/re/text.md`, `docs/boxes.tsv`).
@@ -30,14 +29,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
     every sheet (`docs/visual-qa-brief.md`); `tools/check_qa.py` is the gate. Fixed on the way: cut and doubled memory
     stick messages, button hints that sat too high, an off-centre heading, movie boxes that ate the border of the next
     one, ellipses with no space after them (D24).
-- **Next (phase 9):** `tools/release.py` from the skill's `assets/release.py`, README, the 4 page shots, the agent
-  playtest. A change to the text, a picture or a movie needs `tools/build.py`, the three parts of `tools/tour.py`, then
-  verdicts for the changed sheets (AGENTS.md, Tour and QA gate).
+  - Phase 9: `tools/release.py`, the zip's README (`docs/release/README.md`), the 4 page shots, and an agent playtest
+    (`docs/bugs.md`; `tools/debug/playstep.py` plays turn by turn with the analog stick). It found two stiff movie
+    lines, fixed. In area 3 no playtester could reach an EO on foot, so one area-3 talk and its log were started by the
+    debug tool and read.
+- **Next:** nothing planned. Publishing is the owner's call. A change to the text, a picture or a movie needs
+  `tools/build.py`, the three parts of `tools/tour.py`, verdicts for the changed sheets (AGENTS.md, Tour and QA gate),
+  then `tools/release.py`.
 - **Not checked by the tour:** the sound of the movies was not listened to (its packets are the original's, byte for
   byte), and `net_sprt.gim`'s two marks were never seen in the game (`docs/re/graphics_shown.tsv`).
 - **Not tested on a real PSP:** the grown executable and the re-encoded movies run in PPSSPP only.
 - **Open bugs:** none.
 - **Waiting on the user:**
+  - Before publishing: the patch is 160 MB because it carries the redrawn movie segments, which hold the game's own
+    footage re-encoded. The release limit was raised from 16 MB to 170 MB for this (D25). If you would rather not
+    distribute that, the other choices are Japanese movies or run-time subtitles (engine work).
   - Keyboard input in the windowed PPSSPP is untested: Windows refused the focus change to an unattended script.
     Scripted input works. To check: open `tools/ppsspp/PPSSPPWindows64.exe`, load the disc, press Space (Start).
   - Readings of six staff names in the credits are the likeliest ones, not confirmed (D19). Correct them in

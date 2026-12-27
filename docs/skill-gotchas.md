@@ -31,3 +31,5 @@
 - `emulator-qa.md`: `textcover.py` needs no text hook when the string viewer proves each line by reading it back from the shot: write its `TEXT <address>` lines from the viewer.
 - `emulator-qa.md`: one visual-QA pass flagged 1 of some 80 sheets with the same spacing flaw: after each finding, search the whole script or picture set for it.
 - `emulator-qa.md`: a preview script that calls a "make if stale" helper starts a long encode unseen; check for leftover processes before starting the real one.
+- `emulator-qa.md`: `play.py` cannot hold the PSP analog stick (routes take buttons only), so a game that walks with it needs a project play tool (`tools/debug/playstep.py`).
+- `platform-psp.md`: `patchaudit.py` counts re-encoded movie segments as carried bytes (159 MB here): a game with redrawn movies needs the release limit raised and the ruling recorded before phase 9.
