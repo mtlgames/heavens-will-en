@@ -418,11 +418,21 @@ def finished(name):
     return (OUT / f"{name}.pms").read_bytes()
 
 
+def stamped(made_from, data):
+    """What a movie's .key file holds: what it was made from, and a digest of the movie that passed its checks."""
+    return f"{made_from} {hashlib.sha1(data).hexdigest()}"
+
+
+def current(stamp, out, made_from):
+    """Is the cached movie the one that was checked, made from these inputs?"""
+    return stamp.exists() and out.exists() and stamp.read_text() == stamped(made_from, out.read_bytes())
+
+
 def make(name, jobs=6):
     old = movie.source(name)
     stamp, out = OUT / f"{name}.key", OUT / f"{name}.pms"
     made_from = key(name)                       # now, not at the end: the text may change while this runs
-    if stamp.exists() and out.exists() and stamp.read_text() == made_from:
+    if current(stamp, out, made_from):
         return f"{name}: up to date"
     artist = painter(name)
     new, worst = movie.rebuild(old, artist.edit, jobs)
@@ -433,7 +443,7 @@ def make(name, jobs=6):
     if name in STORY:                           # tests/test_movies.py checks how long each line can be read
         (OUT / f"{name}.json").write_text(json.dumps({b.row["id"]: hold(b) for b in artist.boxes}), encoding="utf-8")
     out.write_bytes(new)
-    stamp.write_text(made_from)
+    stamp.write_text(stamped(made_from, new))
     return f"{name}: written, worst crf {worst}"
 
 

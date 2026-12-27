@@ -19,6 +19,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     results are kept in `work/mov/en` and made again when text or painter changes (about 5 minutes for all).
   - Phase 7: `tools/check_insert.py` builds, runs every check and audits the image (it differs from the dump only in
     `data.dat`, `EBOOT.BIN` and the three PNGs). `docs/polish.md` has no open line (D21).
+  - The harness's review of phase 7 (4 Important, 1 Minor) is worked through: all fixed. `tools/audit.py` states apart
+    from the patcher where a build may write (a new write needs its place added there), decodes every slot of the built
+    executable, looks for other readers of replaced strings, checks the fonts and each container's untouched bytes;
+    `engine.patch` refuses a branch into a replaced loop; a cached movie carries a digest; `jp_left.py` and
+    `check_boxes.py` run inside `check_insert.py`.
 - **Next (phase 8):** write the QA routes and contact sheets for `work/qa/manifest.tsv` (`references/emulator-qa.md`).
 - **For phase 8:**
   - All seven English movies start and play in the emulator (`warp.py movie_op ...`, one shot each, up to 40 s in). Not

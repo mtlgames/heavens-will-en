@@ -22,3 +22,5 @@
 - `translation.md`: a deduplicated script hides the story: reused lines vanish from the chapters and yes/no answers read as one exchange. Build the chapters from the script records, each use under a label saying when it plays (`tools/conversations.py`): the first pass on them found a "Yes!" answering a refusal that two earlier passes had approved.
 - `translation.md`: `qa_gate.py verdict --polish` appends without a lock: record parallel reviews one after the other, or Minors overwrite each other.
 - `graphics.md`: "the image differs from the original" passes a half-redrawn sheet: compare each label's area with the original and with the current redraw, and allow no change outside them.
+- `pipeline.md`: `romdiff.py --writes` alone lets the patcher authorize its own writes: also run a range-only comparison against spans listed apart from it, on the executable decrypted from the built image (`tools/audit.py`).
+- `pipeline.md`: a build cache keyed on inputs only reuses a damaged output, and a check that compares against the cache passes it: store a digest of the validated output too.

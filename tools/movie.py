@@ -210,13 +210,48 @@ def rebuild(data, edit, jobs=8):
     return bytes(out), worst
 
 
+def audio(pk):
+    """[(pack number, the pack)] of every pack with sound."""
+    return [(n, p) for n, (p, items) in enumerate(pk) if any(s == 0xBD for s, *_ in items)]
+
+
+def mistimed(pk):
+    """Video packets whose time is not that of the first frame starting in them (as every packet of the dump's is)."""
+    bad = 0
+    for a, b, _ in gops(pk):
+        starts = [0]
+        for unit in access_units(video(pk[a:b])):
+            starts.append(starts[-1] + len(unit))
+        done, first = 0, None
+        for p, items in pk[a:b]:
+            for sid, o, size, pay in items:
+                if sid != 0xE0:
+                    continue
+                end = done + o + size - pay
+                if p[o + 7] & 0x80:
+                    pts = pts_of(p[o + 9:o + 14])
+                    dts = pts_of(p[o + 14:o + 19]) if p[o + 7] & 0x40 else pts
+                    first = pts if first is None else first
+                    k = next((i for i, s in enumerate(starts[:-1]) if done <= s < end), None)
+                    bad += k is None or pts != first + 3003 * k or pts - dts != 3003
+                done = end
+    return bad
+
+
 def problems(old, new):
-    """What differs from the original's layout."""
+    """What differs from the original's layout, sound and timing."""
     a, b, bad = packs(old), packs(new), []
     if len(old) != len(new) or gops(a) != gops(b):
         bad.append("size or GOPs differ")
-    if any(x[:14] != y[:14] or (any(s == 0xBD for s, *_ in i) and x != y) for (x, i), (y, _) in zip(a, b)):
-        bad.append("a clock or an audio pack changed")
+    if any(x[:14] != y[:14] for (x, _), (y, _) in zip(a, b)):
+        bad.append("a clock changed")
+    if audio(a) != audio(b):
+        bad.append("an audio pack changed")
+    # each GOP starts at its original time
+    firsts = [[next(pk[x][0][o + 9:o + 14] for s, o, *_ in pk[x][1] if s == 0xE0) for x, *_ in gops(pk)]
+              for pk in (a, b)]
+    if firsts[0] != firsts[1] or mistimed(b):
+        bad.append("the video's timing changed")
     count = sum(n for *_, n in gops(b))
     if len(access_units(video(b))) != count or sum(1 for _ in frames(new)) != count:
         bad.append("frames are missing")

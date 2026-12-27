@@ -2,12 +2,15 @@
 
     python -X utf8 tools/check_insert.py
 
-1. tools/build.py, then tools/check.py (tests, text lint with control codes, boxes) and tools/check_translated.py
-   (story verdicts, every redrawn picture and movie in the image).
+1. tools/build.py, then tools/check.py (tests, text lint with control codes, boxes), tools/check_boxes.py (the full
+   box gate) and tools/check_translated.py (story verdicts, every redrawn picture and movie in the image).
 2. The image: outside data.dat, EBOOT.BIN and the three PNGs (their data, their directory records, the volume size)
    it is the dump, byte for byte.
-3. data.dat: only the font pak, the redrawn pictures' files, the save icon and the movies changed.
-4. EBOOT.BIN decrypts to the patched executable, and every byte it changes is in build/writes.txt (romdiff.py).
+3. data.dat: only the font pak, the redrawn pictures' files, the save icon and the movies changed, the first three
+   only inside those pictures and font cells; the fonts are English, the movies keep their sound and timing.
+4. EBOOT.BIN decrypts to the patched executable, which changes only the places audit.py lists (and the ones logged in
+   build/writes.txt): every slot points at its English in the new block, nothing else refers to a replaced string,
+   and jp_left.py finds no Japanese.
 5. docs/polish.md has no open line."""
 import io
 import subprocess
@@ -18,11 +21,13 @@ from pathlib import Path
 import numpy as np
 import pyeboot
 
+import audit
 import build
 import datfile
 import engine
 import english
 import iso9660
+import movie
 import movietext
 import stills
 
@@ -72,38 +77,69 @@ def image_faults(original, built):
 
 
 def data_faults():
-    """data.dat's files that changed and should not have."""
+    """data.dat: only the intended files changed, each only where its pictures and font cells are; the fonts are
+    English; the movies keep the original's sound and timing."""
     names = datfile.names(build.read_file(build.ISO, build.PLAIN_PATH))
     old, new = (datfile.unpack(io.BytesIO(build.read_file(iso, build.DAT_PATH)))[0] for iso in (build.ISO, build.OUT))
     if len(old) != len(new):
         return [f"{len(new)} files, the original has {len(old)}"]
-    intended = {build.FONT_PAK, stills.SAVE_ICON[0], *(f"data/movie/{name}.pms" for name in movietext.ALL),
-                *(source for _, source, *_ in stills.gim_keys())}
+    movies = {f"data/movie/{name}.pms" for name in movietext.ALL}
+    intended = {build.FONT_PAK, stills.SAVE_ICON[0], *movies, *(source for _, source, *_ in stills.gim_keys())}
     changed = {names[i] for i in range(len(old)) if old[i] != new[i]}
-    return [f"{name}: changed, nothing should" for name in sorted(changed - intended)]
+    out = [f"{name}: changed, nothing should" for name in sorted(changed - intended)]
+    for name in sorted(changed & intended - movies):
+        out += audit.pak_faults(name, old[names.index(name)], new[names.index(name)])
+    font = names.index(build.FONT_PAK)
+    out += audit.font_faults(build.FONT_PAK, old[font], new[font])
+    for name in sorted(movies):
+        i = names.index(name)
+        out += [f"{name}: {fault}" for fault in movie.problems(old[i], new[i])]
+    return out
+
+
+def japanese_faults(plain, final, folder):
+    """The skill's jp_left.py over the built executable: the strings the live slots point at and the regions text
+    lives in (strictly: short runs, kanji and half-width kana too), then everything but what stays Japanese."""
+    text, whole = audit.japanese_ranges(final)
+    slots = folder / "slots.txt"
+    slots.write_text("".join(f"{slot:X} {at:X}\n" for slot, at in audit.targets(final).values()), encoding="utf-8")
+    strict = ["--min", "2", "--kanji-runs", "--halfwidth"]
+    ranges = lambda spans: [arg for lo, hi in spans for arg in ("--range", f"{lo:X}-{hi - 1:X}")]
+    runs = {"the live slots": [*strict, "--slots", str(slots)], "the text regions": [*strict, *ranges(text)],
+            "the executable": ranges(whole)}
+    return [f"Japanese left in {where}" for where, args in runs.items()
+            if run("tools/skill.py", "jp_left.py", str(plain), "--sjis", *args)]
 
 
 def boot_faults():
     original = build.read_file(build.ISO, build.PLAIN_PATH)
-    patched, log = engine.patch(original, english.encoded(english.texts()))
+    expected = english.encoded(english.texts())
+    patched, log = engine.patch(original, expected)
     out = [] if log == WRITES.read_text(encoding="utf-8") else ["build/writes.txt is not this script's build"]
+    out += audit.outside(audit.logged(log), audit.spans(original))
+    out += audit.reference_faults(original, audit.vacated(original))
     with tempfile.TemporaryDirectory() as folder:
-        signed, plain, was, now = (Path(folder) / n for n in ("EBOOT.BIN", "plain.elf", "was.bin", "now.bin"))
+        folder = Path(folder)
+        signed, plain, was, now = (folder / n for n in ("EBOOT.BIN", "plain.elf", "was.bin", "now.bin"))
         signed.write_bytes(build.read_file(build.OUT, build.BOOT_PATH))
         pyeboot.decrypt(str(signed), str(plain))
-        if plain.read_bytes()[:len(patched)] != patched:
+        final = plain.read_bytes()
+        if final != patched:
             out.append("EBOOT.BIN does not hold the patched executable")
-        # up to TAIL: behind it the segment grows (tests/test_engine.py checks that side)
+        out += audit.layout_faults(original, final, expected)
+        # the write log: no overlaps, each write found what it expected, and nothing else changed up to TAIL
         was.write_bytes(original[:engine.TAIL])
-        now.write_bytes(patched[:engine.TAIL])
-        headers = ["20-23", f"{engine.PHDR + 16:X}-{engine.PHDR + 23:X}"]
+        now.write_bytes(final[:engine.TAIL])
+        headers = [f"{lo:X}-{hi - 1:X}" for lo, hi in audit.HEADERS]
         if run("tools/romdiff.py", str(was), str(now), *headers, "--writes", str(WRITES)):
             out.append("the executable changes bytes the write log does not have")
+        out += japanese_faults(plain, final, folder)
     return out
 
 
 def main():
-    failed = [name for name in ("tools/build.py", "tools/check.py", "tools/check_translated.py") if run(name)]
+    steps = ("tools/build.py", "tools/check.py", "tools/check_boxes.py", "tools/check_translated.py")
+    failed = [name for name in steps if run(name)]
     if "tools/build.py" in failed:
         return 1
     print("--- the image", flush=True)

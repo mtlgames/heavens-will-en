@@ -18,6 +18,7 @@ import capstone
 import keystone
 from PIL import Image
 
+import elfref
 import engfont
 import gametext
 import gim
@@ -123,10 +124,38 @@ def grow(elf, block):
     return bytes(out)
 
 
+def entries(elf, start, end):
+    """Where the program enters (start, end) from outside: branches, jumps and calls, words and lui + low pairs that
+    hold an address in it. Entering at `start` itself is fine, the new code begins there."""
+    inside = range(start + 4, end)
+    out = []
+    for at, (word,) in zip(range(elfref.TEXT[0], elfref.TEXT[1], 4),
+                           struct.iter_unpack("<I", elf[elfref.TEXT[0]:elfref.TEXT[1]])):
+        if start <= at < end:
+            continue
+        op, rs, rt = word >> 26, word >> 21 & 31, word >> 16 & 31
+        if op in (2, 3):
+            target = (((at + DELTA) & 0xF0000000) | (word & 0x3FFFFFF) << 2) - DELTA
+        elif op in (4, 5, 6, 7, 20, 21, 22, 23) or op == 1 and rt in (0, 1, 2, 3, 16, 17, 18, 19) \
+                or op in (0x10, 0x11, 0x12) and rs == 8:
+            target = at + 4 + 4 * ((word & 0xFFFF) - ((word & 0x8000) << 1))
+        else:
+            continue
+        if target in inside:
+            out.append(at)
+    words = struct.iter_unpack("<I", elf[elfref.DATA[0]:elfref.DATA[1] - (elfref.DATA[1] - elfref.DATA[0]) % 4])
+    out += [elfref.DATA[0] + 4 * i for i, (word,) in enumerate(words) if word - DELTA in inside]
+    out += [low for target, users in elfref.code_refs(elf).items() if target in inside
+            for lui, low in users if not start <= lui < end]
+    return sorted(out)
+
+
 def patch(elf, english):
     """(patched ELF, write log). english: {"lines": {number: bytes}, "strings": {file offset: bytes}}, without NULs."""
     p, block = Patch(elf), Block()
     for name, (start, end, font, first_cell) in LOOPS.items():
+        if found := entries(elf, start, end):
+            raise ValueError(f"{name}: the code enters the replaced loop from {', '.join(hex(a) for a in found[:8])}")
         high, low = hi_lo(block.add(engfont.width_table(font)))
         code = assemble(name, start + DELTA, {"WIDTHS_HI": high, "WIDTHS_LO": low - (low >> 15 << 16),
                                               "FIRST_CELL": first_cell, "DRAW_SPRITE": DRAW_SPRITE})
