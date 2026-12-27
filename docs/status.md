@@ -13,10 +13,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Movies: 256 boxes, 21 captions, the staff credits and the logo redrawn (`tools/movietext.py`, `tools/credits.py`);
     results are kept in `work/mov/en` and made again when text or painter changes (about 5 minutes for all).
 - **Next (phase 7):** `romdiff`-style check that the image changes only in `data.dat`, `EBOOT.BIN` and the three PNGs;
-  tick `docs/polish.md`; then one command for the phase's check.
+  work through the open Minors in `docs/polish.md` once (a fix needs `storypass.py` again, a movie line also a new
+  render); then one command for the phase's check. Phase 6's check needs `build.py` run after any text change.
 - **For phase 8:**
-  - No English movie has been played in the emulator yet: the container is checked (`movie.problems`), playback is not.
-    `docs/re/debug.md` says how to warp to a movie. Listen for sound and watch the end of each one.
+  - All seven English movies start and play in the emulator (`warp.py movie_op ...`, one shot each, up to 40 s in). Not
+    checked in the game yet: their later parts, how each one ends, and the sound (its packets are unchanged).
   - Graphics rows with no scene yet: the leave-the-floor prompt (needs an unlocked exit), the screen that draws the 60
     `c_status` cards, and four tutorial popups beyond the one in `eo_joined_tutorial`.
 - **Not tested on a real PSP:** the grown executable and the re-encoded movies run in PPSSPP only.
