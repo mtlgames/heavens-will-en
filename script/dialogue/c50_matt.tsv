@@ -1,0 +1,27 @@
+id	speaker	box	scene	max	jp	en
+d1573	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
+d1574	Matt	dialogue	meet0		[0000]・[0000]・[0000]・[0000]助けてくれ[0000]・[0000]・[0000]・[0000]\nまだ、死にたくない[0000]・[0000]・[0000]・[0000]	
+d1575	Matt	dialogue	meet0		うわっ[0000]・[0000]・[0000]・[0000]た、頼む命だけは	
+d1576	Ness	dialogue	meet0		僕はネス。\n君の命を取りに来たんじゃない	
+d1577	Matt	dialogue	meet0		[0000]・[0000]・[0000]・[0000]本当か？	
+d1578	Ness	dialogue	meet0		ああ、僕はバタフライという奴に誘拐されて\nここでサバイバルゲームをやらされているんだ	
+d1579	Matt	dialogue	meet0		そうか。\nすまない疑ったりして	
+d1580	Matt	dialogue	meet0		じゃあ、\nお前の後ろにいる俺と同じ顔の奴はなんだ？	
+d1581	Matt	dialogue	meet0		そうか、クローンかクローンなんだな！！	
+d1582	Ness	dialogue	meet0		僕はバタフライという奴に誘拐されて\nここでサバイバルゲームをやらされているんだ	
+d1583	Ness	dialogue	meet0		君を殺すなんて考えていない！	
+d1584	Matt	dialogue	meet0		[0000]・[0000]・[0000]・[0000]すまない、疑ったりして	
+d1585	Ness	dialogue	meet0		構わないよ。\nそれで君の名は？	
+d1586	Matt	dialogue	meet0		俺はＴＨＸ９０００\nマット	
+d1587	Ness	dialogue	meet0		ショックウェーブブルーか	
+d1588	Matt	dialogue	meet0		なぁ、ネス。\n俺をここから連れ出してくれないか？	
+d1589	Matt	dialogue	meet0		そうか、助かったよ。\nありがとう	
+d1590	Matt	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]。\n他人に関わってなどいられないのだな	
+d1591	Matt	dialogue	meet1		嬉しいよ。\n戻ってきてくれて	
+d1592	Ness	dialogue	meet1		一緒に行こう	
+d1593	Matt	dialogue	meet1		そうか[0000]・[0000]・[0000]・[0000]\n他人に関わってなどいられないのだな	
+d1594	Matt	dialogue	talk0		死なないでくれよ	
+d1595	Matt	dialogue	talk1		流石はネスさんだ、\n強いね	
+d1596	Matt	dialogue	talk2		さっきは生きた心地がしなかったよ	
+d1597	Matt	dialogue	talk3		次はもう少し簡単だといいですね	
+d1598	Matt	dialogue	talk4		背後の敵には気を付けて下さい	

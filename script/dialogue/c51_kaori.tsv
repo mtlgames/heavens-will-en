@@ -1,0 +1,22 @@
+id	speaker	box	scene	max	jp	en
+d1599	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
+d1600	Kaori	dialogue	meet0		こ、怖い、誰か助けてちょうだい！	
+d1601	Kaori	dialogue	meet0		あ、あなたは私を助けに来た王子様？	
+d1602	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]大丈夫か？	
+d1603	Kaori	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ごめんなさい。\n取り乱していたみたい	
+d1604	Ness	dialogue	meet0		そうか、僕はネス	
+d1605	Kaori	dialogue	meet0		私はＴＨＸ０８７５\nカオリ	
+d1606	Kaori	dialogue	meet0		あなたは何故ここに来たの？	
+d1607	Kaori	dialogue	meet0		まぁ怖い。\n人を殺したりするの？	
+d1608	Ness	dialogue	meet0		いや、人とは戦っていない。\n得体の知れない化け物と戦わされている	
+d1609	Kaori	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ねぇ、\nお願いがあるのだけど	
+d1610	Ness	dialogue	meet0		何ですか？	
+d1611	Kaori	dialogue	meet0		ここから連れ出してくれない？\nこんな怖い所から早く出たいの！	
+d1612	Kaori	dialogue	meet0		ええ、任せてちょうだい！	
+d1613	Kaori	dialogue	meet0		そんな、酷い！　酷いわ！！	
+d1614	Kaori	dialogue	meet1		やっぱり来てくれたのね[0000]・[0000]・[0000]・[0000]	
+d1615	Kaori	dialogue	talk0		へぇぇ凄いじゃない	
+d1616	Kaori	dialogue	talk1		最後まで見捨てないでね	
+d1617	Kaori	dialogue	talk2		がんばっているじゃない	
+d1618	Kaori	dialogue	talk3		あなたがいれば安心ね	
+d1619	Kaori	dialogue	talk4		死んだら承知しないわよ	

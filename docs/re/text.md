@@ -24,11 +24,14 @@ The two kana-run hits in data files (`cmn/ss_game_save.pak`, `map100/map02_02.gi
 ## Scripts (verified: the test above; command meanings beyond 9 are guesses)
 - Script list: 730 records of 20 bytes from 0x1FFD30: `u32 script pointer, u16 0, u16 flag, u16 character number,
   u16 scene number, u16[4] 0`. Character numbers match `adventure/c_statusNNN.gim` (1 = ティア); 0 is shared scenes.
+  Each of the 60 characters has 12 records: flag 0, scenes 0-1 (the encounter conversations) and flag 1, scenes 0-9
+  (the in-mission talks); character 0 has 10.
 - A script is a list of 12-byte commands, 0x1EB0C0-0x1FFD30: opcode, then arguments (`debug.md`).
 - **Opcode 9 says line N** of the pointer table; every line is said by some script. So the script list gives each line
   its partner character and scene, in reading order.
 - Guesses: opcode 1 waits for a button and 10 sets a flag. Opcode 3 is the take-this-EO choice and 4 its branch
-  targets (seen in game). Both sides of a conversation are opcode 9 lines; its second argument is the speaker (1 = EO).
+  targets (seen in game). Both sides of a conversation are opcode 9 lines; its second argument is the speaker's
+  character number, 0 for Ness, the player. 20 lines are said by more than one speaker.
 - Other command handlers read the line index at 0xA1864 (draws with the dialogue font, strips the digits) and
   0x9EAF4.
 
@@ -52,6 +55,18 @@ The two kana-run hits in data files (`cmn/ss_game_save.pak`, `map100/map02_02.gi
   same developer. Their only user is the code from 0x28620, which nothing calls or points to (static search of
   `jal`, `j`, data words and `lui` pairs): treated as dead, not translated.
 - 0xB7E08 `Ａ`, 0xB7E0C-0xB7E4C button glyph codes and 0x1D2254 `「`: single characters used by code.
+
+## Extraction (`tools/extract.py --check`; verified)
+- `script/dialogue/cNN_name.tsv` (1,895 lines, 1,723 different strings: several pointers share one) and
+  `script/system.tsv` (4 prompts, save title, save description, and the 22 dead strings, listed in
+  `script/keep_jp.txt`). `tools/gametext.py` holds the addresses and the codec.
+- Every string encodes back to its bytes, every byte of the dialogue block is a line or padding, and after `.text`
+  no other string holds kana or is made only of the three charsets' glyphs, except the listed non-text
+  (`gametext.NOT_TEXT`). No kana runs built as instruction immediates (one scan of `li` values, 2026-12-27).
+- Outside the executable nothing is text: no prose in `data.dat` (checked), no Japanese in the other disc files.
+- **Punctuation table** 0x1D2250-0x1D2270 (`（「。、）」？！` and the full-width space, one string each), used by the
+  drawing code at 0xA1DC4-0xA1EE0 and 0xA2150-0xA21A8. Guess: pauses or line-break rules while typing. Phase 5 has to
+  read it before choosing the English punctuation codes.
 
 ## Space
 - The dialogue block is 69,552 bytes and Japanese fills it. English will not fit in place; the pointer table lets

@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Unpack:   `python -X utf8 "$(python tools/skill.py)/scripts/iso9660.py" x "rom/Heavens Will.iso" work/iso`, then `python -X utf8 tools/datfile.py x work/dat`
 - Build:    `python -X utf8 tools/build.py`    -> build/heavens-will_en.iso (checks the dump against `rom.sha1` first; `--identity`: no edits, must equal the dump)
 - Check:    `python -X utf8 tools/check.py`    (tests; the pre-commit hook runs this)
+- Text:     `python -X utf8 tools/extract.py` (rewrites script/, keeps English); `--check`: roundtrip and coverage
 - Recon:    `python -X utf8 tools/check_recon.py` (phase 1; needs `gim.py scan work/dat --out work/gim`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/heavens-will_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on NEW GAME / LOAD GAME)
 - Warp:     `python -X utf8 tools/debug/warp.py list|SCENE...|regen|view IDS` (docs/re/debug.md); never ask the user to play to a scene
@@ -16,7 +17,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Paths
 - Original disc: `rom/Heavens Will.iso` (ULJM05186 v1.01, gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
 - Emulator: PPSSPPHeadless QA fork `qa-4` (one per machine, `fetch_emu.py ppsspp-headless`) for `emu.py`; windowed PPSSPP v2.0.2 in `tools/ppsspp/` for people (`fetch_emu.py ppsspp`). No Lua on PSP. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (from phase 4). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/` (tsv: one file per character, `system.tsv`; codec `tools/gametext.py`). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

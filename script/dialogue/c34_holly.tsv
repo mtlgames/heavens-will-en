@@ -1,0 +1,23 @@
+id	speaker	box	scene	max	jp	en
+d1100	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
+d1101	Holly	dialogue	meet0		あーくそっ、だっるいなー	
+d1102	Holly	dialogue	meet0		あれ、初めて見る奴だな。\nあたしの事心配してくれてるの？	
+d1103	Ness	dialogue	meet0		ああ、僕はネス。	
+d1104	Holly	dialogue	meet0		へぇ、あたしはホリー	
+d1105	Holly	dialogue	meet0		えっと、ＴＨＸ８９３１\nホリー	
+d1106	Holly	dialogue	meet0		能力はレーダー	
+d1107	Holly	dialogue	meet0		あなたここで何してるの？	
+d1108	Ness	dialogue	meet0		僕はここでバタフライという奴に\nサバイバルゲームをさせられているんだ	
+d1109	Holly	dialogue	meet0		へぇ、面白そう	
+d1110	Ness	dialogue	meet0		えっ、面白いって[0000]・[0000]・[0000]・[0000]命がけなんだぞ？	
+d1111	Holly	dialogue	meet0		別にいいじゃない	
+d1112	Holly	dialogue	meet0		ここ退屈なのよ。\nねぇねぇ、私も連れてってよー	
+d1113	Holly	dialogue	meet0		オッケー	
+d1114	Holly	dialogue	meet0		えー[0000]・[0000]・[0000]・[0000]まぁいいか	
+d1115	Holly	dialogue	meet1		なんだ、\nやっぱりついて行ってもいいのね	
+d1116	Holly	dialogue	meet1		えー[0000]・[0000]・[0000]・[0000]まぁいいか	
+d1117	Holly	dialogue	talk0		君を見ていると飽きないよ	
+d1118	Holly	dialogue	talk1		これからもっと面白くなるかな？\nあっネスも頑張ってね	
+d1119	Holly	dialogue	talk2		あなた強いのね	
+d1120	Holly	dialogue	talk3		中々スリルがあったよ。\nこれからも宜しく	
+d1121	Holly	dialogue	talk4		私の事は気にしなくていいから頑張ってよ	

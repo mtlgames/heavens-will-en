@@ -24,8 +24,8 @@ marked guess.
 ## Conversations (the script engine)
 - State `0x8A8115C` (engine step), `0x8A8115D` (running), `0x8A8115E` (which update function), `0x8A81174` (script
   pointer), `0x8A81188` (command index), `0x8A81154` (step of the take-this-EO choice).
-- A command is 12 bytes: `u8 opcode, u8 0, s16 args[5]`. Opcode 9 = say line `args[0]`, spoken by the EO when
-  `args[1]` is 1 (else the player); 6 = end; 3 = the "take this EO?" choice, followed by opcode 4 branch targets.
+- A command is 12 bytes: `u8 opcode, u8 0, s16 args[5]`. Opcode 9 = say line `args[0]`, spoken by character
+  `args[1]` (0 = Ness, the player); 6 = end; 3 = the "take this EO?" choice, followed by opcode 4 branch targets.
   This corrects the 4-byte guess in `text.md`.
 - `Game.start_script` does by pokes what `0x88A1E48(script, 0)` does. It works during a mission.
 - Script records with flag 0 are a character's two encounter conversations; flag 1 records are the ten in-mission

@@ -1,0 +1,21 @@
+id	speaker	box	scene	max	jp	en
+d0195	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	
+d0196	Mue	dialogue	meet0		はぁ、はぁ[0000]・[0000]・[0000]・[0000]	
+d0197	Mue	dialogue	meet0		俺は被験者ＴＨＸ１１２９\nミュエ	
+d0198	Ness	dialogue	meet0		僕はネス。\nこの施設について何か知っているかい？	
+d0199	Mue	dialogue	meet0		施設については記憶していない	
+d0200	Mue	dialogue	meet0		記憶している事は我々がＥＯと呼ばれている\n研究対象として生かされている事だ	
+d0201	Ness	dialogue	meet0		研究対象[0000]・[0000]・[0000]・[0000]	
+d0202	Mue	dialogue	meet0		ネス、俺はソードブルーという\n君の剣に特殊磁力を与えられる能力がある	
+d0203	Mue	dialogue	meet0		一緒に連れて行ってくれ[0000]・[0000]・[0000]・[0000]\nここにいて、ただ怯えているのは嫌だ	
+d0204	Mue	dialogue	meet0		わかった	
+d0205	Ness	dialogue	meet0		すまない、\n一緒に連れて行くことはできない	
+d0206	Mue	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]	
+d0207	Mue	dialogue	meet1		俺を連れて行ってもらえるのか？	
+d0208	Mue/Wynn	dialogue	meet1		了解した	
+d0209	Mue	dialogue	meet1		そうか[0000]・[0000]・[0000]・[0000]	
+d0210	Mue	dialogue	talk0		素晴らしい戦果だ	
+d0211	Mue	dialogue	talk1		この階は完了だ	
+d0212	Mue	dialogue	talk2		次の階への準備は出来たか？	
+d0213	Mue	dialogue	talk3		次も期待している	
+d0214	Mue	dialogue	talk4		見事だな	
