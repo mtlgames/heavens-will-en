@@ -2,11 +2,11 @@ id	speaker	box	scene	max	jp	en
 d0397	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
 d0398	Hugh	dialogue	meet0		僕は[0000]・[0000]・[0000]・[0000]僕は[0000]・[0000]・[0000]・[0000]	I'm[0000].[0000].[0000]. I'm[0000].[0000].[0000].
 d0399	Ness	dialogue	meet0		僕はネス。\nこの施設の情報を何か知っていたら教えて欲しい	I'm Ness. Please tell me anything\nyou know about this facility.
-d0400	Hugh	dialogue	meet0		な[0000]・[0000]・[0000]・[0000]何も知らない、\n憶えていない	I[0000].[0000].[0000].I don't know anything. I don't remember.
+d0400	Hugh	dialogue	meet0		な[0000]・[0000]・[0000]・[0000]何も知らない、\n憶えていない	I[0000].[0000].[0000]. I don't know anything. I don't remember.
 d0401	Ness	dialogue	meet0		酷く怯えているね、\n君の名前は？	You're terrified, aren't you? What's your name?
-d0402	Hugh	dialogue	meet0		名前は[0000]・[0000]・[0000]・[0000]ＴＨＸ４９４９\nヒュー	My name is[0000].[0000].[0000].THX4949, Hugh.
+d0402	Hugh	dialogue	meet0		名前は[0000]・[0000]・[0000]・[0000]ＴＨＸ４９４９\nヒュー	My name is[0000].[0000].[0000]. THX4949, Hugh.
 d0403	Hugh	dialogue	meet0		能力はマップです	My ability is Map.
-d0404	Hugh	dialogue	meet0		ぼ[0000]・[0000]・[0000]・[0000]僕を[0000]・[0000]・[0000]・[0000]、\n僕を連れていってください	P[0000].[0000].[0000].Please[0000].[0000].[0000]. Please take me with you.
+d0404	Hugh	dialogue	meet0		ぼ[0000]・[0000]・[0000]・[0000]僕を[0000]・[0000]・[0000]・[0000]、\n僕を連れていってください	P[0000].[0000].[0000]. Please[0000].[0000].[0000]. Please take me with you.
 d0405	Hugh	dialogue	meet0		弟に会いたいんです	I want to see my little brother.
 d0406	Ness	dialogue	meet0		弟がいるの？	You have a little brother?
 d0407	Hugh	dialogue	meet0		はい[0000]・[0000]・[0000]・[0000]	Yes[0000].[0000].[0000].
@@ -28,9 +28,9 @@ d0422	Hugh	dialogue	meet1		すみません。\n宜しくお願いします	Sorry
 d0423	Hugh	dialogue	meet1		くそぉ～[0000]・[0000]・[0000]・[0000]	D-Damn it[0000].[0000].[0000].
 d0424	Hugh	dialogue	talk0		ありがとう[0000]・[0000]・[0000]・[0000]	Thank you[0000].[0000].[0000].
 d0425	Hugh	dialogue	talk1		僕たちのために[0000]・[0000]・[0000]・[0000]ありがとう	You're doing this for us[0000].[0000].[0000]. Thank you.
-d0426	Hugh	dialogue	talk2		ありがとう[0000]・[0000]・[0000]・[0000]守ってくれて	Thank you[0000].[0000].[0000].for protecting me.
+d0426	Hugh	dialogue	talk2		ありがとう[0000]・[0000]・[0000]・[0000]守ってくれて	Thank you[0000].[0000].[0000]. for protecting me.
 d0427	Hugh	dialogue	talk3		僕なんかのためにありがとう	Thank you for doing this for somebody like me.
 d0428	Hugh	dialogue	talk4		凄いですねぇ	You're really amazing...
 d0429	Hugh	dialogue	talk5		ありがとう[0000]・[0000]・[0000]・[0000]	Thank you[0000].[0000].[0000].
 d0430	Hugh	dialogue	talk6		僕たちのために[0000]・[0000]・[0000]・[0000]ありがとう	You're doing this for us[0000].[0000].[0000]. Thank you.
-d0431	Hugh	dialogue	talk7		ありがとう[0000]・[0000]・[0000]・[0000]守ってくれて	Thank you[0000].[0000].[0000].for protecting me.
+d0431	Hugh	dialogue	talk7		ありがとう[0000]・[0000]・[0000]・[0000]守ってくれて	Thank you[0000].[0000].[0000]. for protecting me.

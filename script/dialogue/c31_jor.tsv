@@ -1,28 +1,28 @@
 id	speaker	box	scene	max	jp	en
 d1002	Jor	dialogue	meet0		[0000]・[0000]・[0000]・[0000]お前は誰だ？	[0000].[0000].[0000].Who are you?
 d1003	Ness	dialogue	meet0		僕は[0000]・[0000]・[0000]・[0000]	I'm[0000].[0000].[0000].
-d1004	Jor	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]お前も被験者だな、\n例の計画の	I see[0000].[0000].[0000].So you're a test subject too.\nFor that project.
+d1004	Jor	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]お前も被験者だな、\n例の計画の	I see[0000].[0000].[0000]. So you're a test subject too.\nFor that project.
 d1005	Ness	dialogue	meet0		例の計画って、なんですか？	What do you mean, "that project"?
 d1006	Jor	dialogue	meet0		スーパーソルジャー計画[0000]・[0000]・[0000]・[0000]	The Super Soldier Project[0000].[0000].[0000].
 d1007	Ness	dialogue	meet0		スーパーソルジャー計画[0000]・[0000]・[0000]・[0000]？\nそれが僕と関係あるんですか？	The Super Soldier Project[0000].[0000].[0000].?\nDoes that have something to do with me?
 d1008	Jor	dialogue	meet0		関係あるかって[0000]・[0000]・[0000]・[0000]	Something to do with you, he asks[0000].[0000].[0000].
 d1009	Jor	dialogue	meet0		お前がおそらくスーパーソルジャーの\n基礎となる実験対象なのさ	You're most likely the test subject\nthe super soldiers will be based on.
 d1010	Ness	dialogue	meet0		僕が[0000]・[0000]・[0000]・[0000]？	I am[0000].[0000].[0000].?
-d1011	Ness	dialogue	meet0		いや、そんな[0000]・[0000]・[0000]・[0000]、\nそもそもスーパーソルジャーって、何なんだ？	No, that can't be[0000].[0000].[0000].What is a super soldier, anyway?
+d1011	Ness	dialogue	meet0		いや、そんな[0000]・[0000]・[0000]・[0000]、\nそもそもスーパーソルジャーって、何なんだ？	No, that can't be[0000].[0000].[0000].\nWhat is a super soldier, anyway?
 d1012	Jor	dialogue	meet0		究極の兵士さ	The ultimate soldier.
 d1013	Jor	dialogue	meet0		ここは人を遺伝子から改造し、\nよりソルジャーとして\n完璧なものを創りあげるための研究施設だ	This is a research facility. They alter people's\ngenes to create the perfect soldier.
-d1014	Ness	dialogue	meet0		人を改造なんて[0000]・[0000]・[0000]・[0000]ひどすぎる	Altering people[0000].[0000].[0000].That's horrible.
+d1014	Ness	dialogue	meet0		人を改造なんて[0000]・[0000]・[0000]・[0000]ひどすぎる	Altering people[0000].[0000].[0000]. That's horrible.
 d1015	Ness	dialogue	meet0		誰の命令でそんな事をしているんだ？\nここの連中は誰か止められないのか？	Who's ordering them to do this?\nCan't anyone stop the people running this place?
 d1016	Jor	dialogue	meet0		誰も止められないさ	No one can stop it.
 d1017	Jor	dialogue	meet0		政府はこの事を知っている	The government knows about this.
 d1018	Jor	dialogue	meet0		分かっていてやらせているんだ。\n自分達のためにな	They know. They're having it\ndone, for their own benefit.
 d1019	Ness	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]	No[0000].[0000].[0000].
-d1020	Ness	dialogue	meet0		じゃ[0000]・[0000]・[0000]・[0000]待っていても\n誰も助けにはこないのか	Then[0000].[0000].[0000].even if we wait, no one's coming to help us?
-d1021	Jor	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]ここの事はトップシークレットだ。\n政府でも一部の人間しか知らないはずだ	Right[0000].[0000].[0000].This place is top secret.\nEven in the government, probably\nonly a handful know about it.
+d1020	Ness	dialogue	meet0		じゃ[0000]・[0000]・[0000]・[0000]待っていても\n誰も助けにはこないのか	Then[0000].[0000].[0000]. even if we wait,\nno one's coming to help us?
+d1021	Jor	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]ここの事はトップシークレットだ。\n政府でも一部の人間しか知らないはずだ	Right[0000].[0000].[0000]. This place is top secret.\nEven in the government, probably\nonly a handful know about it.
 d1022	Jor	dialogue	meet0		俺たちの存在も闇から闇へ消されていくんだ	We'll be erased too, without a trace,\nand no one will ever know.
 d1023	Ness	dialogue	meet0		僕はいやだ！\n僕はここから出てゆく	I won't accept that! I'm getting out of here.
 d1024	Ness	dialogue	meet0		こんなところで死にたくない。\n家族達のところへ帰ってみせる	I don't want to die in a place like this.\nI will go home to my family.
-d1025	Jor	dialogue	meet0		ふっ[0000]・[0000]・[0000]・[0000]そうか。\nなら俺も力を貸してやるよ	Heh[0000].[0000].[0000].I see. Then I'll lend you my power too.
+d1025	Jor	dialogue	meet0		ふっ[0000]・[0000]・[0000]・[0000]そうか。\nなら俺も力を貸してやるよ	Heh[0000].[0000].[0000]. I see. Then I'll lend you my power too.
 d1026	Jor	dialogue	meet0		俺を連れて行ってくれるならな	If you'll take me with you, that is.
 d1027	Jor	dialogue	meet0		俺はジョル	I'm Jor.
 d1028	Jor	dialogue	meet0		ＴＨＸ９６４６、とも言われる。\nガンレッドの能力だ	They also call me THX9646. My ability is Gun Red.

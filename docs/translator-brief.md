@@ -19,8 +19,8 @@ people say this same row, so it must fit all of them. Rows after a yes/no choice
 ## Output: `work/tl/<batch>.out.tsv`, written with your file-write tool (not a shell heredoc)
 `id<TAB>English`, every input id once, same order. Straight quotes, `--`, ASCII.
 - `…` (one character) is an ellipsis the game types slowly. Where the Japanese row has `…`, the English has at least one
-  `…`, at the matching place; where it has none, write `...` if you need an ellipsis. No space before `…`, none after
-  it at the start of a sentence, a space after it before a new sentence.
+  `…`, at the matching place; where it has none, write `...` if you need an ellipsis. No space before `…`, a
+  space after it (`I'm… Ness.`) except where it opens the line (`…I see.`) or a mark follows (D24).
 - Don't write `\n`: the tool wraps the text to the box (3 lines of about 50 letters). Aim for 100 characters or
   fewer. Write `\n` by hand only where a line must break.
 

@@ -1,7 +1,7 @@
 id	speaker	box	scene	max	jp	en
 d1158	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
-d1159	Zek	dialogue	meet0		君[0000]・[0000]・[0000]・[0000]誰[0000]・[0000]・[0000]・[0000]？\n僕を殺しにきたのか[0000]・[0000]・[0000]・[0000]	Who[0000].[0000].[0000].are you[0000].[0000].[0000].? Did you come to kill me[0000].[0000].[0000].?
-d1160	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]違うよ、\n僕は君たちの力を貸してほしいだけなんだ	No[0000].[0000].[0000].I didn't. I just want you all\nto lend me your power.
+d1159	Zek	dialogue	meet0		君[0000]・[0000]・[0000]・[0000]誰[0000]・[0000]・[0000]・[0000]？\n僕を殺しにきたのか[0000]・[0000]・[0000]・[0000]	Who[0000].[0000].[0000]. are you[0000].[0000].[0000].? Did you come to kill me[0000].[0000].[0000].?
+d1160	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]違うよ、\n僕は君たちの力を貸してほしいだけなんだ	No[0000].[0000].[0000]. I didn't. I just want you\nall to lend me your power.
 d1161	Zek	dialogue	meet0		そうか、僕はＴＨＸ１７２０\nゼク	I see. I'm THX1720, Zek.
 d1162	Zek	dialogue	meet0		ネスはここで何を？	What are you doing here, Ness?
 d1163	Ness	dialogue	meet0		僕は気づくと\nここに連れてこられていたんだ	When I came to, I'd already been brought here.

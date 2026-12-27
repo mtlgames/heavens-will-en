@@ -368,7 +368,7 @@ class Painter:
         x, y, w, h = box.rect
         seen = np.ones((h, w), bool)
         for later in self.boxes[self.boxes.index(box) + 1:]:
-            if f in later.typed:
+            if f in self.log.get(later.row["id"], {}):          # on screen, its line begun or not
                 X, Y, W, H = later.rect
                 seen[max(Y - 2 - y, 0):max(Y + H + 2 - y, 0), max(X - 2 - x, 0):max(X + W + 2 - x, 0)] = False
         return seen[SKIN:h - SKIN, SKIN:w - SKIN]

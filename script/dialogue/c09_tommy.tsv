@@ -2,12 +2,12 @@ id	speaker	box	scene	max	jp	en
 d0237	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
 d0238	Tommy	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
 d0239	Ness	dialogue	meet0		僕はネス\nこの施設の事で何か知っていたら教えて欲しい	I'm Ness. If you know anything about\nthis facility, I'd like you to tell me.
-d0240	Tommy	dialogue	meet0		僕は[0000]・[0000]・[0000]・[0000]ＴＨＸ６４６４\nトミー	I'm[0000].[0000].[0000].THX6464, Tommy.
+d0240	Tommy	dialogue	meet0		僕は[0000]・[0000]・[0000]・[0000]ＴＨＸ６４６４\nトミー	I'm[0000].[0000].[0000]. THX6464, Tommy.
 d0241	Tommy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]すまない、\nここにいると苦しいんだ	[0000].[0000].[0000].I'm sorry. It hurts, being in here.
 d0242	Ness	dialogue	meet0		この施設の事を何か知っていないか？	Do you know anything about this facility?
 d0243	Tommy	dialogue	meet0		この施設[0000]・[0000]・[0000]・[0000]わからない、\nわからないよ[0000]・[0000]・[0000]・[0000]	This facility[0000].[0000].[0000]. I don't know. I just don't know[0000].[0000].[0000].
 d0244	Ness	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]	I see[0000].[0000].[0000].
-d0245	Tommy	dialogue	meet0		ネス、君は[0000]・[0000]・[0000]・[0000]\n実験の対象者だね[0000]・[0000]・[0000]・[0000]	Ness, you're[0000].[0000].[0000].the test subject, aren't you[0000].[0000].[0000].
+d0245	Tommy	dialogue	meet0		ネス、君は[0000]・[0000]・[0000]・[0000]\n実験の対象者だね[0000]・[0000]・[0000]・[0000]	Ness, you're[0000].[0000].[0000]. the test subject, aren't you[0000].[0000].[0000].
 d0246	Ness	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]\nバタフライという奴にそうさせられている	Yeah[0000].[0000].[0000]. Some guy called\nButterfly forced me into it.
 d0247	Tommy	dialogue	meet0		僕が知っているのは君が着ている\nそのスーツの事くらいだけど	All I really know about is\nthat suit you're wearing...
 d0248	Ness	dialogue	meet0		スーツ[0000]・[0000]・[0000]・[0000]？	The suit[0000].[0000].[0000].?

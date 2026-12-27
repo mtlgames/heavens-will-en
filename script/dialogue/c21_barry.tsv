@@ -4,7 +4,7 @@ d0636	Barry	dialogue	meet0		僕はＴＨＸ１１４１\nバリー	I'm THX1141, 
 d0637	Barry/Helen/Zek/Michelle/Jose	dialogue	meet0		レーダーの能力者です	I have the Radar ability.
 d0638	Ness	dialogue	meet0		記憶がないんだ。\n本当の名前は思い出せない	I have no memory.\nI can't remember my real name.
 d0639	Ness	dialogue	meet0		ネスは僕をここへ連れてきた\n謎の男がつけた名前なんだ	The mysterious man who brought\nme here gave me the name Ness.
-d0640	Ness	dialogue	meet0		バリー[0000]・[0000]・[0000]・[0000]君はバタフライって\n男の事を聞いた事はあるかい？	Barry[0000].[0000].[0000].have you ever heard\nof a man called Butterfly?
+d0640	Ness	dialogue	meet0		バリー[0000]・[0000]・[0000]・[0000]君はバタフライって\n男の事を聞いた事はあるかい？	Barry[0000].[0000].[0000]. have you ever heard\nof a man called Butterfly?
 d0641	Barry	dialogue	meet0		僕はずっとここで育ったんだ。\n他の仲間と一緒にね[0000]・[0000]・[0000]・[0000]	I've been here all my life.\nI grew up here, along with the others[0000].[0000].[0000].
 d0642	Barry	dialogue	meet0		沢山いるんだ、僕のような人たちが	There are a lot of us, people like me.
 d0643	Ness	dialogue	meet0		友達がいるのかい[0000]・[0000]・[0000]・[0000]	So you have friends here[0000].[0000].[0000].
@@ -13,7 +13,7 @@ d0645	Barry	dialogue	meet0		ここには僕ら兄弟と同じ双子が他にも�
 d0646	Ness	dialogue	meet0		兄弟がいるのか[0000]・[0000]・[0000]・[0000]	So you have a brother[0000].[0000].[0000].
 d0647	Barry	dialogue	meet0		兄さん、酷いめにあってないといいけど	I just hope they haven't hurt my big brother.
 d0648	Barry	dialogue	meet0		ネス、僕をここから出してくれ。\n兄さんが心配なんだ	Ness, let me out of here.\nI'm worried about my big brother.
-d0649	Hugh	dialogue	meet0		バリー[0000]・[0000]・[0000]・[0000]バリーじゃないか	Barry[0000].[0000].[0000].Barry, it's you!
+d0649	Hugh	dialogue	meet0		バリー[0000]・[0000]・[0000]・[0000]バリーじゃないか	Barry[0000].[0000].[0000]. Barry, it's you!
 d0650	Barry	dialogue	meet0		兄さん[0000]・[0000]・[0000]・[0000]	Brother[0000].[0000].[0000].
 d0651	Ness	dialogue	meet0		彼が君の弟[0000]・[0000]・[0000]・[0000]？	Is he your little brother[0000].[0000].[0000].?
 d0652	Hugh	dialogue	meet0		そうです、バリーです	Yes, this is Barry.
@@ -24,7 +24,7 @@ d0656	Barry	dialogue	meet0		[0000]・[0000]・[0000]・[0000]チクショウ	[00
 d0657	Barry	dialogue	meet0		ネス、僕も連れて行ってくれ。\n一緒にここから出たいんだ	Ness, take me with you, too.\nI want us to get out of here together.
 d0658	Barry	dialogue	meet0		うん、わかってるよ	Yeah, I understand.
 d0659	Barry	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]	Oh, no[0000].[0000].[0000].
-d0660	Hugh	dialogue	meet0		バリー[0000]・[0000]・[0000]・[0000]許してくれ	Barry[0000].[0000].[0000].forgive me.
+d0660	Hugh	dialogue	meet0		バリー[0000]・[0000]・[0000]・[0000]許してくれ	Barry[0000].[0000].[0000]. forgive me.
 d0661	Barry	dialogue	meet1		来てくれたのか、嬉しいよ。\n一緒に連れて行ってくれるのか？	You came for me! I'm so happy.\nWill you take me with you?
 d0662	Barry	dialogue	meet1		そんな[0000]・[0000]・[0000]・[0000]	Oh, no[0000].[0000].[0000].
 d0663	Barry	dialogue	talk0		すごいじゃないか。\nこの調子でいけるといいね	Hey, that was great! I hope we can keep it up.

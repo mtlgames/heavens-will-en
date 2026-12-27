@@ -3,7 +3,7 @@ d0764	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].
 d0765	Mike	dialogue	meet0		お前は誰だ[0000]・[0000]・[0000]・[0000]	Who the hell are you[0000].[0000].[0000].
 d0766	Ness	dialogue	meet0		ほんとの名前は知らない。\n記憶がないんだ	I don't know my real name. I have no memory.
 d0767	Ness	dialogue	meet0		バタフライって、男を知ってる？	Do you know a man called Butterfly?
-d0768	Mike	dialogue	meet0		バタフライ[0000]・[0000]・[0000]・[0000]いや、わからない	Butterfly[0000].[0000].[0000].nah, doesn't ring a bell.
+d0768	Mike	dialogue	meet0		バタフライ[0000]・[0000]・[0000]・[0000]いや、わからない	Butterfly[0000].[0000].[0000]. nah, doesn't ring a bell.
 d0769	Ness	dialogue	meet0		僕はそいつに連れてこられたんだ	He's the one who brought me here.
 d0770	Ness	dialogue	meet0		でもその時の記憶はないし、\n過去の事は何も思いだせない	But I don't remember it happening,\nand I can't recall anything about my past.
 d0771	Ness	dialogue	meet0		今、僕はバタフライに\nここを脱出するためのサバイバルゲームを\n無理やりさせられている	Right now, Butterfly is forcing me to play\na survival game to escape from here.
@@ -15,7 +15,7 @@ d0776	Mike	dialogue	meet0		ここの連中は\n世界中にネットワークが
 d0777	Mike	dialogue	meet0		世界中で起きている行方不明事件の\n何パーセント[0000]・[0000]・[0000]・[0000]	All those missing persons cases around\nthe world? A few percent of 'em[0000].[0000].[0000].
 d0778	Mike	dialogue	meet0		いや何十パーセントかは\nここの連中がやっているに違いない	No, maybe even ten times that.\nIt's gotta be the people here doing it.
 d0779	Ness	dialogue	meet0		ここを造った人達がやっているの？	You mean the people who built\nthis place are behind them?
-d0780	Mike	dialogue	meet0		さぁ[0000]・[0000]・[0000]・[0000]俺はよくわからないが、\nたぶんそうだろう	Dunno[0000].[0000].[0000].I'm not too sure, but yeah, probably.
+d0780	Mike	dialogue	meet0		さぁ[0000]・[0000]・[0000]・[0000]俺はよくわからないが、\nたぶんそうだろう	Dunno[0000].[0000].[0000]. I'm not too sure, but yeah, probably.
 d0781	Mike	dialogue	meet0		奴等は巨大な力を持っている[0000]・[0000]・[0000]・[0000]	They've got massive power[0000].[0000].[0000].
 d0782	Mike	dialogue	meet0		そして今、人間をいじって\n何か別の生物を作りだそうとしている。\n俺たちはそのために必要なのさ	And now they're messing with humans,\ntrying to make some other kind of creature.\nThat's what they need us for.
 d0783	Ness	dialogue	meet0		ここにいる化け物達の事か[0000]・[0000]・[0000]・[0000]	You mean the monsters in here[0000].[0000].[0000].
@@ -25,7 +25,7 @@ d0786	Mike	dialogue	meet0		俺はＴＨＸ０３１５\nマイク	Name's Mike. T
 d0787	Mike/Orlando	dialogue	meet0		マップの能力者だ	I have the Map ability.
 d0788	Mike	dialogue	meet0		ここを出るのに役に立つはずだ。\n俺をここから出してくれ	It oughta help us escape. So let me out of here.
 d0789	Thomas	dialogue	meet0		マイク[0000]・[0000]・[0000]・[0000]！	Mike[0000].[0000].[0000].!
-d0790	Mike	dialogue	meet0		兄貴[0000]・[0000]・[0000]・[0000]\n無事だったのか、ほっとしたぜ	Bro[0000].[0000].[0000].you're okay! Man, that's a relief.
+d0790	Mike	dialogue	meet0		兄貴[0000]・[0000]・[0000]・[0000]\n無事だったのか、ほっとしたぜ	Bro[0000].[0000].[0000]. you're okay! Man, that's a relief.
 d0791	Ness	dialogue	meet0		兄弟か[0000]・[0000]・[0000]・[0000]、会えてよかったね	So you're brothers[0000].[0000].[0000].\nI'm glad you found each other.
 d0792	Mike	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]\nもう会えないかとあきらめていたよ	Yeah[0000].[0000].[0000]. I'd given up on ever seeing him again.
 d0793	Mike	dialogue	meet0		そのためにお前が兄貴を\nここへ連れて来てくれたのか	So you brought my bro here just\nso we could see each other again?
@@ -33,21 +33,21 @@ d0794	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]\n僕はネス
 d0795	Ness	dialogue	meet0		バタフライという男に\nサバイバルゲームをさせられている	A man called Butterfly is forcing\nme to play a survival game.
 d0796	Ness	dialogue	meet0		制限時間内に\nここを脱出しなければいけないんだ。\n外には敵が大勢いる	I have to escape from here within the time limit.\nThere are a lot of enemies out there.
 d0797	Ness	dialogue	meet0		無事ここを脱出するために\n君たちＥＯの力を借りているんだ	I've been borrowing the power of\nEOs like you so I can get out safely.
-d0798	Mike	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]それで兄貴も	I get it[0000].[0000].[0000].so that's why Bro's with you.
+d0798	Mike	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]それで兄貴も	I get it[0000].[0000].[0000]. so that's why Bro's with you.
 d0799	Ness	dialogue	meet0		君は何の能力者？	What's your ability?
 d0800	Mike	dialogue	meet0		マップ[0000]・[0000]・[0000]・[0000]\n遠隔透視の能力者だ	Map[0000].[0000].[0000]. It's a remote viewing ability.
 d0801	Mike	dialogue	meet0		俺も連れて行ってくれ、\n奴らに仕返ししてやりたいんだ	Take me with you, too.\nI wanna pay those guys back.
-d0802	Mike	dialogue	meet0		ありがとう[0000]・[0000]・[0000]・[0000]感謝するぜ	Thanks[0000].[0000].[0000].I owe you one.
+d0802	Mike	dialogue	meet0		ありがとう[0000]・[0000]・[0000]・[0000]感謝するぜ	Thanks[0000].[0000].[0000]. I owe you one.
 d0803	Ness	dialogue	meet0		すまないが連れて行けない	Sorry, but I can't take you with me.
 d0804	Mike	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]\nしかたない、あきらめるさ	Yeah[0000].[0000].[0000]. Guess that's it for me, then.
 d0805	Thomas	dialogue	meet0		マイク、死ぬなよ[0000]・[0000]・[0000]・[0000]	Mike, don't you die[0000].[0000].[0000].
 d0806	Mike	dialogue	meet1		もう一度俺にチャンスをくれるのか[0000]・[0000]・[0000]・[0000]	You're giving me another chance[0000].[0000].[0000].?
-d0807	Mike	dialogue	meet1		ありがとう[0000]・[0000]・[0000]・[0000]感謝するぜ	Thanks[0000].[0000].[0000].I owe you one.
+d0807	Mike	dialogue	meet1		ありがとう[0000]・[0000]・[0000]・[0000]感謝するぜ	Thanks[0000].[0000].[0000]. I owe you one.
 d0808	Mike	dialogue	meet1		そうか[0000]・[0000]・[0000]・[0000]\nしかたない、あきらめるさ	Yeah[0000].[0000].[0000]. Guess that's it for me, then.
-d0809	Mike	dialogue	talk0		やるじゃねぇか[0000]・[0000]・[0000]・[0000]凄いぜお前	Not bad at all[0000].[0000].[0000].you're awesome, man.
+d0809	Mike	dialogue	talk0		やるじゃねぇか[0000]・[0000]・[0000]・[0000]凄いぜお前	Not bad at all[0000].[0000].[0000]. you're awesome, man.
 d0810	Mike	dialogue	talk1		へぇ、さすがだな見直したよ	Heh, that's what I'm talking about.\nI had you all wrong.
 d0811	Mike	dialogue	talk2		俺の命はお前にかかってるんだ、\n頑張ってくれよ	My life's riding on you, so give it all you've got.
 d0812	Mike	dialogue	talk3		ふぅ～、ひやひやするぜ[0000]・[0000]・[0000]・[0000]	Phewww, you had me sweating there[0000].[0000].[0000].
 d0813	Mike	dialogue	talk4		ほぅ、凄いねぇ	Whoa, that's really something.
-d0814	Mike	dialogue	talk5		やるじゃねぇか[0000]・[0000]・[0000]・[0000]凄いぜお前	Not bad at all[0000].[0000].[0000].you're awesome, man.
+d0814	Mike	dialogue	talk5		やるじゃねぇか[0000]・[0000]・[0000]・[0000]凄いぜお前	Not bad at all[0000].[0000].[0000]. you're awesome, man.
 d0815	Mike	dialogue	talk8		ふぅ～、ひやひやするぜ[0000]・[0000]・[0000]・[0000]	Phewww, you had me sweating there[0000].[0000].[0000].

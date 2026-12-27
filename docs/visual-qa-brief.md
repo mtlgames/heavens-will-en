@@ -28,12 +28,16 @@ Not a bug, `ok`:
   heading like MISSION SELECT at the top edge);
 - small differences in the background, a character's pose, the clock, a blinking cursor or a pulsing glow: the two sides
   are two runs, not one;
+- dialogue: the blue page arrow comes right after the last letter, close to it, on both sides; an issue only when it
+  covers a letter;
 - dialogue: the second balloon on the screen may show behind or beside the wanted one, dimmed; the upper and the lower
   balloon have different shapes, and the English line can be in the other one than the Japanese line;
 - dialogue: one line can be spoken in several places of the story, and a sentence can go on in the next line (it then ends
   with no full stop, a comma or a dash in the Japanese too);
 - movies: the English box holds the whole sentence where the Japanese may still be typing or be split differently; a second
   box may be empty because its own line comes a moment later (its own row shows it filled);
+- rows named `movie_...` are shot in the middle of a movie: the English there is still being typed and can stop after any
+  letter (the same line is judged whole on a `movies/` sheet);
 - kana under the HEAVEN'S WILL logo are removed in English on purpose; notes painted on a portrait too;
 - "Toby" is called "Beat" in his own introduction, as in the original; the mark "™" is wanted;
 - text the original already has in English, with its own spelling and style ("MISSION SELECT", "CLEAR RANK",

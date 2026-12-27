@@ -66,6 +66,16 @@ def ink(size, text, name, points, at, anchor="ls"):
     return layer
 
 
+def cross(layer, x, base):
+    """The × button's mark as large as the game's own: the font's is a small multiplication sign."""
+    big = Image.new("L", (40, 40), 0)
+    for ends in ((3, 3, 36, 36), (36, 3, 3, 36)):
+        ImageDraw.Draw(big).line(ends, fill=255, width=5)
+    mark = Image.new("L", layer.size, 0)
+    mark.paste(big.resize((10, 10), Image.BOX), (x, base - 10))
+    return Image.fromarray(np.maximum(np.array(layer), np.array(mark)))
+
+
 def lay(pic, coverage, colour=WHITE):
     """Ink over a picture, the way each works: on a clear ground alpha is the coverage and colour stays pure."""
     top = Image.merge("RGBA", (*(Image.new("L", pic.size, c) for c in colour), coverage))
@@ -86,6 +96,9 @@ def write(pic, rect, text, style, centred):
         if width > w or first + n * pitch > h:
             raise ValueError(f"{line!r} ({width:.0f} px) does not fit {rect}")
         at = (x + (w - round(width)) // 2 if centred else x + 1, y + first + n * pitch)
+        if line.startswith("×"):
+            total = cross(total, at[0], at[1])
+            line, at = line[1:], (at[0] + 10, at[1])
         total = Image.fromarray(np.maximum(np.array(total), np.array(ink(pic.size, line, name, points, at))))
     if edge:
         pic = lay(pic, total.filter(ImageFilter.MaxFilter(3)).point(lambda v: v * 3 // 4), (0, 0, 0))

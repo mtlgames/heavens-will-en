@@ -2,11 +2,11 @@ id	speaker	box	scene	max	jp	en
 d0723	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
 d0724	Erica	dialogue	meet0		私はＴＨＸ９１９１\nエリカです	I'm THX9191, Erica.
 d0725	Erica	dialogue	meet0		あなたも私達と同じＥＯなの[0000]・[0000]・[0000]・[0000]？	Are you an EO, the same as us[0000].[0000].[0000].?
-d0726	Ness	dialogue	meet0		僕はＥＯじゃない[0000]・[0000]・[0000]・[0000]普通の人間だよ。\n何故ここに連れてこられたかはわからないんだ	I'm not an EO[0000].[0000].[0000].just an ordinary person.\nI don't know why I was brought here.
+d0726	Ness	dialogue	meet0		僕はＥＯじゃない[0000]・[0000]・[0000]・[0000]普通の人間だよ。\n何故ここに連れてこられたかはわからないんだ	I'm not an EO[0000].[0000].[0000]. just an ordinary person.\nI don't know why I was brought here.
 d0727	Erica	dialogue	meet0		ゲームのために連れてこられたのね	You were brought here for\nthe game, weren't you?
 d0728	Ness	dialogue	meet0		知ってるの[0000]・[0000]・[0000]・[0000]？	You know about it[0000].[0000].[0000].?
 d0729	Ness	dialogue	meet0		このサバイバルゲームの事を、\nバタフライっていう男の事を？	About this survival game,\nand a man called Butterfly?
-d0730	Erica	dialogue	meet0		バタフライ[0000]・[0000]・[0000]・[0000]知らないわ	Butterfly[0000].[0000].[0000].I don't know him.
+d0730	Erica	dialogue	meet0		バタフライ[0000]・[0000]・[0000]・[0000]知らないわ	Butterfly[0000].[0000].[0000]. I don't know him.
 d0731	Erica	dialogue	meet0		たぶんそれは何かの\n実験プロジェクトのための名前よ[0000]・[0000]・[0000]・[0000]	That's probably a name for some\nkind of experimental project[0000].[0000].[0000].
 d0732	Ness	dialogue	meet0		実験プロジェクト[0000]・[0000]・[0000]・[0000]	An experimental project[0000].[0000].[0000].
 d0733	Erica	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]\nここを支配しているのはドクター・メンゲレよ	Yes[0000].[0000].[0000]. The one who rules this place is Dr. Mengele.
@@ -14,11 +14,11 @@ d0734	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ドクター・メ�
 d0735	Erica	dialogue	meet0		怖い人よ[0000]・[0000]・[0000]・[0000]\nきっと今もここを見張っているわ。	He's a frightening man[0000].[0000].[0000].\nI'm sure he's watching this place even now.
 d0736	Erica	dialogue	meet0		ネス、私を一緒に連れて行って下さい	Ness, please take me with you.
 d0737	Erica	dialogue	meet0		私はソードレッドの能力者です。\nあなたの力になります	I have the Sword Red ability. I'll help you.
-d0738	Erica	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]\nあなたは[0000]・[0000]・[0000]・[0000]誰？	You[0000].[0000].[0000]. Who[0000].[0000].[0000].are you?
+d0738	Erica	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]\nあなたは[0000]・[0000]・[0000]・[0000]誰？	You[0000].[0000].[0000]. Who[0000].[0000].[0000]. are you?
 d0739	Erica	dialogue	meet0		はっ、姉さん[0000]・[0000]・[0000]・[0000]	Oh! Sis[0000].[0000].[0000].
 d0740	Sally	dialogue	meet0		無事で良かった	I'm so glad you're safe.
-d0741	Erica	dialogue	meet0		姉さん[0000]・[0000]・[0000]・[0000]よかった。\n無事だったのね	Sis[0000].[0000].[0000].thank goodness. You're all right.
-d0742	Sally	dialogue	meet0		エリカ[0000]・[0000]・[0000]・[0000]ほんとうによかった	Erica[0000].[0000].[0000].I'm so very glad.
+d0741	Erica	dialogue	meet0		姉さん[0000]・[0000]・[0000]・[0000]よかった。\n無事だったのね	Sis[0000].[0000].[0000]. thank goodness. You're all right.
+d0742	Sally	dialogue	meet0		エリカ[0000]・[0000]・[0000]・[0000]ほんとうによかった	Erica[0000].[0000].[0000]. I'm so very glad.
 d0743	Erica	dialogue	meet0		死体を入れる袋を見て、\nあの中に姉さんが入れられていたらと[0000]・[0000]・[0000]・[0000]	Whenever I saw a body bag,\nI'd think, "What if Sis is in there[0000].[0000].[0000].?"
 d0744	Erica	dialogue	meet0		いつもそんなことを考えて、\n不安で悲しかった	I couldn't stop thinking about it.\nI was so scared, and it hurt so much.
 d0745	Ness	dialogue	meet0		死体袋[0000]・[0000]・[0000]・[0000]	Body bags[0000].[0000].[0000].
@@ -28,15 +28,15 @@ d0748	Ness	dialogue	meet0		何てひどい事を[0000]・[0000]・[0000]・[0000
 d0749	Erica	dialogue	meet0		私、このままここで殺されるのはイヤ！	I don't want to stay here and be killed like this!
 d0750	Erica	dialogue	meet0		ネス、私にはソードレッドの能力があります。\n私を姉と一緒に連れて行って下さい	Ness, I have the Sword Red ability. Please take\nme with you, too, so I can be with my sister.
 d0751	Ness	dialogue	meet0		すみませんが、\n一緒に連れて行くことはできません	Sorry, but I can't take you with me.
-d0752	Erica	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]わかりました	I see[0000].[0000].[0000].all right.
+d0752	Erica	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]わかりました	I see[0000].[0000].[0000]. all right.
 d0753	Sally	dialogue	meet0		エリカ、無事を祈っているわ	Erica, I'll be praying for your safety.
 d0754	Erica	dialogue	meet1		戻ってきてくれたんですか？\n私も連れて行って下さい	You came back for me? Please take me with you.
-d0755	Erica	dialogue	meet1		そう[0000]・[0000]・[0000]・[0000]わかりました	I see[0000].[0000].[0000].all right.
+d0755	Erica	dialogue	meet1		そう[0000]・[0000]・[0000]・[0000]わかりました	I see[0000].[0000].[0000]. all right.
 d0756	Erica	dialogue	talk0		本当に、無事でよかった[0000]・[0000]・[0000]・[0000]	I'm truly glad you're safe[0000].[0000].[0000].
 d0757	Erica	dialogue	talk1		落ち着いていきましょう	Let's stay calm and take it steady.
 d0758	Erica	dialogue	talk2		みんな一緒に無事脱出できるといいですね[0000]・[0000]・[0000]・[0000]	I hope we can all make it out safely together[0000].[0000].[0000].
-d0759	Erica	dialogue	talk3		あなたは凄い人です[0000]・[0000]・[0000]・[0000]期待してます	You're an amazing person[0000].[0000].[0000].I'm counting on you.
+d0759	Erica	dialogue	talk3		あなたは凄い人です[0000]・[0000]・[0000]・[0000]期待してます	You're an amazing person[0000].[0000].[0000]. I'm counting on you.
 d0760	Erica	dialogue	talk4		私達を守ってくれてありがとう	Thank you for protecting us.
 d0761	Erica	dialogue	talk5		本当に、無事でよかった[0000]・[0000]・[0000]・[0000]	I'm truly glad you're safe[0000].[0000].[0000].
 d0762	Erica	dialogue	talk7		みんな一緒に無事脱出できるといいですね[0000]・[0000]・[0000]・[0000]	I hope we can all make it out safely together[0000].[0000].[0000].
-d0763	Erica	dialogue	talk8		あなたは凄い人です[0000]・[0000]・[0000]・[0000]期待してます	You're an amazing person[0000].[0000].[0000].I'm counting on you.
+d0763	Erica	dialogue	talk8		あなたは凄い人です[0000]・[0000]・[0000]・[0000]期待してます	You're an amazing person[0000].[0000].[0000]. I'm counting on you.

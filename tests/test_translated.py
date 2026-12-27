@@ -14,6 +14,7 @@ import check_translated  # noqa: E402
 import conversations as talk  # noqa: E402
 import extract  # noqa: E402
 import gametext  # noqa: E402
+import movietext  # noqa: E402
 import stills  # noqa: E402
 
 needs_dump = pytest.mark.skipif(not build.ISO.exists(), reason="needs the dump")
@@ -32,6 +33,14 @@ def pictures(key, monkeypatch, without=()):
     part = drawn()
     monkeypatch.undo()
     return stills.picture(data), whole, part
+
+
+def test_a_space_follows_an_ellipsis_and_it_has_three_dots():
+    texts = [(row["id"], row["en"]) for rows in gametext.read_script().values() for row in rows]
+    texts += [(row["id"], row["en"]) for name in movietext.STORY for row in movietext.rows(name)]
+    for name, text in texts:
+        text = (text or "").replace("[0000]", "").replace("\\n", "\n")
+        assert not re.search(r"[A-Za-z]\.\.\.[A-Za-z]|\.{4}", text), name
 
 
 @needs_dump

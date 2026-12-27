@@ -1,21 +1,21 @@
 id	speaker	box	scene	max	jp	en
 d1122	Thomas	dialogue	meet0		お前[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
-d1123	Thomas	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]分かっている。\n始まったんだろ、実験の仕上げが	Yeah[0000].[0000].[0000].I know. It's started, hasn't it?\nThe final stage of the experiment.
+d1123	Thomas	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]分かっている。\n始まったんだろ、実験の仕上げが	Yeah[0000].[0000].[0000]. I know. It's started, hasn't it?\nThe final stage of the experiment.
 d1124	Ness	dialogue	meet0		知っているの？\nサバイバルゲームの目的を？	You know about it? What the survival game is for?
 d1125	Ness	dialogue	meet0		実験の仕上げって、\nなんですか！	What do you mean, the final\nstage of the experiment!?
 d1126	Thomas	dialogue	meet0		俺も詳しくは知らない	I don't know the details either.
 d1127	Thomas	dialogue	meet0		ここの科学者の連中が\nそんな事を話していたのさ	The scientists here were talking\nabout something like that.
 d1128	Ness	dialogue	meet0		科学者[0000]・[0000]・[0000]・[0000]	Scientists[0000].[0000].[0000].
 d1129	Thomas	dialogue	meet0		お前が死ぬとフロアー全体にガスが注入されて\n俺たち全員も死ぬらしい	If you die, they pump gas into the whole floor,\nand all of us die too. That's what I heard.
-d1130	Ness	dialogue	meet0		うん[0000]・[0000]・[0000]・[0000]\n僕には各フロアーにいられる時間が\n決まっているんだ	Yeah[0000].[0000].[0000].I only get so much time on each floor.
+d1130	Ness	dialogue	meet0		うん[0000]・[0000]・[0000]・[0000]\n僕には各フロアーにいられる時間が\n決まっているんだ	Yeah[0000].[0000].[0000]. I only get so much time on each floor.
 d1131	Ness	dialogue	meet0		その時間が過ぎれば僕は死ぬし、\nそうでなくても化け物達が僕を襲ってくる	If that time runs out, I die. And even\nbefore that, the monsters come after me.
 d1132	Ness	dialogue	meet0		奴らを倒して進む以外\nもう生きる道が無いんだ	Beating them and moving on is\nthe only way left for me to live.
 d1133	Thomas	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]	I see[0000].[0000].[0000].
 d1134	Thomas	dialogue	meet0		なら俺も連れて行ってくれ。\nここで黙って死ぬよりいいぜ	Then take me with you, too.\nIt beats sitting here and dying quietly.
 d1135	Thomas	dialogue	meet0		さぁな[0000]・[0000]・[0000]・[0000]	Who knows[0000].[0000].[0000].
 d1136	Mike	dialogue	meet0		兄貴[0000]・[0000]・[0000]・[0000]！	Bro[0000].[0000].[0000].!
-d1137	Thomas	dialogue	meet0		マイク[0000]・[0000]・[0000]・[0000]\n生きていたのか	Mike[0000].[0000].[0000].You're alive?
-d1138	Mike	dialogue	meet0		兄貴こそ[0000]・[0000]・[0000]・[0000]無事でよかったよ	You're alive too, Bro[0000].[0000].[0000].Man, am I glad you're okay.
+d1137	Thomas	dialogue	meet0		マイク[0000]・[0000]・[0000]・[0000]\n生きていたのか	Mike[0000].[0000].[0000]. You're alive?
+d1138	Mike	dialogue	meet0		兄貴こそ[0000]・[0000]・[0000]・[0000]無事でよかったよ	You're alive too, Bro[0000].[0000].[0000]. Man, am I glad you're okay.
 d1139	Mike	dialogue	meet0		俺はもう会えないものと\nあきらめかけていた	I'd almost given up on ever seeing you again.
 d1140	Thomas	dialogue	meet0		ありがとうネス。\nマイクを連れてきてくれて	Thank you, Ness. For bringing Mike here.
 d1141	Ness	dialogue	meet0		よかったね、無事がわかって	I'm glad you're both okay.

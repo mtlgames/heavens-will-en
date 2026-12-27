@@ -1,8 +1,8 @@
 id	speaker	box	scene	max	jp	en
-d1180	Kip	dialogue	meet0		お前[0000]・[0000]・[0000]・[0000]誰だ！	You[0000].[0000].[0000].Who are you!
-d1181	Ness	dialogue	meet0		安心して[0000]・[0000]・[0000]・[0000]\n僕は敵じゃない	Don't worry[0000].[0000].[0000].I'm not your enemy.
+d1180	Kip	dialogue	meet0		お前[0000]・[0000]・[0000]・[0000]誰だ！	You[0000].[0000].[0000]. Who are you!
+d1181	Ness	dialogue	meet0		安心して[0000]・[0000]・[0000]・[0000]\n僕は敵じゃない	Don't worry[0000].[0000].[0000]. I'm not your enemy.
 d1182	Ness	dialogue	meet0		僕はネス、ここを脱出したいんだ。\nそのために君たちの力を借りたいんだ	I'm Ness. I want to escape from here,\nand I need to borrow your power to do it.
-d1183	Kip	dialogue	meet0		ここを脱出[0000]・[0000]・[0000]・[0000]。\nここを生きて出られると思っているのか？	Escape from here[0000].[0000].[0000].You think you\ncan get out of this place alive?
+d1183	Kip	dialogue	meet0		ここを脱出[0000]・[0000]・[0000]・[0000]。\nここを生きて出られると思っているのか？	Escape from here[0000].[0000].[0000]. You think you\ncan get out of this place alive?
 d1184	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]わからない	[0000].[0000].[0000].I don't know.
 d1185	Ness	dialogue	meet0		でも何もせずにこのまま\nここで死を待つよりは僕は戦いたいんだ	But I'd rather fight than sit here\ndoing nothing and wait to die.
 d1186	Kip	dialogue	meet0		相手が何か分かっているのか？	Do you even know what you're up against?
@@ -16,18 +16,18 @@ d1193	Ness	dialogue	meet0		僕の頭の中には爆弾が仕掛けられてい�
 d1194	Ness	dialogue	meet0		その場合、僕だけじゃなく\n君たちも一緒に殺されるんだ	And if that happens, it's not just me.\nAll of you will be killed too.
 d1195	Kip	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]	No[0000].[0000].[0000].
 d1196	Ness	dialogue	meet0		ここでじっとして死を待つのも構わない	If you want to stay here and\nwait to die, that's up to you.
-d1197	Ness	dialogue	meet0		でも僕は進むよ[0000]・[0000]・[0000]・[0000]\nたとえ希望が薄くても	But I'm going on[0000].[0000].[0000].Even if there's barely any hope.
-d1198	Kip	dialogue	meet0		[0000]・[0000]・[0000]・[0000]つ\n[0000]・[0000]・[0000]・[0000]つれて行ってくれ[0000]・[0000]・[0000]・[0000]	[0000].[0000].[0000].T[0000].[0000].[0000].Take me with you[0000].[0000].[0000].
+d1197	Ness	dialogue	meet0		でも僕は進むよ[0000]・[0000]・[0000]・[0000]\nたとえ希望が薄くても	But I'm going on[0000].[0000].[0000]. Even if there's barely any hope.
+d1198	Kip	dialogue	meet0		[0000]・[0000]・[0000]・[0000]つ\n[0000]・[0000]・[0000]・[0000]つれて行ってくれ[0000]・[0000]・[0000]・[0000]	[0000].[0000].[0000].T[0000].[0000].[0000]. Take me with you[0000].[0000].[0000].
 d1199	Ness	dialogue	meet0		えっ[0000]・[0000]・[0000]・[0000]	What[0000].[0000].[0000].?
-d1200	Kip	dialogue	meet0		俺[0000]・[0000]・[0000]・[0000]を連れて行ってくれ[0000]・[0000]・[0000]・[0000]	Take me[0000].[0000].[0000].Take me with you[0000].[0000].[0000].
+d1200	Kip	dialogue	meet0		俺[0000]・[0000]・[0000]・[0000]を連れて行ってくれ[0000]・[0000]・[0000]・[0000]	Take me[0000].[0000].[0000]. Take me with you[0000].[0000].[0000].
 d1201	Kip	dialogue	meet0		このまま死んでたまるか	Like hell I'm gonna die like this.
 d1202	Kip	dialogue	meet0		俺はＴＨＸ１１０９\nキップ	I'm THX1109, Kip.
 d1203	Kip	dialogue	meet0		ソードレッドの能力者だ	I have the Sword Red ability.
-d1204	Kip	dialogue	meet0		ありがとう[0000]・[0000]・[0000]・[0000]\nここで死ぬのはやっぱりごめんだ	Thanks[0000].[0000].[0000].There's no way I'm dying here.
+d1204	Kip	dialogue	meet0		ありがとう[0000]・[0000]・[0000]・[0000]\nここで死ぬのはやっぱりごめんだ	Thanks[0000].[0000].[0000]. There's no way I'm dying here.
 d1205	Kip	dialogue	meet0		[0000]・[0000]・[0000]・[0000]チクショウ	[0000].[0000].[0000].Damn it.
 d1206	Kip	dialogue	meet1		一緒に行けると解釈していいんだな？	So that means I can come with you, right?
 d1207	Ness	dialogue	meet1		ああ、一緒に行こう	Yeah, let's go together.
-d1208	Kip	dialogue	meet1		ありがとう[0000]・[0000]・[0000]・[0000]\nここで死ぬのはやっぱりごめんだ	Thanks[0000].[0000].[0000].There's no way I'm dying here.
+d1208	Kip	dialogue	meet1		ありがとう[0000]・[0000]・[0000]・[0000]\nここで死ぬのはやっぱりごめんだ	Thanks[0000].[0000].[0000]. There's no way I'm dying here.
 d1209	Kip	dialogue	meet1		[0000]・[0000]・[0000]・[0000]チクショウ	[0000].[0000].[0000].Damn it.
 d1210	Kip	dialogue	talk0		生き残れたな	We survived, huh.
 d1211	Kip	dialogue	talk1		お前、強いな	You're strong, you know that?

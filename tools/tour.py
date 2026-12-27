@@ -155,8 +155,9 @@ def play(run):
 
 
 def in_step(row):
-    """Did the screen show the frame it should? row: (movie, wanted, shown, ids, error), also as text."""
-    return abs(int(row[1]) - int(row[2])) <= 5 and float(row[4]) <= 6
+    """Did the screen show the frame it should? row: (movie, wanted, shown, ids, error), also as text. Over a still
+    or slowly scrolling picture the thumbnails tell the frame only to within a few."""
+    return abs(int(row[1]) - int(row[2])) <= 8 and float(row[4]) <= 6
 
 
 def movies(names):

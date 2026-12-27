@@ -1,7 +1,7 @@
 id	speaker	box	scene	max	jp	en
 d1499	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
 d1500	Marie	dialogue	meet0		ああっ、くそっ[0000]・[0000]・[0000]・[0000]	Aah, damn it[0000].[0000].[0000].
-d1501	Marie	dialogue	meet0		！\n[0000]・[0000]・[0000]・[0000]いよいよ私を殺しに来たの？	!\n[0000].[0000].[0000].So you've finally come to kill me?
+d1501	Marie	dialogue	meet0		！\n[0000]・[0000]・[0000]・[0000]いよいよ私を殺しに来たの？	!\n[0000].[0000].[0000]. So you've finally come to kill me?
 d1502	Ness	dialogue	meet0		違う、僕はネス	No. I'm Ness.
 d1503	Ness	dialogue	meet0		バタフライという奴に誘拐されてここで\nサバイバルゲームをやらされているんだ	Some guy called Butterfly kidnapped me,\nand he's forcing me to play a survival game here.
 d1504	Marie	dialogue	meet0		そうか、ごめん疑ったりして	Oh, I get it. Sorry I doubted you.

@@ -11,12 +11,12 @@ d0440	Ness	dialogue	meet0		この施設の事、\n何か知っていますか？
 d0441	Ben	dialogue	meet0		残念だが俺達ＥＯも実験の為の道具なのさ	Sorry, but we EOs are just\ntools for the experiments, too.
 d0442	Ben	dialogue	meet0		多くの事は知らされていないし、\n聞いても教えてくれない	There's a lot they don't tell us.\nAnd if we ask, they won't say.
 d0443	Ben	dialogue	meet0		[0000]・[0000]・[0000]・[0000]おまえ、\n本当にここから出られると思ってるか？	[0000].[0000].[0000].Hey, you really think you're getting out of here?
-d0444	Ness	dialogue	meet0		えっ[0000]・[0000]・[0000]・[0000]？\nどういう意味[0000]・[0000]・[0000]・[0000]だ	Huh[0000].[0000].[0000].? What do you[0000].[0000].[0000].mean?
+d0444	Ness	dialogue	meet0		えっ[0000]・[0000]・[0000]・[0000]？\nどういう意味[0000]・[0000]・[0000]・[0000]だ	Huh[0000].[0000].[0000].? What do you[0000].[0000].[0000]. mean?
 d0445	Ben	dialogue	meet0		聞いてみたかったのさ	Just something I wanted to ask.
 d0446	Ben	dialogue	meet0		訳もわからない[0000]・[0000]・[0000]・[0000]	What it's like, not having a clue what's going on[0000].[0000].[0000].
 d0447	Ben	dialogue	meet0		得体の知れない男に\n自分の命を握られていて[0000]・[0000]・[0000]・[0000]	Having some shady stranger\nhold your life in his hands[0000].[0000].[0000].
 d0448	Ben	dialogue	meet0		この広い建物の中を生き残れる事を信じて\n化け物相手に走り回る気分を[0000]・[0000]・[0000]・[0000]	Running around this huge place fighting monsters,\nstill convinced you'll make it out alive[0000].[0000].[0000].
-d0449	Ness	dialogue	meet0		君は何か知っているの[0000]・[0000]・[0000]・[0000]\n僕の事を[0000]・[0000]・[0000]・[0000]	Do you know something[0000].[0000].[0000].about me[0000].[0000].[0000].?
+d0449	Ness	dialogue	meet0		君は何か知っているの[0000]・[0000]・[0000]・[0000]\n僕の事を[0000]・[0000]・[0000]・[0000]	Do you know something[0000].[0000].[0000]. about me[0000].[0000].[0000].?
 d0450	Ben	dialogue	meet0		いや、残念だろうけど俺は何も知らない	Nah. Sorry to disappoint you,\nbut I don't know a thing.
 d0451	Ness	dialogue	meet0		僕は何も知らないまま\nこんなところで死ぬのは嫌だ[0000]・[0000]・[0000]・[0000]	I don't want to die in a place like this\nwithout finding out what's going on[0000].[0000].[0000].
 d0452	Ness	dialogue	meet0		僕は絶対生き残る[0000]・[0000]・[0000]・[0000]\n生きて家族や友達のところに戻るんだ	I'm going to survive, no matter what[0000].[0000].[0000].\nI'll make it back alive to my family and friends.
@@ -24,12 +24,12 @@ d0453	Ben	dialogue	meet0		俺もここで死ぬのはごめんだね	Yeah, well,
 d0454	Ben	dialogue	meet0		嫌味を言って悪かったな	Sorry for the cheap shots.
 d0455	Ben	dialogue	meet0		俺を連れて行って欲しいんだ。\nこのままここで死を待つのはまっぴらだ	I want you to take me with you.\nLike hell I'm gonna sit here and wait to die.
 d0456	Ness	dialogue	meet0		ここを脱出するために\n僕に力を貸してくれますか？	Will you lend me your power so we can escape?
-d0457	Ben	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]協力するぜ	Yeah[0000].[0000].[0000].I'll help you out.
+d0457	Ben	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]協力するぜ	Yeah[0000].[0000].[0000]. I'll help you out.
 d0458	Ness	dialogue	meet0		やっぱり止めておきます	On second thought, I'd better not.
 d0459	Ben	dialogue	meet0		へっ、そうかい。\nやっぱりね	Heh, that so? Figures.
 d0460	Ben	dialogue	meet1		何だよ、戻ってきたのかい。\n今度は本当に連れて行ってくれるのかい？	What, you came back?\nYou really taking me with you this time?
-d0461	Ben	dialogue	meet1		ああ[0000]・[0000]・[0000]・[0000]協力するぜ	Yeah[0000].[0000].[0000].I'll help you out.
-d0462	Ness	dialogue	meet1		悪いけど[0000]・[0000]・[0000]・[0000]\nやっぱり止めておきます	Sorry, but[0000].[0000].[0000].on second thought, I'd better not.
+d0461	Ben	dialogue	meet1		ああ[0000]・[0000]・[0000]・[0000]協力するぜ	Yeah[0000].[0000].[0000]. I'll help you out.
+d0462	Ness	dialogue	meet1		悪いけど[0000]・[0000]・[0000]・[0000]\nやっぱり止めておきます	Sorry, but[0000].[0000].[0000]. on second thought, I'd better not.
 d0463	Ben	dialogue	talk0		引き際が肝心だぜ	The trick is knowing when to quit.
 d0464	Ben	dialogue	talk1		無理だと思ったら逃げろよ。\n死んだら終わりだからな	If it looks hopeless, run.\nOnce you're dead, it's over.
 d0465	Ben	dialogue	talk2		あんたがいれば怖いものなしってか	So with you around, we've\ngot nothing to fear, is that it?

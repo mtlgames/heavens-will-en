@@ -1,10 +1,10 @@
 id	speaker	box	scene	max	jp	en
-d1073	Nio	dialogue	meet0		ぬぅ[0000]・[0000]・[0000]・[0000]お前は誰だ？	Mrgh[0000].[0000].[0000].Who're you?
-d1074	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]\nあなたも能力者ですね？	I'm Ness[0000].[0000].[0000].You have an ability too, don't you?
-d1075	Nio	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]そうだ	Yeah[0000].[0000].[0000].I do.
+d1073	Nio	dialogue	meet0		ぬぅ[0000]・[0000]・[0000]・[0000]お前は誰だ？	Mrgh[0000].[0000].[0000]. Who're you?
+d1074	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]\nあなたも能力者ですね？	I'm Ness[0000].[0000].[0000]. You have an ability too, don't you?
+d1075	Nio	dialogue	meet0		ああ[0000]・[0000]・[0000]・[0000]そうだ	Yeah[0000].[0000].[0000]. I do.
 d1076	Nio	dialogue	meet0		俺の名前はニオ。\nショックウェーブブルーの能力者だ	Name's Nio. I have the Shock Wave Blue ability.
-d1077	Nio	dialogue	meet0		お前[0000]・[0000]・[0000]・[0000]なんだ、\n俺を殺しにきたのか？	You[0000].[0000].[0000].What, you here to kill me?
-d1078	Ness	dialogue	meet0		ち[0000]・[0000]・[0000]・[0000]違います	N[0000].[0000].[0000].No, I'm not.
+d1077	Nio	dialogue	meet0		お前[0000]・[0000]・[0000]・[0000]なんだ、\n俺を殺しにきたのか？	You[0000].[0000].[0000]. What, you here to kill me?
+d1078	Ness	dialogue	meet0		ち[0000]・[0000]・[0000]・[0000]違います	N[0000].[0000].[0000]. No, I'm not.
 d1079	Ness	dialogue	meet0		僕はあなた達、\nＥＯの力を貸して欲しいんです	I want you EOs to lend me your power.
 d1080	Nio	dialogue	meet0		俺たちの[0000]・[0000]・[0000]・[0000]	Our power[0000].[0000].[0000].
 d1081	Ness	dialogue	meet0		ここを脱出したいんです	I want to escape from here.
@@ -14,11 +14,11 @@ d1084	Nio	dialogue	meet0		俺たちの命もか[0000]・[0000]・[0000]・[0000]
 d1085	Nio	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]このままここにいても\nどうせいつか殺されるに決まってる	Yeah[0000].[0000].[0000]. If I stay here,\nthey'll kill me sooner or later.
 d1086	Nio	dialogue	meet0		俺をここから出してくれれば、\nお前に協力してやってもいいぜ	Get me out of here and I'll give you a hand.
 d1087	Ness	dialogue	meet0		ここを脱出するために\n僕に力を貸してくれませんか？	Will you please lend me your\npower so we can escape?
-d1088	Nio	dialogue	meet0		わかった[0000]・[0000]・[0000]・[0000]まかせておけ	Got it[0000].[0000].[0000].Leave it to me.
+d1088	Nio	dialogue	meet0		わかった[0000]・[0000]・[0000]・[0000]まかせておけ	Got it[0000].[0000].[0000]. Leave it to me.
 d1089	Ness	dialogue	meet0		すみませんが今は連れて行けません	Sorry, but I can't take you with me. Not now.
 d1090	Nio	dialogue	meet0		そうか、仕方ない[0000]・[0000]・[0000]・[0000]	I see. Can't be helped[0000].[0000].[0000].
 d1091	Nio	dialogue	meet1		どうした、何故戻ってきたんだ？\n俺の力が必要か？	What's up? Why'd you come back?\nYou need my power?
-d1092	Nio	dialogue	meet1		わかった[0000]・[0000]・[0000]・[0000]まかせておけ	Got it[0000].[0000].[0000].Leave it to me.
+d1092	Nio	dialogue	meet1		わかった[0000]・[0000]・[0000]・[0000]まかせておけ	Got it[0000].[0000].[0000]. Leave it to me.
 d1093	Nio	dialogue	meet1		そうか、仕方ない[0000]・[0000]・[0000]・[0000]	I see. Can't be helped[0000].[0000].[0000].
 d1094	Nio	dialogue	talk0		お前強いな。\nなかなかのもんだぜ	You're strong. Not bad at all.
 d1095	Nio	dialogue	talk1		ガンガンいこうぜ	Let's go at 'em, full force.

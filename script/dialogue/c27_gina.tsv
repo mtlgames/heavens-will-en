@@ -1,6 +1,6 @@
 id	speaker	box	scene	max	jp	en
 d0850	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
-d0851	Gina	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]誰[0000]・[0000]・[0000]・[0000]？	Who[0000].[0000].[0000].are you[0000].[0000].[0000].?
+d0851	Gina	dialogue	meet0		あなた[0000]・[0000]・[0000]・[0000]誰[0000]・[0000]・[0000]・[0000]？	Who[0000].[0000].[0000]. are you[0000].[0000].[0000].?
 d0852	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	I'm Ness[0000].[0000].[0000].
 d0853	Gina	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]\nあなたここで何をしてるの？	Ness[0000].[0000].[0000]. What are you doing here?
 d0854	Ness	dialogue	meet0		バタフライって男[0000]・[0000]・[0000]・[0000]\nわかるかい？	A man called Butterfly[0000].[0000].[0000]. Do you know him?

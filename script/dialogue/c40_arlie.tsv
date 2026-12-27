@@ -1,7 +1,7 @@
 id	speaker	box	scene	max	jp	en
 d1275	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
 d1276	Arlie	dialogue	meet0		私を殺しに来たの[0000]・[0000]・[0000]・[0000]？	Have you come to kill me[0000].[0000].[0000].?
-d1277	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]\n僕は君たちの力を貸して欲しいんだ	No[0000].[0000].[0000].I want you all to lend me your power.
+d1277	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]\n僕は君たちの力を貸して欲しいんだ	No[0000].[0000].[0000]. I want you all to lend me your power.
 d1278	Arlie	dialogue	meet0		私達の力[0000]・[0000]・[0000]・[0000]	Our power[0000].[0000].[0000].
 d1279	Ness	dialogue	meet0		違うよ[0000]・[0000]・[0000]・[0000]	No, I haven't[0000].[0000].[0000].
 d1280	Arlie	dialogue	meet0		あなたの側にいる人	The person at your side.
@@ -10,12 +10,12 @@ d1282	Arlie	dialogue	meet0		もう私は用済みって事じゃないの	So doe
 d1283	Ness	dialogue	meet0		違う[0000]・[0000]・[0000]・[0000]！	No[0000].[0000].[0000].!
 d1284	Ness	dialogue	meet0		僕はネス[0000]・[0000]・[0000]・[0000]	I'm Ness[0000].[0000].[0000].
 d1285	Ness	dialogue	meet0		無理やり化け物達を相手に\nここでサバイバルゲームをさせられているんだ	I'm being forced to play a survival\ngame here, against monsters.
-d1286	Ness	dialogue	meet0		ここを脱出したいんです[0000]・[0000]・[0000]・[0000]\nでも僕だけでは無理なんです	I want to escape from\nhere[0000].[0000].[0000].But I can't do it alone.
+d1286	Ness	dialogue	meet0		ここを脱出したいんです[0000]・[0000]・[0000]・[0000]\nでも僕だけでは無理なんです	I want to escape from here[0000].[0000].[0000].\nBut I can't do it alone.
 d1287	Arlie	dialogue	meet0		本当にここを脱出できると思うの？	Do you really think you can escape from here?
 d1288	Ness	dialogue	meet0		わかりません。\nでも僕は最後まであきらめるつもりはありません	I don't know. But I'm going to\nsee this through. I won't give up.
 d1289	Arlie	dialogue	meet0		信じてるのね	You really believe it.
 d1290	Arlie	dialogue	meet0		ＥＯのみんなは\nここを出る事をあきらめてるから\n私もそうなんだと思ってたの	All the EOs have given up on getting\nout of here, so I thought I had, too.
-d1291	Arlie	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]私をここから出して下さい。\nあなたの力になります	Ness[0000].[0000].[0000].Please let me out of here.\nI'll lend you my power.
+d1291	Arlie	dialogue	meet0		ネス[0000]・[0000]・[0000]・[0000]私をここから出して下さい。\nあなたの力になります	Ness[0000].[0000].[0000]. Please let me out of here.\nI'll lend you my power.
 d1292	Arlie	dialogue	meet0		私はＴＨＸ３０００\nアーリー	I'm THX3000, Arlie.
 d1293	Arlie/Kokoro	dialogue	meet0		マップの能力者です	I have the Map ability.
 d1294	Arlie	dialogue	meet0		ありがとう。\n喜んで力を貸します	Thank you. I'll gladly lend you my power.

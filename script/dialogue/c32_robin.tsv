@@ -20,13 +20,13 @@ d1059	Ness	dialogue	meet0		うん[0000]・[0000]・[0000]・[0000]	Yeah[0000].[0
 d1060	Robin	dialogue	meet0		なら、私も連れて行って。\n私の能力はマップよ	Then take me with you, too. My ability is Map.
 d1061	Ness	dialogue	meet0		分かった	All right.
 d1062	Ness	dialogue	meet0		すまないが連れていけない	Sorry, but I can't take you with me.
-d1063	Robin	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]仕方ないわ	I see[0000].[0000].[0000].It can't be helped.
-d1064	Robin	dialogue	meet1		戻ってくれたの[0000]・[0000]・[0000]・[0000]\n今度こそ連れて行ってくれるのかしら？	You came back[0000].[0000].[0000].Will you take\nme with you this time, I wonder?
-d1065	Robin	dialogue	meet1		そう[0000]・[0000]・[0000]・[0000]仕方ないわ	I see[0000].[0000].[0000].It can't be helped.
+d1063	Robin	dialogue	meet0		そう[0000]・[0000]・[0000]・[0000]仕方ないわ	I see[0000].[0000].[0000]. It can't be helped.
+d1064	Robin	dialogue	meet1		戻ってくれたの[0000]・[0000]・[0000]・[0000]\n今度こそ連れて行ってくれるのかしら？	You came back[0000].[0000].[0000]. Will you take\nme with you this time, I wonder?
+d1065	Robin	dialogue	meet1		そう[0000]・[0000]・[0000]・[0000]仕方ないわ	I see[0000].[0000].[0000]. It can't be helped.
 d1066	Robin	dialogue	talk0		ありえない強さね	Your strength is unbelievable.
 d1067	Robin	dialogue	talk1		このまま無事で済むとは思えないわ\n油断しないでね	I doubt we'll stay unharmed\nfor long. Don't get careless.
 d1068	Robin	dialogue	talk2		あなたの事期待してるわ	I have high hopes for you.
-d1069	Robin	dialogue	talk3		死なないでね[0000]・[0000]・[0000]・[0000]\n生きてここから出ましょう	Don't die[0000].[0000].[0000].Let's get out of here alive.
-d1070	Robin	dialogue	talk4		あきらめないでね[0000]・[0000]・[0000]・[0000]\n私もあきらめない	Don't give up[0000].[0000].[0000].I won't give up either.
-d1071	Robin	dialogue	talk8		死なないでね[0000]・[0000]・[0000]・[0000]\n生きてここから出ましょう	Don't die[0000].[0000].[0000].Let's get out of here alive.
-d1072	Robin	dialogue	talk9		あきらめないでね[0000]・[0000]・[0000]・[0000]\n私もあきらめない	Don't give up[0000].[0000].[0000].I won't give up either.
+d1069	Robin	dialogue	talk3		死なないでね[0000]・[0000]・[0000]・[0000]\n生きてここから出ましょう	Don't die[0000].[0000].[0000]. Let's get out of here alive.
+d1070	Robin	dialogue	talk4		あきらめないでね[0000]・[0000]・[0000]・[0000]\n私もあきらめない	Don't give up[0000].[0000].[0000]. I won't give up either.
+d1071	Robin	dialogue	talk8		死なないでね[0000]・[0000]・[0000]・[0000]\n生きてここから出ましょう	Don't die[0000].[0000].[0000]. Let's get out of here alive.
+d1072	Robin	dialogue	talk9		あきらめないでね[0000]・[0000]・[0000]・[0000]\n私もあきらめない	Don't give up[0000].[0000].[0000]. I won't give up either.

@@ -2,8 +2,8 @@ id	speaker	box	image	rect	style	jp	en
 g0001		label	000_0	230 3 200 91	help	L ボタンで EOに指示を出す\n事が出来ます。\nFollowで追従、Stopで停止\nの指示を与えます。	L Button: Give an order.\nFollow makes the EO come\nwith you. Stop makes them\nwait where they are.
 g0002		label	000_0	230 99 184 66	help	R ボタンで「Releace」。\nEOをメンバーから外す事が\n出来ます。	R Button: “Release.”\nThis removes the EO\nfrom your team.
 g0003		label	000_0	98 194 126 21	help	× ボタン：移動	× Button: Move
-g0004		label	000_0	226 170 140 30	help	× ボタン：EOと会話	× Button: Talk to EO
-g0005		label	000_0	224 201 136 30	help	× ボタン：階を脱出	× Button: Leave floor
+g0004		label	000_0	226 174 140 24	help	× ボタン：EOと会話	× Button: Talk to EO
+g0005		label	000_0	224 206 136 22	help	× ボタン：階を脱出	× Button: Exit floor
 g0006		label	257_0 259_80A00	8 138 208 34	prompt center	現在のプレイを中断し\nミッションをやり直しますか ？	Abandon this attempt and\nretry the mission?
 g0007		label	257_0 259_80A00	5 180 216 33	prompt center	ミッションエリアセレクト画面に\n戻りますか？	Return to the\nmission area select screen?
 g0008		label	257_0 259_80A00	28 220 168 33	prompt center	ミッションを開始します。\nよろしいですか？	The mission will start.\nIs that all right?
@@ -25,7 +25,7 @@ g0021		label	259_40500	158 26 44 17	cell center	レベル	LEVEL
 g0022		label	259_40500	208 26 44 17	cell center	攻撃	ATTACK
 g0023		label	259_40500	256 26 47 17	cell center	補正値	BONUS
 g0024		label	259_40500	17 160 104 10	status	アイテムレベル	ITEM LEVEL
-g0025		label	259_40500	219 163 99 11	status	ロック解除キー	UNLOCK KEYS
+g0025		label	259_40500	219 163 99 11	status center	ロック解除キー	UNLOCK KEYS
 g0026		label	259_C0F00	144 161 238 34	prompt center	この階を脱出して\n現在のミッションを終了しますか？	Leave this floor and\nend the current mission?
 g0027		label	261_0	93 88 300 56	arcs	ヘブンズ ウィル	-
 g0028		label	271_0	1 1 63 62	mark center	おや	HOST
