@@ -17,6 +17,12 @@
   (`pyeboot.sign(elf, out, "1")`) and a zeroed BOOT.BIN booted to the title with the band showing. Only the files
   seen up to the title are proven to load after moving; the identity build (phase 3) and QA cover the rest.
 
+## Repacking (`tools/build.py`; verified: `tests/test_identity.py`)
+- `data.dat` is reproduced by its table and files alone: the table region is zero after the last row, every file's
+  sector padding is zero, and the first file starts at sector 8.
+- `tools/iso9660.py` (the skill's) rewrites a file in place, or appends it to the image if it needs more sectors. With
+  unchanged bytes the image is the dump, byte for byte.
+
 ## Executable
 - `SYSDIR/BOOT.BIN` is the plain ELF (2,114,148 bytes); `EBOOT.BIN` is the same program encrypted (`~PSP`). Equality is
   verified: `pyeboot.decrypt(src_path, dst_path)` gives BOOT.BIN byte for byte.

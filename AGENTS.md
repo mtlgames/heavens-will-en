@@ -5,7 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Unpack:   `python -X utf8 "$(python tools/skill.py)/scripts/iso9660.py" x "rom/Heavens Will.iso" work/iso`, then `python -X utf8 tools/datfile.py x work/dat`
-- Build:    `python -X utf8 tools/build.py`    -> build/heavens-will_en.iso (checks the dump against `rom.sha1` first)
+- Build:    `python -X utf8 tools/build.py`    -> build/heavens-will_en.iso (checks the dump against `rom.sha1` first; `--identity`: no edits, must equal the dump)
 - Check:    `python -X utf8 tools/check.py`    (tests; the pre-commit hook runs this)
 - Recon:    `python -X utf8 tools/check_recon.py` (phase 1; needs `gim.py scan work/dat --out work/gim`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/heavens-will_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on NEW GAME / LOAD GAME)

@@ -32,6 +32,28 @@ def names(elf):
     return [m.group(1).decode("ascii") for m in re.finditer(rb"(data/[\x21-\x7e]+)\0", elf)]
 
 
+def pack(blobs, head_sectors):
+    """A data.dat image from the files' bytes in table order: the table, then each file padded to a sector. The table
+    keeps head_sectors sectors (the original's first file offset) unless more entries need more."""
+    head_sectors = max(head_sectors, -(-len(blobs) * 8 // SECTOR))
+    out = bytearray(head_sectors * SECTOR)
+    for i, blob in enumerate(blobs):
+        struct.pack_into("<II", out, i * 8, len(out) // SECTOR, len(blob))
+        out += blob
+        out += bytes(-len(blob) % SECTOR)
+    return out
+
+
+def unpack(f):
+    """(files' bytes in table order, head_sectors) of the data.dat open at f."""
+    rows = table(f)
+    blobs = []
+    for sector, size in rows:
+        f.seek(sector * SECTOR)
+        blobs.append(f.read(size))
+    return blobs, rows[0][0]
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "list"
     found = names(ELF.read_bytes())
