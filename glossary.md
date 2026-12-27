@@ -51,7 +51,7 @@ Card numbers match `c_statusNNN.gim` and `script/dialogue/cNN_*.tsv`; most subje
 | ジーナ | Gina |  | 27, female | |
 | ノア | Noah |  | 28, male | |
 | ヘレン | Helen |  | 29, female | |
-| ギャレット | Garrett |  | 30, male | |
+| ギャレット | Garrett |  | 30, male, talks in a feminine, teasing way | |
 | ジョル | Jor |  | 31, male | |
 | ロビン | Robin |  | 32, female | |
 | ニオ | Nio |  | 33, male | |

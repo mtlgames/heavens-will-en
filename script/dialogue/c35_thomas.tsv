@@ -25,13 +25,13 @@ d1144	Thomas	dialogue	meet0		マップの能力者さ	I have the Map ability.
 d1145	Thomas	dialogue	meet0		ここから出れるなら協力は惜しまないよ	If I can get out of here, I'll help however I can.
 d1146	Ness	dialogue	meet0		すまないが一緒に行くことはできない	Sorry, but I can't take you with me.
 d1147	Thomas	dialogue	meet0		[0000]・[0000]・[0000]・[0000]な、何故だ！	[0000].[0000].[0000].Wh-why not!
-d1148	Mike	dialogue	meet0		兄貴[0000]・[0000]・[0000]・[0000]生き残れよ	Bro[0000].[0000].[0000].You stay alive, okay?
+d1148	Mike	dialogue	meet0		兄貴[0000]・[0000]・[0000]・[0000]生き残れよ	Bro[0000].[0000].[0000]. Don't you die on me.
 d1149	Thomas/Jimmy	dialogue	meet1		良かったぜ	That's a relief.
 d1150	Thomas	dialogue	meet1		戻って来てくれたって事は\n連れて行ってもらえるんだよな？	You came back, so that means\nyou'll take me with you, right?
 d1151	Thomas	dialogue	meet1		[0000]・[0000]・[0000]・[0000]な、何故だ！	[0000].[0000].[0000].Wh-why not!
 d1152	Thomas	dialogue	talk0		君だけが頼りだ	You're the only one we can count on.
 d1153	Thomas	dialogue	talk1		君の強さなら必ず最後まで行けるよ	Strong as you are, you're\nsure to make it to the end.
 d1154	Thomas	dialogue	talk2		あてにしているよ	I'm relying on you.
-d1155	Thomas	dialogue	talk3		あきらめるなよ[0000]・[0000]・[0000]・[0000]最後まで	Don't give up[0000].[0000].[0000].Not until the end.
+d1155	Thomas	dialogue	talk3		あきらめるなよ[0000]・[0000]・[0000]・[0000]最後まで	Don't give up[0000].[0000].[0000]. See it through to the end.
 d1156	Thomas	dialogue	talk4		希望が見えたぜ	I can see some hope now.
-d1157	Thomas	dialogue	talk8		あきらめるなよ[0000]・[0000]・[0000]・[0000]最後まで	Don't give up[0000].[0000].[0000].Not until the end.
+d1157	Thomas	dialogue	talk8		あきらめるなよ[0000]・[0000]・[0000]・[0000]最後まで	Don't give up[0000].[0000].[0000]. See it through to the end.

@@ -11,11 +11,11 @@ d1665	Agi	dialogue	meet0		俺に似た奴を知らないか？	Do you know anyon
 d1666	Ness	dialogue	meet0		どういう意味ですか？	What do you mean?
 d1667	Agi	dialogue	meet0		俺には兄弟がいたと思うのだが[0000]・[0000]・[0000]・[0000]\n思い出せなくてな	I think I had a brother, but[0000].[0000].[0000].\nI just can't remember.
 d1668	Ness	dialogue	meet0		ショックウェーブブルー	Shock Wave Blue.
-d1669	Agi	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ルパー、ルパーじゃないか	[0000].[0000].[0000].Luper? If it isn't Luper!
+d1669	Agi	dialogue	meet0		[0000]・[0000]・[0000]・[0000]ルパー、ルパーじゃないか	[0000].[0000].[0000].Luper? Luper, is that you?
 d1670	Luper	dialogue	meet0		アギ、無事だったんだな	Agi, you're safe.
 d1671	Agi	dialogue	meet0		こんな中に入れられているが、\n何とか無事だ	They've stuck me in this thing,\nbut I'm safe, more or less.
 d1672	Ness	dialogue	meet0		ルパーの兄弟か	So you and Luper are brothers?
-d1673	Luper	dialogue	meet0		ああ、兄だ	Yeah. My elder brother.
+d1673	Luper	dialogue	meet0		ああ、兄だ	Yeah. He's my big brother.
 d1674	Ness	dialogue	meet0		アギさん	Agi-san.
 d1675	Ness	dialogue	meet0		ここの事で何か知っている事はありますか？	Do you know anything about this place?
 d1676	Agi	dialogue	meet0		スーパーソルジャー計画というのがある。\nここで確か[0000]・[0000]・[0000]・[0000]行われている実験だったと思う	There's something called the Super\nSoldier Project. I think it's an experiment[0000].[0000].[0000].\nthey're running here.
@@ -24,13 +24,13 @@ d1678	Agi	dialogue	meet0		それは人と武器の融合して、\n新たな軍�
 d1679	Ness	dialogue	meet0		まさか、今僕が行っている事は[0000]・[0000]・[0000]・[0000]	Don't tell me what I'm doing now is[0000].[0000].[0000].
 d1680	Agi	dialogue	meet0		心当たりがあるのか？	Does that ring a bell?
 d1681	Ness	dialogue	meet0		いえ、この事はどこで知ったのですか？	No. Where did you learn about this?
-d1682	Agi	dialogue	meet0		すまない、\n何故か分からないんだ	Sorry. I can't remember why.
+d1682	Agi	dialogue	meet0		すまない、\n何故か分からないんだ	Sorry. For some reason, I can't remember.
 d1683	Agi	dialogue	meet0		ここは心身が不安定になるようなんだ。\nここから出してもらえないか？	This place seems to make your mind and\nbody unstable. Could you let me out of here?
 d1684	Agi	dialogue	meet0		分かったよ。\n力を貸すよ	Got it. I'll lend you my power.
 d1685	Ness	dialogue	meet0		すまないがそれは出来ない	Sorry, but I can't do that.
 d1686	Agi	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]残念	I see[0000].[0000].[0000]. Too bad.
 d1687	Luper	dialogue	meet0		アギ[0000]・[0000]・[0000]・[0000]せっかく再会出来たのにな	Agi[0000].[0000].[0000]. And we'd only just found each other again.
-d1688	Agi	dialogue	meet1		助けてくれる気になったのか？	So you feel like helping me now?
+d1688	Agi	dialogue	meet1		助けてくれる気になったのか？	Have you decided to help me now?
 d1689	Agi	dialogue	meet1		そうか[0000]・[0000]・[0000]・[0000]残念	I see[0000].[0000].[0000]. Too bad.
 d1690	Agi	dialogue	talk0		君に全て任せるよ	I'll leave everything to you.
 d1691	Agi	dialogue	talk1		命は１つしかない。\n気を付けてくれ	You've only got one life. Be careful with it.

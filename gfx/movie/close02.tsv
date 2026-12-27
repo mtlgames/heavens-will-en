@@ -28,10 +28,10 @@ b026	Butterfly	movie		強力にするためのアイテムだ	more effective and
 b027	Butterfly	movie		しかし彼らの存在こそ人の本質をひも解く足掛りであり	And yet their very existence is the key to unraveling human nature,
 b028	Butterfly	movie		この実験の本当の目的だ	and the true purpose of this experiment.
 b029	Ness	movie		本当の目的・・・・	The true purpose....
-b030	Butterfly	movie		他者の存在・・・他人の命の想像だ	The existence of others... Imagining the lives of others.
-b031	Butterfly	movie		おまえ自身が命の危険に晒されている状態で、	With your own life in danger,
-b032	Butterfly	movie		他人の命を想像できるかがその目的の意図だ	could you imagine the life of another? That is what we meant to learn.
-b033	Ness	movie		命の想像・・・・	Imagining life....
+b030	Butterfly	movie		他者の存在・・・他人の命の想像だ	Other people... Can you imagine what their lives mean to them?
+b031	Butterfly	movie		おまえ自身が命の危険に晒されている状態で、	When your own life is in danger,
+b032	Butterfly	movie		他人の命を想像できるかがその目的の意図だ	can you still do that? That is what we wanted to know.
+b033	Ness	movie		命の想像・・・・	Imagine someone else's life...?
 b034	Butterfly	movie		他人の命をどう扱ったのかといえば判りやすいだろう	Put simply: how did you treat the lives of others?
 b035	Ness	movie		俺は・・俺は・・・・	I... I....
 b036	Ness	movie		くそっ・・・もういい！	Damn it... Enough!
@@ -47,5 +47,5 @@ bc04	Narration	caption	6879	一週間もすればよくなる程度のものだ�
 bc05	Narration	caption	7148	結局僕に何があったかはわからなかった	In the end, I never learned what had happened to me.
 bc06	Narration	caption	7290	どうやら3日間ほど行方がわからなくなっていたらしい	It seems I had been missing for about three days.
 bc07	Narration	caption	7460	その間の記憶は全くなく医者は前向性健忘と診断した	I have no memory of them. The doctor called it anterograde amnesia.
-b042	Ness	movie		はっ！	Hah!
+b042	Ness	movie		はっ！	Ah!
 b043	Butterfly	movie		ゲームをしよう・・・	Let's play a game...

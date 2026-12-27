@@ -16,10 +16,10 @@ d1485	Ness	dialogue	meet0		いえ、僕も助けてもらっていますから	N
 d1486	Ness	dialogue	meet0		ソードレッドですか	Sword Red, is it?
 d1487	Emma	dialogue	meet0		ネス、\nここから連れ出して頂けないですか？	Ness, would you please take me out of here?
 d1488	Emma	dialogue	meet0		お願いします[0000]・[0000]・[0000]・[0000]	Please, I beg you[0000].[0000].[0000].
-d1489	Dolly	dialogue	meet0		私からもお願いします	Please. I ask you, too.
+d1489	Dolly	dialogue	meet0		私からもお願いします	Please, Ness. Take my sister with us.
 d1490	Emma	dialogue	meet0		分かりました。\n宜しくお願い致します	All right. I'm counting on you.
-d1491	Emma	dialogue	meet0		残念です	That's a shame.
-d1492	Dolly	dialogue	meet0		姉さん、必ずまた会いましょう	Sis, let's make sure we meet again.
+d1491	Emma	dialogue	meet0		残念です	I was so hoping you'd take me with you.
+d1492	Dolly	dialogue	meet0		姉さん、必ずまた会いましょう	We'll see each other again, Sis. We will.
 d1493	Emma	dialogue	meet1		あなたの顔をもう一度見れてよかったです。\n今度こそ連れて行ってもらえるのかしら？	I'm glad I could see your face once more.\nWill you take me with you this time, I wonder?
 d1494	Emma	dialogue	talk0		強引な行動は慎んだ方がいいと思います	I think you ought to refrain\nfrom being so reckless.
 d1495	Emma	dialogue	talk1		次はもっと厳しくなります。\n準備は万全ですか？	It's going to get even harder from here.\nAre you fully prepared?

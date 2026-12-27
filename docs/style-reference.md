@@ -62,7 +62,7 @@ Young man, says 僕, and 俺 when alone. Direct, decent, stubborn; polite to str
 | 27 Gina | わ, ね | calm, tired, caring |
 | 28 Noah | 僕…, よ | thoughtful, halting |
 | 29 Helen | って、言ってた, 私… | shy, halting: broken phrases with "..." |
-| 30 Garrett | ね, おもちゃさん, 意地悪！ | flirtatious, teasing woman: "Butterfly's little toy" |
+| 30 Garrett | ね, おもちゃさん, 意地悪！ | a man (card: men's suit) with flirtatious, teasing, feminine speech: "Butterfly's little toy" |
 | 31 Jor | 俺, 初志貫徹 | world-weary, gives maxims |
 | 32 Robin | 名乗りなさい, かしら | strict, cool-headed woman |
 | 33 Nio | ぬぅ, 俺, だ | gruff, blunt, clumsy with words |

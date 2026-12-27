@@ -13,19 +13,19 @@ d0407	Hugh	dialogue	meet0		はい[0000]・[0000]・[0000]・[0000]	Yes[0000].[00
 d0408	Barry	dialogue	meet0		兄さん[0000]・[0000]・[0000]・[0000]	Brother[0000].[0000].[0000].
 d0409	Hugh	dialogue	meet0		あっ、バリー	Oh! Barry!
 d0410	Ness	dialogue	meet0		彼が君の兄さん？	He's your big brother?
-d0411	Barry/Jim	dialogue	meet0		ええ、そうです	Yes, that's right.
+d0411	Barry/Jim	dialogue	meet0		ええ、そうです	Yes, he is.
 d0412	Ness	dialogue	meet0		僕はネス。\n君も能力者かい[0000]・[0000]・[0000]・[0000]？	I'm Ness. Do you have an ability too[0000].[0000].[0000].?
 d0413	Hugh	dialogue	meet0		ＴＨＸ４９４９\nヒュー[0000]・[0000]・[0000]・[0000]	I'm THX4949, Hugh[0000].[0000].[0000].
 d0414	Hugh	dialogue	meet0		能力はマップです[0000]・[0000]・[0000]・[0000]	My ability is Map[0000].[0000].[0000].
 d0415	Barry	dialogue	meet0		ネス、兄も出してやってくれ	Ness, please let my brother out too.
 d0416	Barry	dialogue	meet0		[0000]・[0000]・[0000]・[0000]頼むよ	[0000].[0000].[0000].I'm begging you.
 d0417	Ness	dialogue	meet0		すまないが、\n一緒に行くことはできない	Sorry, but I can't take you with me.
-d0418	Hugh	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]\nくそぉ～[0000]・[0000]・[0000]・[0000]	I see[0000].[0000].[0000]. Damn it[0000].[0000].[0000].
+d0418	Hugh	dialogue	meet0		そうか[0000]・[0000]・[0000]・[0000]\nくそぉ～[0000]・[0000]・[0000]・[0000]	I see[0000].[0000].[0000]. D-Damn it[0000].[0000].[0000].
 d0419	Barry	dialogue	meet0		[0000]・[0000]・[0000]・[0000]兄さん	[0000].[0000].[0000].Brother.
 d0420	Hugh	dialogue	meet1		よかった、\n戻ってきてくれた[0000]・[0000]・[0000]・[0000]	Thank goodness, you came back for me[0000].[0000].[0000].
 d0421	Hugh	dialogue	meet1		連れて行ってください	Please take me with you.
 d0422	Hugh	dialogue	meet1		すみません。\n宜しくお願いします	Sorry to trouble you.\nThanks for taking me with you.
-d0423	Hugh	dialogue	meet1		くそぉ～[0000]・[0000]・[0000]・[0000]	Damn it[0000].[0000].[0000].
+d0423	Hugh	dialogue	meet1		くそぉ～[0000]・[0000]・[0000]・[0000]	D-Damn it[0000].[0000].[0000].
 d0424	Hugh	dialogue	talk0		ありがとう[0000]・[0000]・[0000]・[0000]	Thank you[0000].[0000].[0000].
 d0425	Hugh	dialogue	talk1		僕たちのために[0000]・[0000]・[0000]・[0000]ありがとう	You're doing this for us[0000].[0000].[0000]. Thank you.
 d0426	Hugh	dialogue	talk2		ありがとう[0000]・[0000]・[0000]・[0000]守ってくれて	Thank you[0000].[0000].[0000].for protecting me.

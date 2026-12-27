@@ -16,11 +16,11 @@ d0511	Rob	dialogue	meet0		この施設を造ったのは、\n軍事関係の間�
 d0512	Rob	dialogue	meet0		まぁ、一般人はそんな事知らないがね	Well, not that regular folks know about it.
 d0513	Rob	dialogue	meet0		俺もそうだ[0000]・[0000]・[0000]・[0000]\n俺はここへ来て初めて聞いたんだ	Same with me[0000].[0000].[0000]. First I ever\nheard of it was after I got here.
 d0514	Ness	dialogue	meet0		この実験の目的はなんだと思いますか[0000]・[0000]・[0000]・[0000]	What do you think this experiment is for[0000].[0000].[0000].
-d0515	Rob	dialogue	meet0		さぁ、おおかた\n自分達の作った兵器の具合を見てるんだろうぜ	Beats me. They're probably\ntesting out their own weapons.
+d0515	Rob	dialogue	meet0		さぁ、おおかた\n自分達の作った兵器の具合を見てるんだろうぜ	Beats me. They're probably seeing\nhow well their weapons work.
 d0516	Ness	dialogue	meet0		兵器の具合[0000]・[0000]・[0000]・[0000]	How well their weapons work[0000].[0000].[0000].
 d0517	Rob	dialogue	meet0		お前の着ているスーツ、武器[0000]・[0000]・[0000]・[0000]\nいろいろだ	That suit you've got on, your\nweapons[0000].[0000].[0000].all kinds of stuff.
 d0518	Ness	dialogue	meet0		兵器実験[0000]・[0000]・[0000]・[0000]	A weapons test[0000].[0000].[0000].
-d0519	Rob	dialogue	meet0		お前はもう見ただろう、あの怪物達を。\nあれこそ彼らの自慢の作品さ。\nミミックって言われている	You've seen them already, right?\nThose monsters. They're their pride and joy.\nMimics, they're called.
+d0519	Rob	dialogue	meet0		お前はもう見ただろう、あの怪物達を。\nあれこそ彼らの自慢の作品さ。\nミミックって言われている	You've seen those monsters, right? They're the\ncompany's pride and joy. They're called mimics.
 d0520	Ness	dialogue	meet0		あれが軍事兵器	Those things are military weapons?
 d0521	Rob	dialogue	meet0		ミサイルや核爆弾に飽きたのさ。\n目的の施設やターゲットのみを\n確実にしとめるための生きた特殊兵器	They got tired of missiles and nuclear bombs.\nThese special living weapons take out only\nthe chosen facility or target, without fail.
 d0522	Ness	dialogue	meet0		じゃあ、僕は何でそんな実験に[0000]・[0000]・[0000]・[0000]	Then why am I in an experiment like that[0000].[0000].[0000].
@@ -36,5 +36,5 @@ d0531	Rob	dialogue	talk0		お前やるなぁ	You're good, pal!
 d0532	Rob	dialogue	talk1		凄え活躍だったな	That was some amazing work!
 d0533	Rob	dialogue	talk2		この調子でがんがん行こうぜ！	Let's keep this up and charge right on through!
 d0534	Rob	dialogue	talk3		つらいだろうが[0000]・[0000]・[0000]・[0000]耐えてくれ\n俺たちが支えている	I know it's tough[0000].[0000].[0000].but hang in there.\nWe've got your back.
-d0535	Rob	dialogue	talk4		気合だ！	Show some guts!
+d0535	Rob	dialogue	talk4		気合だ！	Give it all you've got!
 d0536	Rob	dialogue	talk8		つらいだろうが[0000]・[0000]・[0000]・[0000]耐えてくれ\n俺たちが支えている	I know it's tough[0000].[0000].[0000].but hang in there.\nWe've got your back.

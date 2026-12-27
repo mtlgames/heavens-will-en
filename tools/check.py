@@ -1,9 +1,9 @@
-"""check.py: the repo's one-command check (the pre-commit hook runs it): the tests, and every English string against its
-box in pixels. Exit code 0 only when all pass.
+"""check.py: the repo's one-command check (the pre-commit hook runs it): the tests, the text lint, and every English
+string against its box in pixels. Exit code 0 only when all pass.
 
     python -X utf8 tools/check.py
 
-Tests that need the dump or the unpacked files skip when those are absent. Later phases add the text lint here."""
+Tests that need the dump or the unpacked files skip when those are absent."""
 import subprocess
 import sys
 from pathlib import Path
@@ -16,12 +16,13 @@ if __name__ == "__main__":
     print("\n".join(errors + [f"fit: {len(errors)} English strings do not fit"]), flush=True)
     # one pytest per file, side by side: they share no output files
     files = sorted((ROOT / "tests").glob("test_*.py"))
-    runs = [subprocess.Popen([sys.executable, "-X", "utf8", "-m", "pytest", "-q", str(f)], cwd=ROOT, text=True,
+    jobs = {f.name: ["-m", "pytest", "-q", str(f)] for f in files} | {"text lint": ["tools/batches.py", "lint"]}
+    runs = [subprocess.Popen([sys.executable, "-X", "utf8", *job], cwd=ROOT, text=True,
                              encoding="utf-8", stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
-                             stderr=subprocess.STDOUT) for f in files]
+                             stderr=subprocess.STDOUT) for job in jobs.values()]
     failed = bool(errors) or not files
-    for f, run in zip(files, runs):
+    for name, run in zip(jobs, runs):
         said = run.communicate()[0].strip()
-        print(f"{f.name}: {said if run.returncode else said.splitlines()[-1]}")
+        print(f"{name}: {said if run.returncode else said.splitlines()[-1]}")
         failed |= run.returncode != 0
     sys.exit(failed)

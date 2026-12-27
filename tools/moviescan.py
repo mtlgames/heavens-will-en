@@ -116,7 +116,8 @@ def merged(name):
         row["parts"] = [row.pop("n")]
         for old in reversed(out[-3:]):
             typed = max(e for _, e in old["edges"])
-            if (overlap(old["box"], row["box"]) > 0.8 and abs(old["box"][2] - row["box"][2]) < 40
+            if (old["box"] == row["box"] and row["first"] - old["last"] <= 4 and row["edges"][0][1] > x + 40
+                    or overlap(old["box"], row["box"]) > 0.8 and abs(old["box"][2] - row["box"][2]) < 40
                     and row["first"] - old["last"] <= 26 and max(e for _, e in row["edges"]) >= typed - 20
                     and row["edges"][0][1] >= old["edges"][-1][1] - 20):
                 old["last"], old["parts"] = max(old["last"], row["last"]), old["parts"] + row["parts"]

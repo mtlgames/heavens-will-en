@@ -1,7 +1,7 @@
 id	speaker	box	at	jp	en
 h001	Butterfly	movie		目覚めろ	Wake up.
 h002	Butterfly	movie		目覚めろ少年	Wake up, boy.
-h003	Ness	movie		はっ！	Hah!
+h003	Ness	movie		はっ！	Ah!
 h004	Ness	movie		ここはどこだ	Where am I?
 h005	Ness	movie		ここはどこだ。おかしい何も思い出せない	Where am I? Something's wrong. I can't remember anything.
 h006	Ness	movie		俺は何故ここにいるんだ	Why am I here?
@@ -10,14 +10,14 @@ h008	Ness	movie		かあさん	Mom...
 h009	Ness	movie		とうさん	Dad...
 h010	Ness	movie		お、俺の名前は・・・・・・	M-my name is......
 h011	Ness	movie		名前が思いだせない。自分の名前なのに	I can't remember my name. My own name!
-h012	Ness	movie		何で、何でだ。何で思いだせない	Why? Why can't I remember?
+h012	Ness	movie		何で、何でだ。何で思いだせない	Why? Why!? Why can't I remember?
 h013	Ness	movie		くそう～、頭がいたい	Damn it... My head hurts.
 hc01	Narration	caption	2430	辺りをみわたすとそこは、生活感のない	I looked around. No one could ever have lived here.
 hc02	Narration	caption	2562	まったく日常から乖離した空間だった	It was a place cut off from everyday life.
 hc03	Narration	caption	2690	天井も壁も床も金属のようなもので覆われたその部屋は	Ceiling, walls and floor were all covered in what looked like metal,
-hc04	Narration	caption	2790	まるで生命を受け付けないと言わんばかりの雰囲気を\n漂わせている	and the room felt as if it would not suffer\nanything living.
-hc05	Narration	caption	3060	全体をともす明かりはなくどこからか入ってくる\nかすかな光がかろうじて部の屋全体を映し出していた	There was no lamp. A faint light, coming in from somewhere,\nbarely showed the whole room.
-hc06	Narration	caption	3350	よく見ると自分は見慣れない黒いスーツを着せられていた	Then I saw I'd been put in a black suit I didn't know.
+hc04	Narration	caption	2790	まるで生命を受け付けないと言わんばかりの雰囲気を\n漂わせている	and the room felt as if\nnothing alive belonged there.
+hc05	Narration	caption	3060	全体をともす明かりはなくどこからか入ってくる\nかすかな光がかろうじて部の屋全体を映し出していた	There was no lamp. A faint light from somewhere\nbarely showed the whole room.
+hc06	Narration	caption	3350	よく見ると自分は見慣れない黒いスーツを着せられていた	Then I saw someone had put me in a strange black suit.
 hc07	Narration	caption	3600	ゴムのような革の柔軟性があって硬質な素材\nまるでSFの主人公を思わせるようないでたち	A tough material, yet supple as rubber or leather.\nI looked like the hero of some science-fiction story.
 hc08	Narration	caption	3850	そばに銃と短剣のようなものが置いてあるが\nまるでオモチャのようにも思えた	Beside me lay what seemed to be a gun and a dagger,\nbut they could have been toys.
 h014	Butterfly	movie		目覚めたか少年	So you're awake, boy.
@@ -34,7 +34,7 @@ h024	Butterfly	movie		勝たなければ誰もここから生きて出すわけ�
 h025	Ness	movie		警察が捜しているぞ	The police will be searching for me!
 h026	Ness	movie		きっと両親だって心配しているはずだ	My parents must be worried sick too.
 h027	Ness	movie		今すぐ俺を解放しろ	Let me go right now!
-h028	Ness	movie		あんたみたいないかれた男の遊びに付き合っていられるか	I'm not playing along with the games of a lunatic like you!
+h028	Ness	movie		あんたみたいないかれた男の遊びに付き合っていられるか	I'm not playing your damn game, you lunatic!
 h029	Ness	movie		おおい。誰か・・・誰かいないのか	Hey! Anyone... Is anyone there?
 h030	Ness	movie		助けてくれ、助けてくれ	Help! Somebody help me!
 h031	Butterfly	movie		威勢がいいなその威勢でここから生きて出て行くがいい	What spirit. Use that spirit to get out of here alive.
@@ -62,7 +62,7 @@ h052	Butterfly	movie		たとえお前が五体満足の状態でも命を落と�
 h053	Ness	movie		武器とか時間とか俺はここで誰かと戦うのか	Weapons, time limits... Am I supposed to fight someone here?
 h054	Ness	movie		制限時間つきの	With a time limit?
 h055	Butterfly	movie		そうだ。命を懸けたゲームだ	Yes. It is a game with your life at stake.
-h056	Ness	movie		ふざけるな。冗談じゃない	Don't mess with me! This is no joke!
+h056	Ness	movie		ふざけるな。冗談じゃない	Don't mess with me! You've got to be kidding!
 h057	Ness	movie		いやだ戦うなんて・・・絶対にいやだ	No, I won't fight... Not ever!
 h058	Butterfly	movie		ゲームを放棄する事は出来ない	You cannot quit the game.
 h059	Butterfly	movie		心配するなお前がさびしくないように	Don't worry. So that you won't be lonely,
@@ -86,7 +86,7 @@ h076	Butterfly	movie		命を落とす事となる	and you will lose your life.
 h077	Ness	movie		頭の中に爆弾・・・・・・	A bomb in my head......
 h078	Butterfly	movie		もしお前がゲーム中に命を落とす事があれば、	And if you should die during the game,
 h079	Butterfly	movie		階全体に青酸ガスがまかれ、	cyanide gas will flood the whole floor,
-h080	Butterfly	movie		お前の話し相手達も全員死ぬ事となる	and everyone you talked to will die as well.
+h080	Butterfly	movie		お前の話し相手達も全員死ぬ事となる	and all those people I gave you to talk to will die as well.
 h081	Butterfly	movie		全ての障害を乗り越えて	Overcome every obstacle
 h082	Butterfly	movie		最後に私のところまで辿りつければ	and reach me at the end,
 h083	Butterfly	movie		お前をここから解放してやる	and I will set you free.
@@ -98,5 +98,5 @@ h088	Butterfly	movie		永遠に誰の目にも触れる事もなく葬りさる�
 h089	Butterfly	movie		さぁゲームを始めよう	Now, let the game begin.
 h090	Butterfly	movie		お前は自分の名前すら覚えていないだろうから	Since you can't even remember your own name,
 h091	Butterfly	movie		私からのプレゼントに名前をつけてやろう	I will give you one, as a present from me.
-h092	Butterfly	movie		お前はネームレス。ネスだ	You are Nameless. You are Ness.
+h092	Butterfly	movie		お前はネームレス。ネスだ	You are Nameless. Ness for short.
 h093	Butterfly	movie		では幸運を祈る	Good luck to you.

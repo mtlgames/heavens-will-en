@@ -39,6 +39,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import engfont  # noqa: E402
 import english  # noqa: E402
+import labelfont  # noqa: E402
 
 TL = ROOT / "work/tl"
 SCRIPT = ROOT / "script"
@@ -207,9 +208,13 @@ def story(synopsis):
     return out
 
 
-def encodable(char):
+PICTURES = ("label", "movie", "caption", "credit")          # text drawn by tools/stills.py, movietext.py, credits.py
+REMOVED = "-"                                               # a picture's text taken away, nothing drawn
+
+
+def encodable(char, box=""):
     """A character the English font has. The slow ellipsis is written as codes, so its glyph is never typed."""
-    return char in engfont.CODES and char != SLOW
+    return char in (labelfont.CHARS if box in PICTURES else engfont.CODES) and char != SLOW
 
 
 def local_problems(entry, en):
@@ -271,11 +276,13 @@ def problems(entry, en, terms):
     jp = entry["jp"]
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
+    if en == REMOVED and entry.get("box") in PICTURES:
+        return []
     out = []
     plain = TOKEN.sub("", en)
     if JAPANESE.search(plain):
         out.append("Japanese left in the English")
-    if bad := sorted({c for c in plain if not encodable(c) and c != "\n" and not JAPANESE.match(c)}):
+    if bad := sorted({c for c in plain if not encodable(c, entry.get("box")) and c != "\n" and not JAPANESE.match(c)}):
         out.append(f"unencodable characters {bad}")
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job
@@ -548,7 +555,7 @@ def chapters(synopsis, out):
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
+    lost = [k for k, e in index().items() if e.get("jp") and k not in placed and e.get("box") != "unused"]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:

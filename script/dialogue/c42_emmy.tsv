@@ -8,7 +8,7 @@ d1338	Ness	dialogue	meet0		じゃあ、名前は？	Then what's your name?
 d1339	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]名前[0000]・[0000]・[0000]・[0000]	[0000].[0000].[0000].My name[0000].[0000].[0000].
 d1340	Ness	dialogue	meet0		思い出せないか？	You can't remember it?
 d1341	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうだ	[0000].[0000].[0000].Oh, right.
-d1342	Emmy	dialogue	meet0		名前はエミーで双子の姉がいた	My name's Emmy, and I had an elder twin sister.
+d1342	Emmy	dialogue	meet0		名前はエミーで双子の姉がいた	My name's Emmy, and I had an older twin sister.
 d1343	Ness	dialogue	meet0		君、能力者かどうかも忘れた？	Did you forget whether you have an ability, too?
 d1344	Emmy	dialogue	meet0		能力[0000]・[0000]・[0000]・[0000]\nあっ、確かに私はマップの能力者のはず[0000]・[0000]・[0000]・[0000]	Ability[0000].[0000].[0000]. Oh, that's right.\nI should have the Map ability[0000].[0000].[0000].
 d1345	Emmy	dialogue	meet0		後、名前だけど\nＴＨＸ、９０９、４とも言われてた	And about my name...\nThey called me THX...909...4, too.
@@ -26,7 +26,7 @@ d1356	Jerri	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]ゆっく�
 d1357	Emmy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]そうだ	[0000].[0000].[0000].Oh, right.
 d1358	Emmy	dialogue	meet0		名前はエミー、マップの能力者で、\n後、ＴＨＸ９０９、４とも言われてた	My name's Emmy, I have the Map ability,\nand they called me THX909...4, too.
 d1359	Jerri	dialogue	meet0		いいよ、他には？	That's it, hon. What else?
-d1360	Emmy	dialogue	meet0		あっ[0000]・[0000]・[0000]・[0000]\nそれと、あなたの事だと思う事を思い出した	Oh[0000].[0000].[0000]. And I remembered something.\nI think it's about you.
+d1360	Emmy	dialogue	meet0		あっ[0000]・[0000]・[0000]・[0000]\nそれと、あなたの事だと思う事を思い出した	Oh[0000].[0000].[0000]. I just remembered something else.\nI think it's about the one with you, Sis.
 d1361	Ness	dialogue	meet0		えっ、僕の事を！	What, about me!?
 d1362	Ness	dialogue	meet0		聞かせてくれ！	Tell me!
 d1363	Emmy	dialogue	meet0		あなたは組織にとってある条件を満たしている\n特別な人間だったみたい	Apparently, you were someone special. You\nmet a certain condition the organization had set.

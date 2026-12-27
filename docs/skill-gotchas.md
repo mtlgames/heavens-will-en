@@ -13,3 +13,9 @@
 - `platform-psp.md`: growing a fixed-address ELF needs no relocation work: put the `.bss` in the file as zeros, append the block, raise both sizes of the one program header, shift `e_shoff` and the later sections; `pyeboot.sign` takes the result.
 - `platform-psp.md`: `gim.encode` maps transparent pixels to the first transparent palette index, so untouched cells change bytes; to add glyphs to a font image, write only the new cells (4bpp swizzled rows are contiguous per 8 rows).
 - `platform-psp.md`: `newlib` heap size is a plain word in `.data` (`sce_newlib_heap_kb_size`): it tells how much RAM a grown executable may take.
+- `platform-psp.md`: `.pms` movies: `ffmpeg -ss` into one gives decode errors; decode from the start, or cut at a GOP's 0xBF index pack.
+- `platform-psp.md`: a story movie can be re-encoded in place: only the GOPs with a changed frame, x264 at a CRF that fits the same packs, audio packs and clocks untouched (`tools/movie.py`).
+- `graphics.md`: text typed into a flat box in a movie: the brightest value of each pixel over the box's life is the empty box; dividing by it gives the ink (`tools/movietext.py`). Close dark blobs in it first: a scan may start after the first letter.
+- `graphics.md`: scrolling credits: average the frames along the scroll into one strip; it reads cleanly and gives the mask to repaint (`tools/credits.py`).
+- `translation.md`: every story-pass round finds new Minors in text the last one approved: apply one round, then only Critical and Important.
+- `translation.md`: `batches.py fix` refuses the whole file for one bad row: read its exit code before the re-review.

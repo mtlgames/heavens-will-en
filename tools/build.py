@@ -6,7 +6,8 @@
     python -X utf8 tools/build.py --qa d0001=text # one string's text for this build only (repeatable)
 
 The build unpacks data.dat from the dump, swaps in the changed files, repacks it and writes it back into a copy of
-the image, with the patched and signed executable. build/writes.txt logs every write to the executable."""
+the image, with the patched and signed executable. The English movies are kept in work/mov/en and made again only when
+their text or painter changed (about 5 minutes for all seven). build/writes.txt logs every write to the executable."""
 import argparse
 import filecmp
 import io
@@ -39,15 +40,31 @@ def read_file(iso, path):
     raise ValueError(f"{path}: not in {iso}")
 
 
+def originals():
+    """(files' bytes, their names) of the dump's data.dat."""
+    return datfile.unpack(io.BytesIO(read_file(ISO, DAT_PATH)))[0], datfile.names(read_file(ISO, PLAIN_PATH))
+
+
 def build(out, texts=None, log=None):
     """texts: {id: script text}; None changes nothing at all (the identity build)."""
     blobs, head_sectors = datfile.unpack(io.BytesIO(read_file(ISO, DAT_PATH)))
     files = {}
     if texts is not None:
         import engine                           # needs keystone, capstone, Pillow and pyeboot
+        import movietext                        # needs numpy, opencv-python, ffmpeg; work/dat and work/mov/scan
+        import stills
         original = read_file(ISO, PLAIN_PATH)
-        entry = datfile.names(original).index(FONT_PAK)
+        names = datfile.names(original)
+        entry = names.index(FONT_PAK)
         blobs[entry] = engine.patch_fonts(blobs[entry])
+        stills.apply(blobs, names)
+        files |= stills.disc_files(lambda path: read_file(ISO, path))
+        stills.save_icon(blobs, names, files[stills.DISC["ICON0.PNG"]])
+        for name in movietext.ALL:
+            i, movie = names.index(f"data/movie/{name}.pms"), movietext.finished(name)
+            if len(movie) != len(blobs[i]):
+                raise ValueError(f"{name}: {len(movie)} bytes, the original has {len(blobs[i])}")
+            blobs[i] = movie
         elf, writes = engine.patch(original, english.encoded(texts))
         files[BOOT_PATH] = engine.sign(elf)
         if log:

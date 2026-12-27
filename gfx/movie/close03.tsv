@@ -1,20 +1,20 @@
 id	speaker	box	at	jp	en
 c001	Ness	movie		はぁ・・はぁ・・	Hah... Hah...
-c002	Ness	movie		はっ！	Hah!
+c002	Ness	movie		はっ！	Ah!
 c003	Butterfly	movie		おめでとう、	Congratulations.
 c004	Butterfly	movie		これであなたはあなたの望みどおり	Now, just as you wished,
 c005	Butterfly	movie		この世で最も強い生物として生まれ変わった	you have been reborn as the strongest creature in this world.
 c006	Ness	movie		僕の望み・・・・	As I wished....
 c007	Butterfly	movie		そうですドクターメンゲレ。あなたの計画です	Yes, Dr. Mengele. This is your own plan.
 c008	Ness	movie		僕がドクターメンゲレ・・・	I'm... Dr. Mengele...?
-c009	Mengele	movie		私は創造主も創造主が作った被造物も全て否定する	I deny the Creator, and all that the Creator has made.
+c009	Mengele	movie		私は創造主も創造主が作った被造物も全て否定する	I reject the Creator, and all that the Creator has made.
 c010	Mengele	movie		それこそが新しい時代の始まりだ	That is how a new age begins.
-c011	Mengele	movie		この視点からすれば無作為に生命を生み出す者は	Seen thus, may those who bring forth life at random
+c011	Mengele	movie		この視点からすれば無作為に生命を生み出す者は	Then let those who bring forth life at random
 c012	Mengele	movie		呪われてあれ	be cursed.
-c013	Mengele	movie		私は価値の無い生命を排除する	I will do away with worthless life.
+c013	Mengele	movie		私は価値の無い生命を排除する	I will eradicate all worthless life.
 c014	Butterfly	movie		そうです。あなたがこの実験の立案者です	Yes. You are the one who planned this experiment.
-c015	Ness	movie		うそだ・・・僕が何故こんな残酷な実験を・・	That's a lie... Why would I do such cruel experiments...
-c016	Ness	movie		実験って何なんだ	What is this experiment?
+c015	Ness	movie		うそだ・・・僕が何故こんな残酷な実験を・・	That's a lie... Why would I plan such a cruel experiment...
+c016	Ness	movie		実験って何なんだ	Wait... What experiment?
 c017	Butterfly	movie		我々がいるこの国は強大な軍事力を持って	With its mighty armed forces, this country of ours
 c018	Butterfly	movie		世界を蹂躙している	tramples the world.
 c019	Butterfly	movie		力こそが全て。力こそ正義	Power is everything. Power is justice.
@@ -32,15 +32,15 @@ c030	Butterfly	movie		あらかじめ能力者としての可能性がある者�
 c031	Butterfly	movie		研究施設で改造を重ねて	altered them again and again in our laboratories,
 c032	Butterfly	movie		人工的に特殊能力が使える者へと造りかえたのです	and made them over into beings who can use special abilities.
 c033	Butterfly	movie		あなたはその研究者の第一人者です	You are the foremost of those researchers.
-c034	Ness	movie		僕がＳＳ計画を・・・	The SS Project was... mine...?
+c034	Ness	movie		僕がＳＳ計画を・・・	I was behind the SS Project...?
 c035	Ness	movie		あ・・あの、あの化け物たちは何だ・・・	Th... Then those monsters, what are they...?
-c036	Butterfly	movie		あれもＳＳ計画から派生した研究の一つ・・・	They, too, are research that grew out of the SS Project...
+c036	Butterfly	movie		あれもＳＳ計画から派生した研究の一つ・・・	They, too, are the result of research that grew out of the SS Project...
 c037	Butterfly	movie		兵器メーカーであるオリゾンの研究者による成果です	The work of researchers at the weapons maker ORIZON.
 c038	Butterfly	movie		ＥＯをベースにしてそのボディーそのものから改造し、	With an EO as the base, the body itself was altered
 c039	Butterfly	movie		戦闘に特化させたサイバネティック生命体です	to make a cybernetic life form built only for battle.
 c040	Butterfly	movie		彼らは人間へと擬態する能力を持っているため、	Since they can take on the appearance of humans,
-c041	Butterfly	movie		作戦目的の場所へと潜入させ、	they were made to slip into the place of an operation
-c042	Butterfly	movie		目標となる敵兵あるいは施設を	and totally destroy the target,
+c041	Butterfly	movie		作戦目的の場所へと潜入させ、	they were designed to infiltrate a target area
+c042	Butterfly	movie		目標となる敵兵あるいは施設を	and utterly destroy their objective,
 c043	Butterfly	movie		完全破壊するために造られました	be it enemy soldiers or a facility.
 c044	Butterfly	movie		しかし強大な破壊能力はあるものの、	But for all their tremendous power to destroy,
 c045	Butterfly	movie		その分子構造は安定せずすぐに自壊してしまう	their molecular structure is unstable, and they soon collapse.
@@ -48,7 +48,7 @@ c046	Butterfly	movie		残念ながら失敗作といえるでしょう	Sadly, th
 c047	Ness	movie		僕があんな物を作ったっていうのか・・・	You're saying I made those things...?
 c048	Butterfly	movie		そうです。そしてあなたはＳＳ計画の最終段階として	Yes. And as the final stage of the SS Project,
 c049	Butterfly	movie		自らを最強化するためこの実験を立案されたのです	you planned this experiment to make yourself the strongest of all.
-c050	Butterfly	movie		その戦略性、戦闘能力を最大限引き出すため、	To draw out the very utmost of your strategy and fighting skill,
+c050	Butterfly	movie		その戦略性、戦闘能力を最大限引き出すため、	To push your tactical and combat skills to their limits,
 c051	Butterfly	movie		自ら記憶を消し死の際に追い込んだのです	you erased your own memory and drove yourself to the edge of death.
 c052	Butterfly	movie		私はその実験遂行のため、	I am a mere tool, made in your image
 c053	Butterfly	movie		あなたを模倣して作られた単なる道具	to carry out that experiment.
@@ -59,14 +59,14 @@ c057	Ness	movie		ウソだ・・そんな残酷なこと・・・	It's a lie... 
 c058	Butterfly	movie		ウソではありません、ドクターメンゲレ	It is no lie, Dr. Mengele.
 c059	Butterfly	movie		あなたは人間の弱さを根本から克服するために	You undertook this experiment
 c060	Butterfly	movie		この実験にのぞまれたのです	to conquer human weakness at its very root.
-c061	Butterfly	movie		そのためにあなたは古い体を捨て、ある優秀な若者の体へと	To do so, you cast off your old body and had your brain moved
-c062	Butterfly	movie		脳を移植させ新しい生命へと生まれかわったのです	into that of an excellent young man, and were reborn as a new life.
+c061	Butterfly	movie		そのためにあなたは古い体を捨て、ある優秀な若者の体へと	To do so, you cast off your old body and had your brain transplanted
+c062	Butterfly	movie		脳を移植させ新しい生命へと生まれかわったのです	into the body of an exceptional young man. You were reborn.
 c063	Butterfly	movie		そう・・・サナギから蝶へと変化するように	Yes... Just as a chrysalis becomes a butterfly.
-c064	Ness	movie		うそだぁああああ	You're lyiiiiing!
-c065	Ness	movie		そんなのでたらめだ。僕にはわずかに記憶がある	That's nonsense. I do have some memories.
-c066	Ness	movie		両親の面影や帰るべき家をかすかに覚えている	I faintly remember my parents' faces, and a home to go back to.
-c067	Ness	movie		メンゲレなんかじゃない	I'm no Mengele!
-c068	Ness	movie		それにこんな酷い事をしたあんたを俺は許せない	And I can't forgive you for doing such terrible things.
+c064	Ness	movie		うそだぁああああ	THAT'S A LIE!
+c065	Ness	movie		そんなのでたらめだ。僕にはわずかに記憶がある	None of that's true! I still remember some things.
+c066	Ness	movie		両親の面影や帰るべき家をかすかに覚えている	I can still picture my parents' faces, just barely... And my home.
+c067	Ness	movie		メンゲレなんかじゃない	I'm not Dr. Mengele!
+c068	Ness	movie		それにこんな酷い事をしたあんたを俺は許せない	And I'll never forgive you for what you've done!
 c069	Ness	movie		犠牲になった彼らの恨みを晴らしてやる	I'll avenge the ones you sacrificed!
 c070	Butterfly	movie		ふふふ・・・	Heh heh heh...
 c071	Butterfly	movie		あなたは姿だけではなく心までも変わってしまった	Not only your form, but even your heart has changed.
@@ -75,26 +75,26 @@ c073	Butterfly	movie		あなたはこの実験で見事に私を倒した	In thi
 c074	Butterfly	movie		しかし微妙な変化が生じた	But a subtle change took place.
 c075	Butterfly	movie		それは道具であるはずのＥＯ達を	The EOs were meant to be tools, and yet
 c076	Butterfly	movie		単なる道具として割り切る事が出来なくなった事です	you could no longer bring yourself to see them as mere tools.
-c077	Butterfly	movie		人でありながら人間を否定しつづけたあなたが・・・	You, a man who went on denying mankind...
+c077	Butterfly	movie		人でありながら人間を否定しつづけたあなたが・・・	You, a human being who always rejected humanity...
 c078	Butterfly	movie		自らを選ばれた人間と称え、	You, who praised yourself as one of the chosen,
 c079	Butterfly	movie		その本質は決して変わる事はないと言っていたあなたは・・	and said that your true nature would never change...
-c080	Butterfly	movie		助けた人間の犠牲者の命を思い・・・怒り、悲しんでいる	You think of the lives lost among those you helped... and you rage, and grieve.
+c080	Butterfly	movie		助けた人間の犠牲者の命を思い・・・怒り、悲しんでいる	And now you think of those you freed and then lost... You rage. You grieve.
 c081	Butterfly	movie		実験は完了しました	The experiment is complete.
 c082	Butterfly	movie		あなたの本当の記憶は首の後ろにあるスーツのボタンを押せば	Press the button on your suit, at the back of your neck,
 c083	Butterfly	movie		取り戻す事が出来ます・・・	and you can regain your true memories...
 c084	Ness	movie		記憶が取り戻せるのか	I can get my memories back?
 c085	Butterfly	movie		記憶抑制の解除ボタンは	The button that releases your memories
 c086	Butterfly	movie		私の死と連動して使用可能となるように作られてあります	was made so that it can only be used once I am dead.
-c087	Butterfly	movie		ふふふ・・・最後に面白いものが見れて楽しかった	Heh heh heh... How amusing, to see something so interesting at the end.
+c087	Butterfly	movie		ふふふ・・・最後に面白いものが見れて楽しかった	Heh heh heh... What a delightful surprise to end on.
 c088	Butterfly	movie		ドクターメンゲレ・・・	Dr. Mengele...
-c089	Butterfly	movie		とても人間らしくみ・え・・ま・・・す	You look... so very... hu... man...
+c089	Butterfly	movie		とても人間らしくみ・え・・ま・・・す	You look... so very... human...
 c090	Ness	movie		俺は・・・・	I....
 c091	Ness	movie		はぁ・・はぁ・・	Hah... Hah...
 c092	Ness	movie		はぁ・・はぁ・・	Hah... Hah...
-cc01	Narration	caption	14560	ボタンを押せずためらっていると背後に人の気配がする	As I hesitate, unable to press the button, I sense people behind me.
+cc01	Narration	caption	14560	ボタンを押せずためらっていると背後に人の気配がする	As I hesitated, unable to press the button,\nI sensed people behind me.
 cc02	Narration	caption	14740	気づくと生き残ったEO達が僕の背後に集まってきていた	The EOs who survived had gathered at my back.
 cc03	Narration	caption	14970	僕は何もいえないまま\n彼らをしばらく見つめながら本当の事を語るべきか悩んでいた	Unable to say a word, I looked at them for a while,\nwondering whether to tell them the truth.
 cc04	Narration	caption	15200	バタフライが語った事は真実だったのかさえ僕にはわからない	I don't even know whether what Butterfly told me was true.
 c093	Ness	movie		俺は・・・・	I....
-cc05	Narration	caption	16408	僕は彼らを連れてここを出てゆく	I will take them and leave this place.
-cc06	Narration	caption	16540	罪を背負ったままこれから彼らと世界を変えるために	Still bearing my sins, to change the world with them.
+cc05	Narration	caption	16408	僕は彼らを連れてここを出てゆく	I'll take them with me and leave this place.
+cc06	Narration	caption	16540	罪を背負ったままこれから彼らと世界を変えるために	I'll carry my guilt with me, and together we'll change the world.

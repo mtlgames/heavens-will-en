@@ -1,22 +1,22 @@
 id	speaker	box	scene	max	jp	en
 d1719	Ness	dialogue	meet0		君は[0000]・[0000]・[0000]・[0000]	You're[0000].[0000].[0000].
 d1720	Amy	dialogue	meet0		怖い[0000]・[0000]・[0000]・[0000]怖い	I'm scared[0000].[0000].[0000]. I'm so scared.
-d1721	Amy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]あなたはどなたですか？	[0000].[0000].[0000].Who might you be?
+d1721	Amy	dialogue	meet0		[0000]・[0000]・[0000]・[0000]あなたはどなたですか？	[0000].[0000].[0000].Who are you, please?
 d1722	Amy	dialogue	meet0		私はエイミー。\n被験者ＴＨＸ９４４５、マップの能力者です	I'm Amy. Test subject THX9445.\nI have the Map ability.
 d1723	Amy	dialogue	meet0		恐ろしい事を聞きました	I heard something terrible.
 d1724	Amy	dialogue	meet0		あの怪物達を見た？	Did you see those monsters?
 d1725	Ness	dialogue	meet0		ここにいる化け物達の事？	You mean the monsters in this place?
 d1726	Amy	dialogue	meet0		彼らはここにいる研究者達によって造られたのよ。\n名前はミミックって呼ばれています	They were made by the researchers here.\nThey're called mimics.
 d1727	Ness	dialogue	meet0		ミミック[0000]・[0000]・[0000]・[0000]	Mimics[0000].[0000].[0000].
-d1728	Amy	dialogue	meet0		彼らの作られた目的は人間に擬態して目標に潜入\nそして大量殺戮、\nまたは大量破壊をするためだそうです	I hear they were made to impersonate\nhumans, infiltrate their targets,\nthen kill or destroy on a massive scale.
+d1728	Amy	dialogue	meet0		彼らの作られた目的は人間に擬態して目標に潜入\nそして大量殺戮、\nまたは大量破壊をするためだそうです	I hear they were made to impersonate\nhumans, infiltrate their targets, then carry\nout mass slaughter or mass destruction.
 d1729	Ness	dialogue	meet0		何て事だ	That's horrible.
 d1730	Amy	dialogue	meet0		ただ、まだ完成には至っていないようで、\n実験を繰り返しているようです	But it seems they aren't complete yet, so the\nexperiments are being repeated over and over.
 d1731	Ness	dialogue	meet0		実験[0000]・[0000]・[0000]・[0000]	Experiments[0000].[0000].[0000].
-d1732	Ness	dialogue	meet0		じゃあ、今僕がやっている事は\n大量殺戮の手助けをしていたのか？	Then, with what I'm doing now, have I been\nhelping them commit mass slaughter?
+d1732	Ness	dialogue	meet0		じゃあ、今僕がやっている事は\n大量殺戮の手助けをしていたのか？	So all this time, I've been helping\nthem commit mass slaughter?
 d1733	Amy	dialogue	meet0		そうかもしれませんね[0000]・[0000]・[0000]・[0000]	You may well have been[0000].[0000].[0000].
 d1734	Ness	dialogue	meet0		[0000]・[0000]・[0000]・[0000]	[0000].[0000].[0000].
 d1735	Amy	dialogue	meet0		あの、お願いです！\nここから連れ出して頂けませんか！？	Um, please! Won't you take me out of here!?
-d1736	Amy	dialogue	meet0		こんな所に長くいたくないのです！	I don't want to stay in a place like this for long!
+d1736	Amy	dialogue	meet0		こんな所に長くいたくないのです！	I can't bear to stay in this place any longer!
 d1737	Amy	dialogue	meet0		お願いします！\n助けて下さい！	I'm begging you! Please help me!
 d1738	Amy	dialogue	meet0		ありがとう、\nあなたが来てくれて良かった	Thank you. I'm so glad you came.
 d1739	Amy	dialogue	meet0		そんな[0000]・[0000]・[0000]・[0000]もうだめね[0000]・[0000]・[0000]・[0000]	Oh, no[0000].[0000].[0000]. It's all over for me[0000].[0000].[0000].

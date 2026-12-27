@@ -17,12 +17,25 @@ Rows marked `text` are all to be translated (D5):
 credits name voice actors, so there is probably ATRAC3+ audio in private stream 0xBD that must survive a re-mux.
 
 The story text is burned into the picture: `hw_intro` (8 min) and `close01`-`close03` (2.4, 5 and 9 min) type it
-letter by letter into white boxes and captions, and `end` / `finalend` show credits. So the transcript comes from the
-frames, not from audio. Replacing it means repainting the boxes with English, re-encoding the video and putting it
-back without touching the audio packets (`references/platform-psp.md`, Video). This is the largest single piece of
-graphics work.
+letter by letter into white boxes and captions, `end` / `finalend` show credits, and `op` ends on the logo.
+
+How they are redrawn, in order:
+
+1. `tools/moviescan.py NAME` finds the boxes: place, first and last frame, how far the ink reaches in each frame
+   (`work/mov/scan/NAME.json`; `--merged NAME` lists them after joining broken tracks).
+2. `gfx/movie/NAME.tsv` has one row per box, in that order, then the captions (`at` = a frame where it is shown) and, in
+   `finalend`, the scrolling credits (`at` = the row in the strip; 1.65 px a frame).
+3. `tools/movietext.py make` paints the English (`tools/credits.py` for the last three) and `tools/movie.py` encodes the
+   changed GOPs into the same packs: same size, audio and clocks byte for byte. `movie.problems` checks that.
+4. `tools/movietext.py sheet` puts each line's Japanese and English side by side. `tools/build.py` puts the movies in the
+   image.
 
 Watch the release patch size: re-encoded video is new data in the xdelta.
+
+## Pictures
+`gfx/labels.tsv` has the text, place and style of every redrawn label (`-`: only removed); `gfx/images.tsv` every copy of
+each picture (`tools/stills.py --index`). `python -X utf8 tools/stills.py [KEY..]` writes comparisons to `work/gfx/cmp`.
+The 60 names on the status cards and both name lists come from `gametext.CAST`.
 
 ## Not containing text
 Character pictures, enemy and map textures, map view shapes, effects, loading screen, and every English-only menu.
