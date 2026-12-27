@@ -6,12 +6,17 @@ new_game_opening	boot circle:900	mode=1
 mission_select	boot mode:2 wait:200	mode=3
 area_select	boot mode:2 wait:200 circle:90	mode=3
 mission_confirm	boot mode:2 wait:200 circle:90 circle:90	mode=3 8a74b52=1
+messages	boot mode:2 wait:200 circle:90 circle:90 poke:8a74b51:00 wait:12 shot:retry poke:8a74b51:01 wait:12 shot:area poke:8a74b51:02 wait:12 shot:start poke:8a74b51:03 wait:12 shot:title poke:8a74b51:04 wait:12 shot:ms_error poke:8a74b51:05 wait:12 shot:corrupted poke:8a74b51:06 wait:12 shot:no_ms_128 poke:8a74b51:07 wait:12 shot:full_48 poke:8a74b51:08 wait:12 shot:full_64 poke:8a74b51:09 wait:12 shot:full_128 poke:8a74b51:0a wait:12 shot:save	mode=3 8a74b51=10
 char_status	boot mode:2 wait:200 down:30 circle:150	mode=3 8a74b5f=2
 save_load	boot mode:2 wait:200 down:30 down:30 circle:150	mode=3 8a74b5f=3
 option	boot mode:2 wait:200 down:30 down:30 down:30 circle:150	mode=3 8a74b5f=4
 title_confirm	boot mode:2 wait:200 down:30 down:30 down:30 down:30 down:30 circle:150	mode=3 8a74b5e=5 8a74b52=1
 gallery	boot mode:8 wait:200	mode=9
 gallery_character	boot poke:8a1fe40:ffffffff mode:8 wait:200 circle:60 down:30 down:30 down:30 down:30 down:30 down:30 circle:120	mode=9
+gallery_first	boot poke:8a1fe40:ffffffff mode:8 wait:200 circle:60 circle:150	mode=9
+gallery_second	boot poke:8a1fe40:ffffffff mode:8 wait:200 circle:60 down:30 circle:150	mode=9
+gallery_third	boot poke:8a1fe40:ffffffff mode:8 wait:200 circle:60 down:30 down:30 circle:150	mode=9
+gallery_last	boot poke:8a1fe40:ffffffff mode:8 wait:200 circle:60 up:30 circle:150	mode=9
 gallery_movie_list	boot poke:8a1fe40:ffffffff mode:8 wait:200 down:40 circle:90	mode=9
 movie_op	boot poke:8a1fe40:ffffffff mode:8 wait:200 down:40 circle:90 circle:900	mode=9
 movie_hw_intro	boot poke:8a1fe40:ffffffff mode:8 wait:200 down:40 circle:90 down:40 circle:2400	mode=9
@@ -21,25 +26,52 @@ movie_close03	boot poke:8a1fe40:ffffffff file:768:771 mode:8 wait:200 down:40 ci
 movie_end	boot poke:8a1fe40:ffffffff file:768:772 mode:8 wait:200 down:40 circle:90 down:40 circle:900	mode=9
 movie_finalend	boot poke:8a1fe40:ffffffff file:768:773 mode:8 wait:200 down:40 circle:90 down:40 circle:900	mode=9
 save_prompt	boot mode:10 wait:300	mode=11
-save_done	boot mode:2 wait:200 down:30 down:30 circle:150 circle:150 circle:200 left:60 circle:400	mode=3
+save_done	boot mode:2 wait:200 down:30 down:30 circle:150 circle:150 shot:list circle:200 shot:ask left:60 circle:400	mode=3 sent=x0AA724 sent=x0B8154
 load_list	boot mode:2 wait:200 down:30 down:30 circle:150 circle:150 circle:200 left:60 circle:400 circle:200 cross:100 down:60 circle:200	mode=3
+delete_save	boot mode:2 wait:200 down:30 down:30 circle:150 circle:150 circle:200 left:60 circle:400 circle:200 cross:100 down:60 down:60 circle:200 shot:list circle:200 shot:ask left:60 circle:300	mode=3
 mission	boot mission:1 mode:4 wait:420	mode=5 sub=0
 mission_tutorial	boot mission:0 mode:4 wait:420	mode=5 sub=0
 mission_area2	boot mission:10 mode:4 wait:420	mode=5 sub=0
 mission_area3	boot mission:25 mode:4 wait:420	mode=5 sub=0
 mission_map	boot mission:1 mode:4 wait:420 select:90	mode=5
 mission_item_menu	boot mission:1 mode:4 wait:420 circle:90	mode=5
+hud_hints	boot poke:884126c:00000000 poke:8841274:00000000 poke:884127c:00000000 poke:886d2fc:00000000 poke:886d304:00000000 mission:1 mode:4 wait:420 poke:8a74bce:01 wait:12 shot:move poke:8a74bce:02 wait:12 shot:lock_red poke:8a74bce:03 wait:12 shot:lock_blue poke:8a74bce:04 wait:12 shot:lock_green poke:8a74bce:05 wait:12 shot:lock poke:8a74bce:0001 wait:12 shot:leave poke:8a74bce:000001 wait:12 shot:talk	mode=5 sub=0
+popup_orders	boot mission:1 mode:4 wait:420 poke:8a74bcc:01 wait:12	mode=5 8a74bcc=1
+popup_release	boot mission:1 mode:4 wait:420 poke:8a74bcc:02 wait:12	mode=5 8a74bcc=2
+leave_floor	boot mission:1 mode:4 wait:420 poke:8a75543:02 wait:12 shot:no poke:8a75543:01 wait:12	mode=5 8a75543=1
+mission_clear	boot mission:1 mode:4 wait:420 poke:8a75543:03 poke:8a74c20:ff000000 wait:4	mode=5
 pause	boot mission:1 mode:4 wait:420 sub:3 wait:100	mode=5 sub=3
 pause_retry	boot mission:1 mode:4 wait:420 sub:3 wait:100 down:40 circle:90	mode=5
 pause_mission_select	boot mission:1 mode:4 wait:420 sub:3 wait:100 down:40 down:40 circle:90	mode=5
 pause_status	boot mission:1 mode:4 wait:420 sub:3 wait:100 down:40 down:40 down:40 circle:150	mode=5 sub=5
+status_names	boot mission:1 mode:4 wait:420 sub:3 wait:100 down:40 down:40 down:40 circle:150 party_names	mode=5 sub=5
 pause_return_title	boot mission:1 mode:4 wait:420 sub:3 wait:100 down:40 down:40 down:40 down:40 circle:90	mode=5
 game_over	boot mission:1 mode:4 wait:420 timer:60 wait:300	mode=5 8a78dbc=0
 mission_results	boot mission:1 mode:4 wait:420 sub:4 wait:300	sub=4
+results_names	boot mission:1 mode:4 wait:420 sub:4 wait:300 lost_names	sub=4
 encounter	boot mission:1 mode:4 wait:420 script:0 wait:200	mode=5 8a8115d=1
 conversation_log	boot mission:1 mode:4 wait:420 script:0 wait:300 circle:300 triangle:120	mode=5 8a81652=1
-eo_prompt	boot mission:1 mode:4 wait:420 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
-eo_prompt_full	boot mission:1 mode:4 wait:420 prompt:1 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
-eo_prompt_give_up	boot mission:1 mode:4 wait:420 prompt:2 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
-eo_prompt_confirm	boot mission:1 mode:4 wait:420 prompt:3 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
+eo_prompt	boot mission:1 mode:4 wait:420 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1 prompt=x1D228C
+eo_prompt_full	boot mission:1 mode:4 wait:420 prompt:1 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1 prompt=x1D22B0
+eo_prompt_give_up	boot mission:1 mode:4 wait:420 prompt:2 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1 prompt=x1D22F4
+eo_prompt_confirm	boot mission:1 mode:4 wait:420 prompt:3 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1 prompt=x1D231C
 eo_joined_tutorial	boot mission:1 mode:4 wait:420 script:0 until:8a81154=1 wait:60 left:40 circle:90 until:8a8115d=0 wait:200	mode=5 8a8115d=0
+stress_status	boot mission:1 mode:4 wait:420 sub:3 wait:100 down:40 down:40 down:40 circle:150 poke:8a1fdec:0909090909 poke:8a1fdfc:040404040404040404 poke:8a1fddc:03000000170000000b0000002f000000 wait:10	mode=5 sub=5
+stress_results	boot mission:1 mode:4 wait:420 poke:8a7991c:06 poke:8a79920:060d141b2229 sub:4 wait:300 poke:8a74bf4:000000001800000017000000280000003a0000000b00000020000000020000001d00000009000000 wait:10	sub=4
+stress_select	boot poke:8a1fe31:01010101010101010101 mode:2 wait:200 shot:hub circle:90	mode=3
+stress_save	boot mode:2 wait:200 poke:8a1fe31:01010101010101010101 poke:8a1fe44:fcc7a400 poke:8a1fe3b:62 down:30 down:30 circle:150 circle:150 circle:200 left:60 circle:400 circle:200 cross:100 down:60 circle:200	mode=3
+swap_01	boot mission:1 mode:4 wait:420 cards:1	mode=5 8a81154=6
+swap_05	boot mission:1 mode:4 wait:420 cards:5	mode=5 8a81154=6
+swap_09	boot mission:1 mode:4 wait:420 cards:9	mode=5 8a81154=6
+swap_13	boot mission:1 mode:4 wait:420 cards:13	mode=5 8a81154=6
+swap_17	boot mission:1 mode:4 wait:420 cards:17	mode=5 8a81154=6
+swap_21	boot mission:1 mode:4 wait:420 cards:21	mode=5 8a81154=6
+swap_25	boot mission:1 mode:4 wait:420 cards:25	mode=5 8a81154=6
+swap_29	boot mission:1 mode:4 wait:420 cards:29	mode=5 8a81154=6
+swap_33	boot mission:1 mode:4 wait:420 cards:33	mode=5 8a81154=6
+swap_37	boot mission:1 mode:4 wait:420 cards:37	mode=5 8a81154=6
+swap_41	boot mission:1 mode:4 wait:420 cards:41	mode=5 8a81154=6
+swap_45	boot mission:1 mode:4 wait:420 cards:45	mode=5 8a81154=6
+swap_49	boot mission:1 mode:4 wait:420 cards:49	mode=5 8a81154=6
+swap_53	boot mission:1 mode:4 wait:420 cards:53	mode=5 8a81154=6
+swap_57	boot mission:1 mode:4 wait:420 cards:57	mode=5 8a81154=6

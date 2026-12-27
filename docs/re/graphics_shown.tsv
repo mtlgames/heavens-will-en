@@ -1,0 +1,40 @@
+label	note	shots
+g0001	in the game	popup_orders eo_joined_tutorial
+g0002	in the game	popup_release
+g0003	in the game	hud_hints-move
+g0004	in the game	hud_hints-talk
+g0005	in the game	hud_hints-leave
+g0006	in the game	messages-retry pause_retry
+g0007	in the game	messages-area pause_mission_select
+g0008	in the game	messages-start mission_confirm
+g0009	in the game	messages-ms_error
+g0010	in the game	messages-title title_confirm pause_return_title
+g0011	in the game	messages-no_ms_128
+g0012	in the game	messages-full_48 messages-full_64 messages-full_128
+g0013	in the game	messages-save save_prompt
+g0014	in the game	messages-no_ms_128 messages-full_128
+g0015	in the game	messages-corrupted
+g0016	never drawn: it is not in the message table (0x88AE7BE), and deleting a save asks with the PSP's own dialog	delete_save-ask
+g0017	in the game	messages-retry messages-start
+g0018	in the game	gallery_second
+g0019	in the game	gallery_first gallery_third
+g0020	in the game	char_status pause_status stress_status
+g0021	in the game	char_status pause_status stress_status
+g0022	in the game	char_status pause_status stress_status
+g0023	in the game	char_status pause_status stress_status
+g0024	in the game	char_status pause_status stress_status
+g0025	in the game	char_status pause_status stress_status
+g0026	in the game	leave_floor leave_floor-no
+g0027	in the game	title title_menu
+g0028	not found in the game: no call of the file loader names net_sprt.gim (file 2), and its loaded bit stays 0 in the title, hub, mission and conversation scenes. The game starts ad-hoc networking at boot, but no menu offers it	-
+g0029	not found in the game: see g0028	-
+g0030	never drawn: no script command shows portrait 61 (ch23_2); the scripts use 120 portraits	-
+g0031	never drawn: no script command shows portrait 89 (ch32_2)	-
+g0032	never drawn: no script command shows portrait 103 (ch38_2)	-
+g0033	shown by the PSP's own menu, which PPSSPP does not have: the picture taken from the built image	xmb-PIC0
+g0034	shown by the PSP's own menu: the picture taken from the built image	xmb-PIC1
+g0035	shown by the PSP's own menu: the picture taken from the built image	xmb-ICON0
+g0036	in the game	load_list stress_save
+g0037	in the game (the movie op)	movies/opening-op-02000
+g0038	in the game	messages-full_64
+g0039	in the game	messages-full_48

@@ -22,7 +22,13 @@ A scene is a row of scenes.tsv: name, steps, proof. Steps (space separated), run
     prompt:N             the next EO choice shows prompt N (0-3) of the pointer table
     poke:ADDR:HEX        write bytes
     file:A:B             data.dat entry A loads entry B's bytes
-Proof (space separated, all must hold): mode=N, sub=N, ADDR=V (a byte), nonblank is always checked.
+    shot:NAME            one more shot on the way, OUT/<scene>-NAME.png
+    party_names          on the status screen: each EO in the party panels, three a shot (-01, -02, ...)
+    lost_names           on the results screen: each EO in the list of the lost, nine a shot
+    cards:N              talk to EO N with N+1, N+2 and N+3 in the party, and open the choice of whom to swap
+Proof (space separated, all must hold): mode=N, sub=N, ADDR=V (a byte), prompt=ID (this prompt's text is on the
+screen, letter by letter), sent=ID (a text built from this save string is in RAM); nonblank is always checked.
+The strings a run proves shown go to OUT/cover/<scene>/log.txt for textcover.py (build/strings.tsv: their places).
 """
 import argparse
 import csv
@@ -34,6 +40,8 @@ from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent))
 import boxread  # noqa: E402
+import engfont  # noqa: E402
+import gametext  # noqa: E402
 from game import MODE, ROOT, Game, psp  # noqa: E402
 
 SCENES = Path(__file__).resolve().parent / "scenes.tsv"
@@ -45,6 +53,12 @@ BALLOONS, SLOT_SIZE = 0x8A81234, 0x205  # per balloon: byte open, byte done, the
 TYPED = BALLOONS + 0x202
 SCRIPT_LIST, DELTA = 0x1FFD30, 0x8803FAC
 ELF = ROOT / "work/iso/PSP_GAME/SYSDIR/BOOT.BIN"
+ORIGINAL, STRINGS = ROOT / "rom/Heavens Will.iso", ROOT / "build/strings.tsv"
+PROMPT_X = 108
+EOS = 60
+PARTY = 0x8A1FDDC                       # u32: EOs in the party, then their numbers from 0 (u32 each)
+LOST, LOST_COUNT = 0x8A74BF4, 0x8A74C18
+TALKING, SWAP = 0x8A81168, 0x8A8116F    # u32: the EO talked to; three bytes: the party, for the choice of whom to swap
 LINES, CHUNK = 1895, 160                # dialogue lines; the viewer runs more than CHUNK of them in parallel parts
 
 
@@ -98,14 +112,78 @@ def run_step(g, step):
         g.poke(int(args[0], 16), bytes.fromhex(args[1]))
     elif name == "file":
         g.redirect_file(int(args[0]), int(args[1]))
+    elif name == "shot":
+        extra_shot(g, rest)
+    elif name == "party_names":
+        for first in range(0, EOS, 3):
+            g.poke(PARTY, words(3, first, first + 1, first + 2))
+            g.step(8)
+            extra_shot(g, f"{first + 1:02d}")
+    elif name == "lost_names":
+        for first in range(0, EOS, 9):
+            lost = range(first, min(first + 9, EOS))
+            g.poke(LOST, words(*lost))
+            g.poke(LOST_COUNT, words(len(lost)))
+            g.step(8)
+            extra_shot(g, f"{first + 1:02d}")
+    elif name == "cards":
+        eo = int(args[0])
+        g.start_script(script_address((eo - 1) * 12))
+        g.poke(TALKING, words(eo))
+        g.poke(SWAP, [(eo + i) % EOS + 1 for i in range(3)])
+        for part in ("until:8a81154=1", "wait:60", "left:40", "circle:60", "left:40", "circle:180"):
+            run_step(g, part)
     else:
         raise ValueError(f"unknown step {step}")
 
 
-def unmet(g, proof):
+def words(*values):
+    return b"".join(v.to_bytes(4, "little") for v in values)
+
+
+def extra_shot(g, name):
+    (g.shots / f"{g.scene}-{name}.png").write_bytes(Path(g.shot("step.png")).read_bytes())
+
+
+def english_of(name):
+    return next(row["en"] for row in gametext.read_script()["system.tsv"] if row["id"] == name)
+
+
+def prompt_drawn(g, name, shot):
+    """None, or why the prompt string `name` is not on the screen."""
+    raw = g.mem(g.u32(PROMPTS), 256).split(b"\0")[0]            # the scenes put the prompt they want in entry 0
+    want = engfont.encode(english_of(name))
+    if raw != want:
+        return "another prompt is up"
+    best = min(max(boxread.share(shot, line, (PROMPT_X, y), "prompt") for y in range(48, 130))
+               for line in want.split(b"\n"))
+    return None if best >= 0.99 else f"drawn {best:.3f}"
+
+
+def sent(g, name):
+    """None, or why no text made from the save string `name` is in RAM (the game hands it to the PSP's save screen)."""
+    text = english_of(name).split("%")[0].encode("ascii")
+    ram = b"".join(g.mem(at, 0x100000) for at in range(0x8800000, 0xA000000, 0x100000))
+    return None if ram.count(text) >= 2 else "only the string itself is in RAM"
+
+
+def cover(out, run, ids):
+    """Log strings as shown, for textcover.py: TEXT <address>, from the build's own list."""
+    places = dict(line.split("\t") for line in STRINGS.read_text(encoding="utf-8").splitlines())
+    folder = out / "cover" / run
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "log.txt").write_text("".join(f"TEXT {places[i]}\n" for i in ids), encoding="utf-8", newline="\n")
+    (folder / "strings.tsv").write_bytes(STRINGS.read_bytes())
+
+
+def unmet(g, proof, shot):
     bad = []
     for p in proof:
         key, value = p.split("=")
+        if key in ("prompt", "sent"):
+            why = prompt_drawn(g, value, shot) if key == "prompt" else sent(g, value)
+            bad += [f"{p}: {why}"] if why else []
+            continue
         addr = {"mode": MODE, "sub": SUB}.get(key) or int(key, 16)
         got = g.u8(addr)
         if got != int(value):
@@ -116,16 +194,20 @@ def unmet(g, proof):
 def reach(name, steps, proof, rom, out):
     """Cold boot, run the steps, check the proof, keep a shot and a state. Returns the failure, or None."""
     g = Game(rom, out / "runs" / name)
+    g.scene, g.shots = name, out
     try:
         for step in steps:
             run_step(g, step)
         shot = Path(g.shot("proof.png"))
         (out / f"{name}.png").write_bytes(shot.read_bytes())
-        bad = unmet(g, proof)
+        english = Path(rom) != ORIGINAL
+        bad = unmet(g, proof if english else [p for p in proof if p[:7] != "prompt=" and p[:5] != "sent="], shot)
         if psp.blank(str(shot)):
             bad.append("blank screen")
-        if not bad:
+        if not bad and english:
             g.save_state(str(ROOT / "work/states" / f"{name}.ppst"))
+            if shown := [p.split("=")[1] for p in proof if p.startswith(("prompt=", "sent="))]:
+                cover(out, name, shown)
         return ", ".join(bad) or None
     finally:
         g.close()
@@ -192,6 +274,8 @@ def view(ids, rom, out):
                 bad += got < 0.99
             log.write(f"{i}\t{slot}\t{f'{got:.3f}' if english else 'jp'}\t{raw.decode('cp932', 'replace')!r}\n")
             g.tap("circle", 10)
+        if Path(rom) == ROM:
+            cover(out, f"view{ids[0]:04d}", [f"d{i:04d}" for i in ids])
         print(f"view: {len(ids)} lines in {shots}, {bad} not drawn as the glyph sheet says")
         return bad
     finally:
@@ -204,7 +288,7 @@ def main():
     ap.add_argument("what", nargs="+", help="list | regen | view IDS | scene names")
     ap.add_argument("--rom", type=Path, default=ROM)
     ap.add_argument("--out", type=Path, default=ROOT / "work/qa/warp")
-    ap.add_argument("--jobs", type=int, default=3)
+    ap.add_argument("--jobs", type=int, default=8)
     a = ap.parse_args()
     out = a.out.resolve()
     out.mkdir(parents=True, exist_ok=True)

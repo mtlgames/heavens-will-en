@@ -7,7 +7,8 @@
 
 The build unpacks data.dat from the dump, swaps in the changed files, repacks it and writes it back into a copy of
 the image, with the patched and signed executable. The English movies are kept in work/mov/en and made again only when
-their text or painter changed (about 5 minutes for all seven). build/writes.txt logs every write to the executable."""
+their text or painter changed (about 5 minutes for all seven). build/writes.txt logs every write to the executable,
+build/strings.tsv the RAM address of every string."""
 import argparse
 import filecmp
 import io
@@ -70,6 +71,10 @@ def build(out, texts=None, log=None):
         if log:
             log.parent.mkdir(parents=True, exist_ok=True)
             log.write_text(writes, encoding="utf-8", newline="\n")
+            import audit
+            places = {name: at + audit.gametext.DELTA for name, (_, at) in audit.targets(elf).items()}
+            log.with_name("strings.tsv").write_text("".join(f"{name}\t{at:X}\n" for name, at in places.items()),
+                                                    encoding="utf-8", newline="\n")
     files[DAT_PATH] = datfile.pack(blobs, head_sectors)
     out.parent.mkdir(parents=True, exist_ok=True)
     iso9660.patch(str(ISO), str(out), files)

@@ -24,3 +24,8 @@
 - `graphics.md`: "the image differs from the original" passes a half-redrawn sheet: compare each label's area with the original and with the current redraw, and allow no change outside them.
 - `pipeline.md`: `romdiff.py --writes` alone lets the patcher authorize its own writes: also run a range-only comparison against spans listed apart from it, on the executable decrypted from the built image (`tools/audit.py`).
 - `pipeline.md`: a build cache keyed on inputs only reuses a damaged output, and a check that compares against the cache passes it: store a digest of the validated output too.
+- `platform-psp.md`: a memory poke shows on the screen 6 to 8 frames later in PPSSPPHeadless; a shot after 1 or 2 frames shows the state before it.
+- `platform-psp.md`: hints the game clears every frame can be held up by poking NOPs over the clearing stores at the title, before that code is compiled.
+- `emulator-qa.md`: to QA a movie in the emulator, match a thumbnail of each shot against the decoded movie: it gives the frame on the screen, so a text is shot just before it closes and drift or a skip shows as a number.
+- `graphics.md`: a message can be put together from pieces of a sheet (fixed top part + a shared bottom part): list the sprites the code draws (`tools/sprites.py`) before redrawing, or lines come out cut or doubled.
+- `emulator-qa.md`: `textcover.py` needs no text hook when the string viewer proves each line by reading it back from the shot: write its `TEXT <address>` lines from the viewer.

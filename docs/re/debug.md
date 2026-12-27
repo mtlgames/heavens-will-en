@@ -13,10 +13,9 @@ marked guess.
 - `0x8A78DBC` u32, mission time left in 1/30 s (15:00 = 27000). Near 0 gives GAME OVER.
 - `0x8A78DC8` byte, mission sub-state, table `0x88AE934`: 0 play, 2 pause closing, 3 pause menu, 4 results, 5 status.
 - `0x8A74B5E` / `0x8A74B5F` hub cursor (0-5) and open submenu (2 status, 3 save/load, 4 option).
-- `0x8A74B51` byte, set while a hub confirmation box is up.
 - `0x8A1FE40` u32, gallery unlock bits.
-- `0x8A2754C` event flags, one bit each (test `0x8832238`, set-and-show-tutorial `0x8832300`). Setting them all breaks
-  the title screen.
+- `0x8A2754C` files of data.dat loaded so far, one bit each (test `0x8832238`; `0x8832300(file, address)` starts a
+  load). Setting them all breaks the title screen.
 - `0x8A2354C` data.dat's (sector, size) table. Copying one entry over another makes a menu load another file
   (`file:A:B` step): that is how the gallery plays the movies it does not list.
 - `0x8A7A448` party array, 0x74 bytes a member (guess: +0x69 state).
@@ -42,10 +41,32 @@ sheet and wants every solid pixel white in the shot. `view all` takes about 3 mi
 The game's own saves are used (`save_done`, `load_list` save and then list them). There is no save editor: every
 state a test needs is set in RAM.
 
-## Not reached yet
-- The leave-the-floor prompt (graphics, in `ss_game_base.pak`): needs an unlocked exit. The door shows LOCK.
-- Where the game draws the 60 `c_status` cards: not on the status screen, even with an EO in the party.
-Both are redraws from the graphics survey, so phase 8 needs a shot of each: find them before then.
+## Boxes and hints (poked by the scenes `messages`, `hud_hints`, `popup_*`, `leave_floor`, `mission_clear`)
+A poke is on the screen some 6 to 8 frames later: wait before the shot.
+- `0x8A74B51` byte, message of the confirmation box (table `0x88AE7BE`): 0 retry, 1 back to area select, 2 start the
+  mission, 3 back to the title, 4 memory stick check error, 5 save corrupted, 6 no memory stick, 7-9 not enough space
+  for 48, 64, 128 KB, 10 save the progress. `0x8A74B50` cursor, `0x8A74B52` YES/NO shown, `0x8A74B53` box up. Messages
+  6-9 are put together from two pieces of the picture, so their labels end where a piece ends (`gfx/labels.tsv`).
+- `0x8A74BCC` help popup: 1 L button, 2 R button. `0x8A74BCE` hint: 1 move, 2-4 KEY LOCK red, blue, green, 5 LOCK;
+  `0x8A74BCF` leave the floor; `0x8A74BD0` talk to the EO. The game clears the hints every frame at `0x884126C`,
+  `0x8841274`, `0x884127C`, `0x886D2FC` and `0x886D304`: the scene replaces these five stores with NOPs at the title,
+  before the code first runs.
+- `0x8A75543` leave-the-floor box: 1 and 2 the prompt with the cursor on YES or NO, 3 MISSION CLEAR (`0x8A74C20` fade).
+
+## Party, names and results
+- `0x8A1FDDC` u32 party size, then the EOs' numbers from 0 (u32 each): the names on the status screen.
+- `0x8A1FDEC` five bytes, weapon levels; `0x8A1FDFC` nine bytes, item levels (up to 4).
+- `0x8A74C18` number of lost EOs, `0x8A74BF4` their numbers from 0 (u32, nine at most); `0x8A7991C` number of items got,
+  `0x8A79920` their ids (byte each).
+- The 60 `c_status` cards are the choice of whom to swap when the party is full: `0x8A81168` the EO talked to, `0x8A8116F`
+  the three in the party (numbers from 1), then YES and YES (`cards:N` step).
+- `0x8A1FE44` play time in 1/30 s, `0x8A1FE3B` finished playthroughs, `0x8A1FE31` ten bytes, areas cleared: the text of
+  the save. All of them at their largest: scenes `stress_*`.
+
+## Endings
+Mode 10 goes to the "save your progress" question; with mission 9, 19 or 29 it first plays `close01`, `close02` or
+`close03`, then `end` (`finalend` after `close03`). NO goes on to the hub, or to the title after the third.
+`tools/tour.py movies` plays all of them whole, as well as `op` (idle at the start) and `hw_intro` (NEW GAME).
 
 ## PSP input
 The player walks with the analog stick (`input.analog.send`); the d-pad does not move it. SELECT opens the map.

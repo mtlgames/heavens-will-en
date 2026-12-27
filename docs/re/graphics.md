@@ -41,6 +41,10 @@ The `labels` column of `graphics.tsv` names what each `text` row holds: ids of `
 `tools/check_translated.py` compares each of these areas, in every copy in the built image, with the original and the
 current redraw, and fails on any pixel changed outside them.
 
+`graphics_shown.tsv` names, for each label, the scene shots that show it in the game, or why it never shows (six labels:
+an unused question, the two ad-hoc marks, three unused portraits). `tools/sprites.py` lists the sprites the code draws
+with fixed coordinates: what part of a picture a message really uses. `tools/check_qa.py` checks the shots exist.
+
 ## Not containing text
 Character pictures, enemy and map textures, map view shapes, effects, loading screen, and every English-only menu.
 `.x2` files are models; the `BM6` byte hits in enemy paks are not images.

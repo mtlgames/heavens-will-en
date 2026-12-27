@@ -3,14 +3,16 @@ g0001		label	000_0	230 3 200 91	help	L ボタンで EOに指示を出す\n事が
 g0002		label	000_0	230 99 184 66	help	R ボタンで「Releace」。\nEOをメンバーから外す事が\n出来ます。	R Button: “Release.”\nThis removes the EO\nfrom your team.
 g0003		label	000_0	98 194 126 21	help	× ボタン：移動	× Button: Move
 g0004		label	000_0	226 170 140 30	help	× ボタン：EOと会話	× Button: Talk to EO
-g0005		label	000_0	226 201 141 30	help	× ボタン：階を脱出	× Button: Leave floor
+g0005		label	000_0	224 201 136 30	help	× ボタン：階を脱出	× Button: Leave floor
 g0006		label	257_0 259_80A00	8 138 208 34	prompt center	現在のプレイを中断し\nミッションをやり直しますか ？	Abandon this attempt and\nretry the mission?
 g0007		label	257_0 259_80A00	5 180 216 33	prompt center	ミッションエリアセレクト画面に\n戻りますか？	Return to the\nmission area select screen?
 g0008		label	257_0 259_80A00	28 220 168 33	prompt center	ミッションを開始します。\nよろしいですか？	The mission will start.\nIs that all right?
-g0009		label	257_0 259_80A00	31 264 162 83	prompt	メモリースティック™の\n空き容量チェック中に\nエラーが発生しました。\nメモリースティック™を\nセットし直して下さい。	An error occurred while\nchecking the free space\non the Memory Stick™.\nPlease take it out and\ninsert it again.
+g0009		label	257_0 259_80A00	31 262 162 85	prompt	メモリースティック™の\n空き容量チェック中に\nエラーが発生しました。\nメモリースティック™を\nセットし直して下さい。	An error occurred while\nchecking the free space\non the Memory Stick™.\nPlease take it out and\ninsert it again.
 g0010		label	257_0 259_80A00	234 138 262 51	prompt center	セーブを行わずタイトル画面にもどると\nここまでのプレイが記録されません。\nタイトル画面へ戻りますか？	If you return to the title screen without\nsaving, your progress will be lost.\nReturn to the title screen?
-g0011		label	257_0 259_80A00	229 195 268 87	prompt	メモリースティック™が\n入っていません。\nＨＥＡＶＥＮ’Ｓ ＷＩＬＬのセーブ\nには６４ＫＢ以上の空き容量が必要です。\nこのままゲームを開始しますか？	There is no Memory Stick™.\nSaving HEAVEN'S WILL requires\nat least 64 KB of free space.\nStart the game anyway?
-g0012		label	257_0 259_80A00	229 283 268 83	prompt	メモリースティック™の\n空き容量が不足しています。\nＨＥＡＶＥＮ’Ｓ ＷＩＬＬのセーブ\nには４８ＫＢ以上の空き容量が必要です。\nこのままゲームを開始しますか？	There is not enough free space\non the Memory Stick™.\nSaving HEAVEN'S WILL requires\nat least 48 KB of free space.\nStart the game anyway?
+g0011		label	257_0 259_80A00	229 195 268 35	prompt	メモリースティック™が\n入っていません。	There is no Memory Stick™\nin the system.
+g0038		label	257_0 259_80A00	229 230 268 50	prompt	ＨＥＡＶＥＮ’Ｓ ＷＩＬＬのセーブ\nには６４ＫＢ以上の空き容量が必要です。\nこのままゲームを開始しますか？	Saving HEAVEN'S WILL requires\nat least 64 KB of free space.\nStart the game anyway?
+g0012		label	257_0 259_80A00	229 283 268 32	prompt	メモリースティック™の\n空き容量が不足しています。	There is not enough free space\non the Memory Stick™.
+g0039		label	257_0 259_80A00	229 315 268 51	prompt	ＨＥＡＶＥＮ’Ｓ ＷＩＬＬのセーブ\nには４８ＫＢ以上の空き容量が必要です。\nこのままゲームを開始しますか？	Saving HEAVEN'S WILL requires\nat least 48 KB of free space.\nStart the game anyway?
 g0013		label	257_0 259_80A00	18 399 234 17	prompt center	ここまでのプレイをセーブしますか	Save your progress so far?
 g0014		label	257_0 259_80A00	5 416 272 50	prompt	ＨＥＡＶＥＮ’Ｓ ＷＩＬＬのセーブ\nには128ＫＢ以上の空き容量が必要です。\nこのままゲームを開始しますか？	Saving HEAVEN'S WILL requires\nat least 128 KB of free space.\nStart the game anyway?
 g0015		label	257_0 259_80A00	284 402 198 17	prompt center	セーブデータが壊れています。	The save data is corrupted.
@@ -31,7 +33,7 @@ g0029		label	271_0	66 1 61 62	mark center	こ	GUEST
 g0030		label	122_0	20 116 60 84	paint	仮 トシ 真剣	-
 g0031		label	150_0	40 93 86 86	placeholder	仮 ロビン 真剣	-
 g0032		label	164_0	40 93 86 86	placeholder	仮 ユウコ 真剣	-
-g0033		label	disc/PIC0.PNG	24 28 269 128	synopsis	突然暗闇の中で主人公は目を覚ます。見たことのない暗い部屋。彼は記憶を完全に失っていた。\nその中で唯一確かな事は生き抜くための闘争心と自分の身に危険が迫っている事。\n生きてその場所から脱出するために武器を手に仲間を護りつつ襲いくるモンスターを倒してゆくＳＦアクションホラー。	A young man wakes suddenly in the dark, in a\nroom he has never seen, all his memories gone.\nHe is sure of only two things: his will to fight and\nlive, and the danger closing in on him.\nTo get out alive, he must take up his weapons,\nprotect his companions and bring down the\nmonsters that attack. A sci-fi action horror.
+g0033		label	disc/PIC0.PNG	24 28 269 128	synopsis	突然暗闇の中で主人公は目を覚ます。見たことのない暗い部屋。彼は記憶を完全に失っていた。\nその中で唯一確かな事は生き抜くための闘争心と自分の身に危険が迫っている事。\n生きてその場所から脱出するために武器を手に仲間を護りつつ襲いくるモンスターを倒してゆくＳＦアクションホラー。	A young man wakes suddenly in the dark, in a\nroom he has never seen, all his memories gone.\nHe is sure of only two things: his will to fight\nand live, and the danger closing in on him.\nTo get out alive, he must take up his weapons,\nprotect his companions and bring down the\nmonsters that attack. A sci-fi action horror.
 g0034		label	disc/PIC1.PNG	243 58 186 36	black	ヘブンズ ウィル	-
 g0035		label	disc/ICON0.PNG	20 42 106 17	black	ヘブンズ ウィル	-
 g0036		label	cmn/ss_game_save.pak@40000	20 42 106 17	black	ヘブンズ ウィル	-

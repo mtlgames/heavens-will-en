@@ -10,12 +10,12 @@ ids	verdict	labels	what
 164_0	text	g0032	ch38_2.gim: placeholder caption (仮 ユウコ 真剣)
 254_0	font	-	cmn/font.gim, system font
 256	none	-	effect.pak, English only
-257_0	text	g0006-g0017	ss_ending.pak: retry/area select/start mission/title prompts, memory stick messages, save prompt, corrupted save, はい
+257_0	text	g0006-g0017,g0038-g0039	ss_ending.pak: retry/area select/start mission/title prompts, memory stick messages, save prompt, corrupted save, はい
 258_0	text	g0018-g0019	gallery.pak: (電磁気系) (高熱系); the rest of the sheet is English
 258	none	-	gallery.pak enemy textures
 259_0	none	-	mission_area_select.pak menu, English only
 259_40500	text	g0020-g0025	mission_area_select.pak status screen: ステータス レベル 攻撃 補正値 アイテムレベル ロック解除キー
-259_80A00	text	g0006-g0015,g0017	same prompts as 257_0 (also in ss_title.pak and ss_game_base.pak)
+259_80A00	text	g0006-g0015,g0017,g0038-g0039	same prompts as 257_0 (also in ss_title.pak and ss_game_base.pak)
 259_C0F00	text	g0026,names	leave-the-floor prompt and the katakana name list (also in ss_game_base.pak)
 259_101400,259_111900	none	-	faces; option screen (English)
 260_0	none	-	Now Loading
