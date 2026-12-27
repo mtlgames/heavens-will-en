@@ -196,7 +196,7 @@ def sign(elf):
         # pyeboot prints from C, so it runs in a process of its own
         script = "import sys, pyeboot; pyeboot.sign(sys.argv[1], sys.argv[2], '1'); pyeboot.decrypt(sys.argv[2], sys.argv[3])"
         subprocess.run([sys.executable, "-c", script, str(plain), str(signed), str(back)], check=True,
-                       stdout=subprocess.DEVNULL)
+                       stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL)
         if back.read_bytes()[:len(elf)] != elf:
             raise ValueError("the signed EBOOT does not decrypt to the patched executable")
         return signed.read_bytes()

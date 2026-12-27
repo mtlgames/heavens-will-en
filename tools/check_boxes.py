@@ -65,8 +65,9 @@ def static():
 
 def game():
     def run(*args):
+        # DEVNULL: an unattended caller may hand down an invalid stdin, which Popen fails to duplicate (WinError 6)
         r = subprocess.run([sys.executable, "-X", "utf8", *map(str, args)], cwd=ROOT, capture_output=True, text=True,
-                           encoding="utf-8")
+                           encoding="utf-8", stdin=subprocess.DEVNULL)
         return r.returncode, " ".join(map(str, args[:3])) + "\n" + (r.stdout + r.stderr).strip()
 
     code, said = run("tools/build.py", "--marker")

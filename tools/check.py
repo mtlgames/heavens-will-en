@@ -17,7 +17,8 @@ if __name__ == "__main__":
     # one pytest per file, side by side: they share no output files
     files = sorted((ROOT / "tests").glob("test_*.py"))
     runs = [subprocess.Popen([sys.executable, "-X", "utf8", "-m", "pytest", "-q", str(f)], cwd=ROOT, text=True,
-                             encoding="utf-8", stdout=subprocess.PIPE, stderr=subprocess.STDOUT) for f in files]
+                             encoding="utf-8", stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                             stderr=subprocess.STDOUT) for f in files]
     failed = bool(errors) or not files
     for f, run in zip(files, runs):
         said = run.communicate()[0].strip()

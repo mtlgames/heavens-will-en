@@ -22,6 +22,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Copying `batches.py`: skip box `unused` in `needs_english`, add `[0000]` to `FREE`, make `story()` read TSV (it
     reads JSON only), and take `width()` and the limits from `engfont.py` and `english.LIMITS`. Lines break only at a
     stored `\n`, so wrap the English before it goes into `script/`.
+  - The harness runs the checks with an invalid stdin: every `subprocess` call that redirects output needs
+    `stdin=subprocess.DEVNULL` (or `input=`), else it dies with WinError 6.
   - The save description's `%02d:%02d:%02d`, `%d`, `%d` must stay in order.
 - **Later, from recon:**
   - Movies carry most of the burned-in text (about 25 minutes of typed boxes): re-encode and re-mux, keeping audio.

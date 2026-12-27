@@ -222,7 +222,8 @@ def main():
         def part(chunk):
             cmd = [sys.executable, "-X", "utf8", __file__, "view", ",".join(map(str, chunk)), "--rom", str(rom),
                    "--out", str(out)]
-            r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", timeout=900)
+            r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", timeout=900,
+                               stdin=subprocess.DEVNULL)
             return r.returncode, (r.stdout + r.stderr).strip().splitlines()[-1]
 
         with ThreadPoolExecutor(a.jobs) as pool:
@@ -236,7 +237,8 @@ def main():
         def one(name):
             cmd = [sys.executable, "-X", "utf8", __file__, name, "--rom", str(rom), "--out", str(out)]
             try:
-                r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", timeout=1800)
+                r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", timeout=1800,
+                                   stdin=subprocess.DEVNULL)
             except subprocess.TimeoutExpired:
                 return name, "timeout"
             return name, None if r.returncode == 0 else (r.stdout + r.stderr).strip().splitlines()[-1]
