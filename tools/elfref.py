@@ -34,7 +34,7 @@ def code_refs(elf, reach=48):
     words = struct.unpack_from(f"<{(TEXT[1] - TEXT[0]) // 4}I", elf, TEXT[0])
     refs = defaultdict(list)
     for i, w in enumerate(words):
-        if w >> 26 != 15 or not 0x880 <= w & 0xFFFF <= 0x8A3:
+        if w >> 26 != 15 or not 0x880 <= w & 0xFFFF <= 0x8A8:     # up to the end of .bss, 0x8A826AC
             continue
         reg, high = w >> 16 & 31, (w & 0xFFFF) << 16
         for j in range(i + 1, min(i + reach, len(words))):

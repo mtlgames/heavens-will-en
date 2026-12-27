@@ -17,3 +17,4 @@ D1-D9 come from the owner's standing answers for unattended runs (2026-12-27).
 | D7 | 2026-12-27 | Saves or savestates | - | None provided; build the debug tool. |
 | D8 | 2026-12-27 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `scripts/review_agent.py` (the harness's setting wins over this file). |
 | D9 | 2026-12-27 | Publishing | - | Stop at a built and verified release zip: never `gh release create`, never change the repo's visibility. |
+| D10 | 2026-12-27 | Save editor in the debug tool | save editor, RAM pokes | RAM pokes (agent's call, pre-approved D6): PSP saves are encrypted, every screen a test needs is set in RAM, and the save and load screens are shot with a save the game writes in the same run. |

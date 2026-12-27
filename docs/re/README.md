@@ -15,3 +15,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `disc.md` | disc files, `data.dat` archive, the executable's address map | verified |
 | `text.md` | dialogue encoding, pointer table, inline commands, scripts, system strings, fonts, space | verified except where marked guess |
 | `graphics.md`, `graphics.tsv` | images and movies that carry Japanese | complete |
+| `debug.md` | warp tool, game state addresses, script commands, string viewer | verified except where marked guess |

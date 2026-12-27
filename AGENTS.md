@@ -9,7 +9,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`    (tests; the pre-commit hook runs this)
 - Recon:    `python -X utf8 tools/check_recon.py` (phase 1; needs `gim.py scan work/dat --out work/gim`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/heavens-will_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on NEW GAME / LOAD GAME)
-- Warp:     not built yet (phase 2: `tools/debug/`); never ask the user to play to a scene
+- Warp:     `python -X utf8 tools/debug/warp.py list|SCENE...|regen|view IDS` (docs/re/debug.md); never ask the user to play to a scene
 - Release:  `python -X utf8 tools/release.py --version X.Y` (not built yet, phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

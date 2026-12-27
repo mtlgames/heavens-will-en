@@ -5,4 +5,8 @@
 - `platform-psp.md`: an EBOOT can be a fixed-address ELF with empty relocation sections; string references are then found by value (`tools/elfref.py`), not from relocations.
 - `platform-psp.md`: `gim.py`'s docstring says `to_rgba(img, data)`; the function is `to_rgba(data, img)` -> (w, h, rows).
 - `platform-psp.md`: movies here are `.pms`, plain MPEG program streams (no PSMF header): ffmpeg opens them directly.
+- `platform-psp.md`: PPSSPPHeadless qa-4 never hits `cpu.breakpoint.add` breakpoints (JIT and `--cpu=interpreter`), and `cpu.resume` sends no reply (`WS.call` hangs): warp by `memory.write` instead.
+- `platform-psp.md`: a PSP game may walk only with the analog stick: `psp.py` has no analog input (`input.analog.send`).
+- `platform-psp.md`: copying one (sector, size) entry of the in-RAM file table over another is a cheap warp to movies and images no menu reaches.
+- `emulator-qa.md`: `capstone` has no `CS_MODE_MIPS32R2`; use `CS_MODE_MIPS32`.
 - `setup.md`: the windowed PPSSPP keyboard check fails from an unattended script: Windows refuses `SetForegroundWindow`.

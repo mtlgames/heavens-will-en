@@ -1,0 +1,225 @@
+"""warp.py: reach any scene from a cold boot, and show any dialogue line in the game's own box (docs/re/debug.md).
+
+    python -X utf8 tools/debug/warp.py list
+    python -X utf8 tools/debug/warp.py SCENE [...]          one or more scenes (proof shot + state each)
+    python -X utf8 tools/debug/warp.py regen [--jobs N]     every scene in scenes.tsv; exit 1 if any is not reached
+    python -X utf8 tools/debug/warp.py view IDS             string viewer: IDS like 0-20,57 or all
+
+Options: --rom ISO (default build/heavens-will_en.iso), --out DIR (default work/qa/warp).
+States land in work/states/<scene>.ppst, proof shots in OUT/<scene>.png, viewer shots in OUT/view/idNNNN.png.
+
+A scene is a row of scenes.tsv: name, steps, proof. Steps (space separated), run from the emulator's cold start:
+    boot                 tools/routes/boot.txt: logos skipped, title menu (NEW GAME / LOAD GAME)
+    wait:N               N frames
+    KEY or KEY:N         tap KEY (circle, cross, start, up, ...), then wait N frames (default 60)
+    stick:X:Y:N          hold the analog stick for N frames
+    mode:N               write the main mode byte (2 mission select, 4 load mission, 8 gallery, 10 save prompt)
+    mission:N            mission number (area * 10 + floor), before mode:4
+    timer:N              mission time left, in 1/30 s
+    sub:N                mission sub-state (3 pause menu, 4 results)
+    script:N             run record N of the script list (0x1FFD30) as a conversation
+    until:ADDR=V         tap circle until the byte at ADDR is V (at most 150 taps)
+    poke:ADDR:HEX        write bytes
+    file:A:B             data.dat entry A loads entry B's bytes
+Proof (space separated, all must hold): mode=N, sub=N, ADDR=V (a byte), nonblank is always checked.
+"""
+import argparse
+import csv
+import struct
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+sys.path.append(str(Path(__file__).resolve().parent))
+from game import MODE, ROOT, Game, psp  # noqa: E402
+
+SCENES = Path(__file__).resolve().parent / "scenes.tsv"
+ROM = ROOT / "build/heavens-will_en.iso"
+MISSION, TIMER, SUB, SCRIPT_INDEX = 0x8A78DC4, 0x8A78DBC, 0x8A78DC8, 0x8A81188
+SCRIPT_LIST, DELTA = 0x1FFD30, 0x8803FAC
+ELF = ROOT / "work/iso/PSP_GAME/SYSDIR/BOOT.BIN"
+
+
+def scenes():
+    with SCENES.open(encoding="utf-8", newline="") as f:
+        rows = [r for r in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE) if r and not r[0].startswith("#")]
+    out = {}
+    for name, steps, proof in rows:
+        assert name not in out, f"scene {name} twice"
+        out[name] = (steps.split(), proof.split())
+    return out
+
+
+def script_address(record):
+    return struct.unpack_from("<I", ELF.read_bytes(), SCRIPT_LIST + record * 20)[0]
+
+
+def run_step(g, step):
+    name, _, rest = step.partition(":")
+    args = rest.split(":") if rest else []
+    if name == "boot":
+        g.boot_to_title_menu()
+    elif name == "wait":
+        g.step(int(args[0]))
+    elif name in psp.BUTTONS:
+        g.tap(name, int(args[0]) if args else 60)
+    elif name == "stick":
+        g.stick(float(args[0]), float(args[1]))
+        g.step(int(args[2]))
+        g.stick(0, 0)
+    elif name == "mode":
+        g.poke(MODE, [int(args[0])])
+    elif name == "mission":
+        g.poke(MISSION, int(args[0]).to_bytes(4, "little"))
+    elif name == "timer":
+        g.poke(TIMER, int(args[0]).to_bytes(4, "little"))
+    elif name == "sub":
+        g.poke(SUB, [int(args[0])])
+    elif name == "script":
+        g.start_script(script_address(int(args[0])))
+    elif name == "until":
+        addr, value = rest.split("=")
+        for _ in range(150):
+            if g.u8(int(addr, 16)) == int(value):
+                return
+            g.tap("circle", 30)
+        raise RuntimeError(f"{step}: never happened")
+    elif name == "poke":
+        g.poke(int(args[0], 16), bytes.fromhex(args[1]))
+    elif name == "file":
+        g.redirect_file(int(args[0]), int(args[1]))
+    else:
+        raise ValueError(f"unknown step {step}")
+
+
+def unmet(g, proof):
+    bad = []
+    for p in proof:
+        key, value = p.split("=")
+        addr = {"mode": MODE, "sub": SUB}.get(key) or int(key, 16)
+        got = g.u8(addr)
+        if got != int(value):
+            bad.append(f"{key}={got}, want {value}")
+    return bad
+
+
+def reach(name, steps, proof, rom, out):
+    """Cold boot, run the steps, check the proof, keep a shot and a state. Returns the failure, or None."""
+    g = Game(rom, out / "runs" / name)
+    try:
+        for step in steps:
+            run_step(g, step)
+        shot = Path(g.shot("proof.png"))
+        (out / f"{name}.png").write_bytes(shot.read_bytes())
+        bad = unmet(g, proof)
+        if psp.blank(str(shot)):
+            bad.append("blank screen")
+        if not bad:
+            g.save_state(str(ROOT / "work/states" / f"{name}.ppst"))
+        return ", ".join(bad) or None
+    finally:
+        g.close()
+
+
+def parse_ids(text, count):
+    if text == "all":
+        return list(range(count))
+    ids = []
+    for part in text.split(","):
+        lo, _, hi = part.partition("-")
+        ids.extend(range(int(lo), int(hi or lo) + 1))
+    return ids
+
+
+def view(ids_text, rom, out):
+    """Overwrite the first script with one `say` per wanted id, run it during mission 1 and shoot every box."""
+    elf = ELF.read_bytes()
+    table = 0x1E9318
+    count = 1895
+    records = [struct.unpack_from("<I", elf, SCRIPT_LIST + i * 20)[0] - DELTA for i in range(730)]
+    say = {}
+    for at in range(min(records), SCRIPT_LIST, 12):
+        if elf[at] == 9:
+            say.setdefault(struct.unpack_from("<h", elf, at + 2)[0], elf[at:at + 12])
+    assert len(say) == count, len(say)
+    ids = parse_ids(ids_text, count)
+    first = min(records)                        # script 0: two portrait commands, the lines, an end command
+    end = next(at for at in range(first, SCRIPT_LIST, 12) if elf[at] == 6)
+    script = elf[first:first + 24] + b"".join(say[i] for i in ids) + elf[end:end + 12]
+    assert first + len(script) <= SCRIPT_LIST
+    shots = out / "view"
+    shots.mkdir(parents=True, exist_ok=True)
+    g = Game(rom, out / "runs" / "view")
+    log = (shots / "view.log").open("w", encoding="utf-8")
+    try:
+        for step in scenes()["mission"][0]:
+            run_step(g, step)
+        g.poke(first + DELTA, script)
+        g.start_script(first + DELTA)
+        for n, i in enumerate(ids):
+            want = n + 2
+            for _ in range(20):
+                if g.u32(SCRIPT_INDEX) >= want:
+                    break
+                g.tap("circle", 20)
+            if g.u32(SCRIPT_INDEX) != want:
+                raise RuntimeError(f"id {i}: the script is at command {g.u32(SCRIPT_INDEX)}, not {want}")
+            ptr = g.u32(table + DELTA + i * 4)
+            text = g.mem(ptr, 160).split(b"\0")[0].decode("cp932", "replace")
+            g.step(60 + 5 * len(text))          # typed out, the slow 0000 pauses included
+            g.shot(f"id{i:04d}.png")
+            Path(g.out, f"id{i:04d}.png").replace(shots / f"id{i:04d}.png")
+            log.write(f"{i}\t{text!r}\n")
+            g.tap("circle", 10)
+        print(f"view: {len(ids)} lines in {shots}")
+    finally:
+        log.close()
+        g.close()
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("what", nargs="+", help="list | regen | view IDS | scene names")
+    ap.add_argument("--rom", type=Path, default=ROM)
+    ap.add_argument("--out", type=Path, default=ROOT / "work/qa/warp")
+    ap.add_argument("--jobs", type=int, default=3)
+    a = ap.parse_args()
+    out = a.out.resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    rom = a.rom.resolve()
+    table = scenes()
+    if a.what == ["list"]:
+        print("\n".join(table))
+        return
+    if a.what[0] == "view":
+        view(a.what[1], rom, out)
+        return
+    if a.what == ["regen"]:
+        # one process per scene: a hung or crashed emulator fails only its own row
+        def one(name):
+            cmd = [sys.executable, "-X", "utf8", __file__, name, "--rom", str(rom), "--out", str(out)]
+            try:
+                r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", timeout=1800)
+            except subprocess.TimeoutExpired:
+                return name, "timeout"
+            return name, None if r.returncode == 0 else (r.stdout + r.stderr).strip().splitlines()[-1]
+
+        with ThreadPoolExecutor(a.jobs) as pool:
+            results = list(pool.map(one, table))
+        failed = [(n, why) for n, why in results if why]
+        for n, why in failed:
+            print(f"FAIL {n}: {why}")
+        print(f"regen: {len(results) - len(failed)}/{len(results)} scenes reached")
+        sys.exit(1 if failed else 0)
+    code = 0
+    for name in a.what:
+        steps, proof = table[name]
+        why = reach(name, steps, proof, rom, out)
+        print(f"{'FAIL' if why else 'ok'} {name}{': ' + why if why else ''}", flush=True)
+        code |= bool(why)
+    sys.exit(code)
+
+
+if __name__ == "__main__":
+    main()

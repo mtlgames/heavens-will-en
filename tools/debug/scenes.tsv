@@ -1,0 +1,44 @@
+# name	steps	proof (see warp.py for the step words)
+title	wait:600 start:300 start:300 start:300 start:300	mode=1
+title_menu	boot	mode=1
+load_game	boot down:30 circle:150	mode=1
+new_game_opening	boot circle:900	mode=1
+mission_select	boot mode:2 wait:200	mode=3
+area_select	boot mode:2 wait:200 circle:90	mode=3
+mission_confirm	boot mode:2 wait:200 circle:90 circle:90	mode=3 8a74b52=1
+char_status	boot mode:2 wait:200 down:30 circle:150	mode=3 8a74b5f=2
+save_load	boot mode:2 wait:200 down:30 down:30 circle:150	mode=3 8a74b5f=3
+option	boot mode:2 wait:200 down:30 down:30 down:30 circle:150	mode=3 8a74b5f=4
+title_confirm	boot mode:2 wait:200 down:30 down:30 down:30 down:30 down:30 circle:150	mode=3 8a74b5e=5 8a74b52=1
+gallery	boot mode:8 wait:200	mode=9
+gallery_character	boot poke:8a1fe40:ffffffff mode:8 wait:200 circle:60 down:30 down:30 down:30 down:30 down:30 down:30 circle:120	mode=9
+gallery_movie_list	boot poke:8a1fe40:ffffffff mode:8 wait:200 down:40 circle:90	mode=9
+movie_op	boot poke:8a1fe40:ffffffff mode:8 wait:200 down:40 circle:90 circle:900	mode=9
+movie_hw_intro	boot poke:8a1fe40:ffffffff mode:8 wait:200 down:40 circle:90 down:40 circle:2400	mode=9
+movie_close01	boot poke:8a1fe40:ffffffff file:768:769 mode:8 wait:200 down:40 circle:90 down:40 circle:2400	mode=9
+movie_close02	boot poke:8a1fe40:ffffffff file:768:770 mode:8 wait:200 down:40 circle:90 down:40 circle:2400	mode=9
+movie_close03	boot poke:8a1fe40:ffffffff file:768:771 mode:8 wait:200 down:40 circle:90 down:40 circle:2400	mode=9
+movie_end	boot poke:8a1fe40:ffffffff file:768:772 mode:8 wait:200 down:40 circle:90 down:40 circle:900	mode=9
+movie_finalend	boot poke:8a1fe40:ffffffff file:768:773 mode:8 wait:200 down:40 circle:90 down:40 circle:900	mode=9
+save_prompt	boot mode:10 wait:300	mode=11
+save_done	boot mode:2 wait:200 down:30 down:30 circle:150 circle:150 circle:200 left:60 circle:400	mode=3
+load_list	boot mode:2 wait:200 down:30 down:30 circle:150 circle:150 circle:200 left:60 circle:400 circle:200 cross:100 down:60 circle:200	mode=3
+mission	boot mission:1 mode:4 wait:420	mode=5 sub=0
+mission_tutorial	boot mission:0 mode:4 wait:420	mode=5 sub=0
+mission_area2	boot mission:10 mode:4 wait:420	mode=5 sub=0
+mission_area3	boot mission:25 mode:4 wait:420	mode=5 sub=0
+mission_map	boot mission:1 mode:4 wait:420 select:90	mode=5
+mission_item_menu	boot mission:1 mode:4 wait:420 circle:90	mode=5
+pause	boot mission:1 mode:4 wait:420 sub:3 wait:100	mode=5 sub=3
+pause_retry	boot mission:1 mode:4 wait:420 sub:3 wait:100 down:40 circle:90	mode=5
+pause_mission_select	boot mission:1 mode:4 wait:420 sub:3 wait:100 down:40 down:40 circle:90	mode=5
+pause_status	boot mission:1 mode:4 wait:420 sub:3 wait:100 down:40 down:40 down:40 circle:150	mode=5 sub=5
+pause_return_title	boot mission:1 mode:4 wait:420 sub:3 wait:100 down:40 down:40 down:40 down:40 circle:90	mode=5
+game_over	boot mission:1 mode:4 wait:420 timer:60 wait:300	mode=5 8a78dbc=0
+mission_results	boot mission:1 mode:4 wait:420 sub:4 wait:300	sub=4
+encounter	boot mission:1 mode:4 wait:420 script:0 wait:200	mode=5 8a8115d=1
+eo_prompt	boot mission:1 mode:4 wait:420 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
+eo_prompt_full	boot mission:1 mode:4 wait:420 poke:89d62e8:5c629d08 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
+eo_prompt_give_up	boot mission:1 mode:4 wait:420 poke:89d62e8:a0629d08 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
+eo_prompt_confirm	boot mission:1 mode:4 wait:420 poke:89d62e8:c8629d08 script:0 until:8a81154=1 wait:60	mode=5 8a8115d=1
+eo_joined_tutorial	boot mission:1 mode:4 wait:420 script:0 until:8a81154=1 wait:60 left:40 circle:90 until:8a8115d=0 wait:200	mode=5 8a8115d=0

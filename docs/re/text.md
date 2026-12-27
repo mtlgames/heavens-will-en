@@ -24,11 +24,11 @@ The two kana-run hits in data files (`cmn/ss_game_save.pak`, `map100/map02_02.gi
 ## Scripts (verified: the test above; command meanings beyond 9 are guesses)
 - Script list: 730 records of 20 bytes from 0x1FFD30: `u32 script pointer, u16 0, u16 flag, u16 character number,
   u16 scene number, u16[4] 0`. Character numbers match `adventure/c_statusNNN.gim` (1 = ティア); 0 is shared scenes.
-- A script is a list of 4-byte commands `u16 opcode, u16 argument`, 0x1EB0C0-0x1FFD30.
+- A script is a list of 12-byte commands, 0x1EB0C0-0x1FFD30: opcode, then arguments (`debug.md`).
 - **Opcode 9 says line N** of the pointer table; every line is said by some script. So the script list gives each line
   its partner character and scene, in reading order.
-- Guesses: opcode 1 waits for a button, 10 sets a flag, 3 opens a choice and 4 jumps to a label. Both sides of a
-  conversation (the player and the EO) are opcode 9 lines; no speaker field has been found.
+- Guesses: opcode 1 waits for a button and 10 sets a flag. Opcode 3 is the take-this-EO choice and 4 its branch
+  targets (seen in game). Both sides of a conversation are opcode 9 lines; its second argument is the speaker (1 = EO).
 - Other command handlers read the line index at 0xA1864 (draws with the dialogue font, strips the digits) and
   0x9EAF4.
 
