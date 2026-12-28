@@ -110,6 +110,7 @@ def test_untranslated_lines_keep_their_japanese():
 
 
 @needs_dump
+@pytest.mark.skipif(not datfile.DAT.exists(), reason="disc not unpacked to work/iso")
 def test_the_font_images_hold_the_sheets_and_keep_the_japanese():
     blobs, _ = datfile.unpack(open(datfile.DAT, "rb"))
     pak = blobs[datfile.names(build.read_file(build.ISO, build.PLAIN_PATH)).index(build.FONT_PAK)]

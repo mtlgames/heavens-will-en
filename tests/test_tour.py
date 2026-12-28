@@ -14,6 +14,8 @@ import tour # noqa: E402
 
 @pytest.mark.parametrize("name", [n for n in movietext.ALL if n != "op"])
 def test_every_text_is_shot(name):
+    if any(r["box"] == "movie" for r in movietext.rows(name)) and not (ROOT / f"work/mov/scan/{name}.json").exists():
+        pytest.skip("needs tools/moviescan.py's scans")
     shots = tour.targets(name)
     shot = {i for ids in shots.values() for i in ids}
     for row in movietext.rows(name):

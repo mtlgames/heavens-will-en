@@ -2,8 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, done (all phases 0-9 pass). `release/HeavensWill_EN_v1.0.zip` (patch + README) is built and
-  verified, not published. `build/heavens-will_en.iso` is the patched image it makes.
+- **Phase:** 9. Release, done. v1.0 was published on 2026-12-28 (D26), and the repo is public:
+  <https://github.com/mtlgames/heavens-will-en/releases/tag/v1.0>. The same zip is in `release/`.
+- **Cleaned after the release:** `build/`, the unpacked disc, movie caches, tour shots and the emulators in `tools/` are
+  deleted; `rom/`, `release/`, `work/states/` and the QA records are kept. Before new work: Unpack (AGENTS.md),
+  `fetch_emu.py ppsspp` and `xdelta3`, `tools/moviescan.py`, then `tools/build.py` (it makes the movies again).
 - **Done:**
   - Setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build, extract, English text engine and width
     gate (`docs/re/text.md`, `docs/boxes.tsv`).
@@ -33,7 +36,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`docs/bugs.md`; `tools/debug/playstep.py` plays turn by turn with the analog stick). It found two stiff movie
     lines, fixed. In area 3 no playtester could reach an EO on foot, so one area-3 talk and its log were started by the
     debug tool and read.
-- **Next:** nothing planned. Publishing is the owner's call. A change to the text, a picture or a movie needs
+- **Next:** bug reports from players, if any. Publishing a later version is the owner's call. A change to the text, a picture or a movie needs
   `tools/build.py`, the three parts of `tools/tour.py`, verdicts for the changed sheets (AGENTS.md, Tour and QA gate),
   then `tools/release.py`.
 - **Not checked by the tour:** the sound of the movies was not listened to (its packets are the original's, byte for
@@ -41,9 +44,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Not tested on a real PSP:** the grown executable and the re-encoded movies run in PPSSPP only.
 - **Open bugs:** none.
 - **Waiting on the user:**
-  - Before publishing: the patch is 160 MB because it carries the redrawn movie segments, which hold the game's own
-    footage re-encoded. The release limit was raised from 16 MB to 170 MB for this (D25). If you would rather not
-    distribute that, the other choices are Japanese movies or run-time subtitles (engine work).
   - Keyboard input in the windowed PPSSPP is untested: Windows refused the focus change to an unattended script.
     Scripted input works. To check: open `tools/ppsspp/PPSSPPWindows64.exe`, load the disc, press Space (Start).
   - Readings of six staff names in the credits are the likeliest ones, not confirmed (D19). Correct them in
