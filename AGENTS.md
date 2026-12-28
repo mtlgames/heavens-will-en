@@ -19,7 +19,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - QA gate:  `python -X utf8 tools/check_qa.py` (phase 8); new sheets first need `skill.py qa_gate.py init|todo` and `skill.py vqa.py codex` (docs/visual-qa-brief.md)
 - Release:  `python -X utf8 tools/release.py --version X.Y [--force]` -> release/*.zip (runs every gate; never publish without the user)
 - Playtest: `python -X utf8 tools/debug/playstep.py SESSION --state S|--boot|PRESS...` (turn by turn with the analog stick; docs/playtester-brief.md)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py" .` (published projects: lists rebuildable/downloadable files; `--yes` deletes); never `tools/clean.py`, an older copy that also deletes QA records
 
 ## Paths
 - Original disc: `rom/Heavens Will.iso` (ULJM05186 v1.01, gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).

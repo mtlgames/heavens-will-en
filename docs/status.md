@@ -5,8 +5,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 9. Release, done. v1.0 was published on 2026-12-28 (D26), and the repo is public:
   <https://github.com/mtlgames/heavens-will-en/releases/tag/v1.0>. The same zip is in `release/`.
 - **Cleaned after the release:** `build/`, the unpacked disc, movie caches, tour shots and the emulators in `tools/` are
-  deleted; `rom/`, `release/`, `work/states/` and the QA records are kept. Before new work: Unpack (AGENTS.md),
-  `fetch_emu.py ppsspp` and `xdelta3`, `tools/moviescan.py`, then `tools/build.py` (it makes the movies again).
+  deleted; `rom/`, `release/`, `work/states/`, `work/tl/`, the story pass, and the tour's sheets, manifest and verdicts
+  are kept. Before new work: Unpack (AGENTS.md), `fetch_emu.py ppsspp` and `xdelta3`, `tools/moviescan.py`, then
+  `tools/build.py` (it makes the movies again).
+- **Lost in that clean** (the old `tools/clean.py` was run by mistake): `work/review/` (phase 6 batch reviews), the text
+  records in `work/qa/raw/`, the box proof shots `work/qa/shots/`, and the manifest's `.ok`, `.scope` and `.snap`. A
+  later version therefore needs all three parts of `tools/tour.py`, not only the changed scenes, and
+  `tools/check_boxes.py --game` for the box shots.
 - **Done:**
   - Setup, recon (`docs/re/`), debug tool (`docs/re/debug.md`), identity build, extract, English text engine and width
     gate (`docs/re/text.md`, `docs/boxes.tsv`).
