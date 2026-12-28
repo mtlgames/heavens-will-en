@@ -3,8 +3,8 @@
 Unofficial English fan translation of **Heaven's Will** (PSP, Taito / Global A Entertainment, 2006): the source text and
 tools that build the patch.
 
-The translation is complete and no release has been published yet. This repository holds no game data you can play; you
-need your own dump of the Japanese game.
+**Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
+no game data you can play; you need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
